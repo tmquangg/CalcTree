@@ -1,0 +1,83 @@
+.tree-viewport {
+    width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding: 16px 0 10px;
+    border-radius: 10px;
+    scrollbar-color: #d5deea transparent;
+    scrollbar-width: thin;
+}
+
+.expression-tree-svg {
+    display: block;
+    max-width: none;
+    margin: 0 auto;
+    overflow: visible;
+}
+
+.tree-edge {
+    fill: none;
+    stroke: #d2dbe7;
+    stroke-width: 2;
+    stroke-linecap: round;
+    transition: stroke 180ms ease, stroke-width 180ms ease;
+}
+
+.tree-edge--visited {
+    stroke: #9bceaa;
+}
+
+.tree-edge--current {
+    stroke: var(--success);
+    stroke-width: 2.5;
+}
+
+.tree-node rect {
+    fill: #334155;
+    stroke: #334155;
+    stroke-width: 1.5;
+    transition: fill 180ms ease, stroke 180ms ease, filter 180ms ease;
+}
+
+.tree-node--operator rect {
+    fill: var(--accent-soft);
+    stroke: #cbdaf6;
+}
+
+.tree-node text {
+    fill: #f8fafc;
+    font-family: ui-monospace, Consolas, monospace;
+    font-size: 14px;
+    font-weight: 700;
+    pointer-events: none;
+}
+
+.tree-node--operator text {
+    fill: var(--accent-hover);
+}
+
+.tree-node--visited rect {
+    fill: var(--success-soft);
+    stroke: #9bcbaa;
+}
+
+.tree-node--visited text {
+    fill: #2d6841;
+}
+
+.tree-node--current rect {
+    fill: var(--success);
+    stroke: #147447;
+    filter: drop-shadow(0 2px 3px rgb(25 135 84 / 14%));
+}
+
+.tree-node--current text {
+    fill: #fff;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .tree-edge,
+    .tree-node rect {
+        transition: none;
+    }
+}

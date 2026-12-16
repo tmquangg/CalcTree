@@ -1,0 +1,4002 @@
+[
+  {
+    "id": 1,
+    "expression": "x + 1",
+    "assignments": {
+      "x": 0.25
+    },
+    "expected": 1.25
+  },
+  {
+    "id": 2,
+    "expression": "x * 2",
+    "assignments": {
+      "x": 0.3
+    },
+    "expected": 0.6
+  },
+  {
+    "id": 3,
+    "expression": "x ^ 2 + 3",
+    "assignments": {
+      "x": 0.35
+    },
+    "expected": 3.1225
+  },
+  {
+    "id": 4,
+    "expression": "sin(x) + 4",
+    "assignments": {
+      "x": 0.4
+    },
+    "expected": 4.389418342308651
+  },
+  {
+    "id": 5,
+    "expression": "sqrt(x + 5)",
+    "assignments": {
+      "x": 0.45
+    },
+    "expected": 2.3345235059857505
+  },
+  {
+    "id": 6,
+    "expression": "x + 6",
+    "assignments": {
+      "x": 0.5
+    },
+    "expected": 6.5
+  },
+  {
+    "id": 7,
+    "expression": "x * 7",
+    "assignments": {
+      "x": 0.55
+    },
+    "expected": 3.8500000000000005
+  },
+  {
+    "id": 8,
+    "expression": "x ^ 2 + 8",
+    "assignments": {
+      "x": 0.6
+    },
+    "expected": 8.36
+  },
+  {
+    "id": 9,
+    "expression": "sin(x) + 9",
+    "assignments": {
+      "x": 0.65
+    },
+    "expected": 9.60518640573604
+  },
+  {
+    "id": 10,
+    "expression": "sqrt(x + 10)",
+    "assignments": {
+      "x": 0.7
+    },
+    "expected": 3.271085446759225
+  },
+  {
+    "id": 11,
+    "expression": "x + 11",
+    "assignments": {
+      "x": 0.75
+    },
+    "expected": 11.75
+  },
+  {
+    "id": 12,
+    "expression": "x * 12",
+    "assignments": {
+      "x": 0.8
+    },
+    "expected": 9.600000000000001
+  },
+  {
+    "id": 13,
+    "expression": "x ^ 2 + 13",
+    "assignments": {
+      "x": 0.85
+    },
+    "expected": 13.7225
+  },
+  {
+    "id": 14,
+    "expression": "sin(x) + 14",
+    "assignments": {
+      "x": 0.9
+    },
+    "expected": 14.783326909627483
+  },
+  {
+    "id": 15,
+    "expression": "sqrt(x + 15)",
+    "assignments": {
+      "x": 0.95
+    },
+    "expected": 3.9937451095431715
+  },
+  {
+    "id": 16,
+    "expression": "x + 16",
+    "assignments": {
+      "x": 1
+    },
+    "expected": 17
+  },
+  {
+    "id": 17,
+    "expression": "x * 17",
+    "assignments": {
+      "x": 1.05
+    },
+    "expected": 17.85
+  },
+  {
+    "id": 18,
+    "expression": "x ^ 2 + 1",
+    "assignments": {
+      "x": 1.1
+    },
+    "expected": 2.21
+  },
+  {
+    "id": 19,
+    "expression": "sin(x) + 2",
+    "assignments": {
+      "x": 1.15
+    },
+    "expected": 2.912763940260521
+  },
+  {
+    "id": 20,
+    "expression": "sqrt(x + 3)",
+    "assignments": {
+      "x": 1.2
+    },
+    "expected": 2.04939015319192
+  },
+  {
+    "id": 21,
+    "expression": "x + 4",
+    "assignments": {
+      "x": 1.25
+    },
+    "expected": 5.25
+  },
+  {
+    "id": 22,
+    "expression": "x * 5",
+    "assignments": {
+      "x": 1.3
+    },
+    "expected": 6.5
+  },
+  {
+    "id": 23,
+    "expression": "x ^ 2 + 6",
+    "assignments": {
+      "x": 1.35
+    },
+    "expected": 7.8225
+  },
+  {
+    "id": 24,
+    "expression": "sin(x) + 7",
+    "assignments": {
+      "x": 1.4
+    },
+    "expected": 7.98544972998846
+  },
+  {
+    "id": 25,
+    "expression": "sqrt(x + 8)",
+    "assignments": {
+      "x": 1.45
+    },
+    "expected": 3.0740852297878796
+  },
+  {
+    "id": 26,
+    "expression": "x + 9",
+    "assignments": {
+      "x": 1.5
+    },
+    "expected": 10.5
+  },
+  {
+    "id": 27,
+    "expression": "x * 10",
+    "assignments": {
+      "x": 1.55
+    },
+    "expected": 15.5
+  },
+  {
+    "id": 28,
+    "expression": "x ^ 2 + 11",
+    "assignments": {
+      "x": 1.6
+    },
+    "expected": 13.56
+  },
+  {
+    "id": 29,
+    "expression": "sin(x) + 12",
+    "assignments": {
+      "x": 1.65
+    },
+    "expected": 12.996865028453918
+  },
+  {
+    "id": 30,
+    "expression": "sqrt(x + 13)",
+    "assignments": {
+      "x": 1.7
+    },
+    "expected": 3.8340579025361627
+  },
+  {
+    "id": 31,
+    "expression": "x + 14",
+    "assignments": {
+      "x": 1.75
+    },
+    "expected": 15.75
+  },
+  {
+    "id": 32,
+    "expression": "x * 15",
+    "assignments": {
+      "x": 1.8
+    },
+    "expected": 27
+  },
+  {
+    "id": 33,
+    "expression": "x ^ 2 + 16",
+    "assignments": {
+      "x": 1.85
+    },
+    "expected": 19.4225
+  },
+  {
+    "id": 34,
+    "expression": "sin(x) + 17",
+    "assignments": {
+      "x": 1.9
+    },
+    "expected": 17.946300087687415
+  },
+  {
+    "id": 35,
+    "expression": "sqrt(x + 1)",
+    "assignments": {
+      "x": 1.95
+    },
+    "expected": 1.7175564037317668
+  },
+  {
+    "id": 36,
+    "expression": "x + 2",
+    "assignments": {
+      "x": 2
+    },
+    "expected": 4
+  },
+  {
+    "id": 37,
+    "expression": "x * 3",
+    "assignments": {
+      "x": 2.05
+    },
+    "expected": 6.1499999999999995
+  },
+  {
+    "id": 38,
+    "expression": "x ^ 2 + 4",
+    "assignments": {
+      "x": 2.1
+    },
+    "expected": 8.41
+  },
+  {
+    "id": 39,
+    "expression": "sin(x) + 5",
+    "assignments": {
+      "x": 2.15
+    },
+    "expected": 5.8368987907984975
+  },
+  {
+    "id": 40,
+    "expression": "sqrt(x + 6)",
+    "assignments": {
+      "x": 2.2
+    },
+    "expected": 2.8635642126552705
+  },
+  {
+    "id": 41,
+    "expression": "x + 7",
+    "assignments": {
+      "x": 2.25
+    },
+    "expected": 9.25
+  },
+  {
+    "id": 42,
+    "expression": "x * 8",
+    "assignments": {
+      "x": 2.3
+    },
+    "expected": 18.4
+  },
+  {
+    "id": 43,
+    "expression": "x ^ 2 + 9",
+    "assignments": {
+      "x": 2.35
+    },
+    "expected": 14.5225
+  },
+  {
+    "id": 44,
+    "expression": "sin(x) + 10",
+    "assignments": {
+      "x": 2.4
+    },
+    "expected": 10.675463180551152
+  },
+  {
+    "id": 45,
+    "expression": "sqrt(x + 11)",
+    "assignments": {
+      "x": 2.45
+    },
+    "expected": 3.6674241641784495
+  },
+  {
+    "id": 46,
+    "expression": "x + 12",
+    "assignments": {
+      "x": 2.5
+    },
+    "expected": 14.5
+  },
+  {
+    "id": 47,
+    "expression": "x * 13",
+    "assignments": {
+      "x": 2.55
+    },
+    "expected": 33.15
+  },
+  {
+    "id": 48,
+    "expression": "x ^ 2 + 14",
+    "assignments": {
+      "x": 2.6
+    },
+    "expected": 20.76
+  },
+  {
+    "id": 49,
+    "expression": "sin(x) + 15",
+    "assignments": {
+      "x": 2.65
+    },
+    "expected": 15.472030541289882
+  },
+  {
+    "id": 50,
+    "expression": "sqrt(x + 16)",
+    "assignments": {
+      "x": 2.7
+    },
+    "expected": 4.324349662087931
+  },
+  {
+    "id": 51,
+    "expression": "x + 17",
+    "assignments": {
+      "x": 2.75
+    },
+    "expected": 19.75
+  },
+  {
+    "id": 52,
+    "expression": "x * 1",
+    "assignments": {
+      "x": 2.8
+    },
+    "expected": 2.8
+  },
+  {
+    "id": 53,
+    "expression": "x ^ 2 + 2",
+    "assignments": {
+      "x": 2.85
+    },
+    "expected": 10.1225
+  },
+  {
+    "id": 54,
+    "expression": "sin(x) + 3",
+    "assignments": {
+      "x": 2.9
+    },
+    "expected": 3.2392493292139823
+  },
+  {
+    "id": 55,
+    "expression": "sqrt(x + 4)",
+    "assignments": {
+      "x": 2.95
+    },
+    "expected": 2.6362852652928135
+  },
+  {
+    "id": 56,
+    "expression": "x + 5",
+    "assignments": {
+      "x": 3
+    },
+    "expected": 8
+  },
+  {
+    "id": 57,
+    "expression": "x * 6",
+    "assignments": {
+      "x": 3.05
+    },
+    "expected": 18.299999999999997
+  },
+  {
+    "id": 58,
+    "expression": "x ^ 2 + 7",
+    "assignments": {
+      "x": 3.1
+    },
+    "expected": 16.61
+  },
+  {
+    "id": 59,
+    "expression": "sin(x) + 8",
+    "assignments": {
+      "x": 3.15
+    },
+    "expected": 7.991592752632851
+  },
+  {
+    "id": 60,
+    "expression": "sqrt(x + 9)",
+    "assignments": {
+      "x": 3.2
+    },
+    "expected": 3.492849839314596
+  },
+  {
+    "id": 61,
+    "expression": "x + 10",
+    "assignments": {
+      "x": 3.25
+    },
+    "expected": 13.25
+  },
+  {
+    "id": 62,
+    "expression": "x * 11",
+    "assignments": {
+      "x": 3.3
+    },
+    "expected": 36.3
+  },
+  {
+    "id": 63,
+    "expression": "x ^ 2 + 12",
+    "assignments": {
+      "x": 3.35
+    },
+    "expected": 23.2225
+  },
+  {
+    "id": 64,
+    "expression": "sin(x) + 13",
+    "assignments": {
+      "x": 3.4
+    },
+    "expected": 12.74445889797317
+  },
+  {
+    "id": 65,
+    "expression": "sqrt(x + 14)",
+    "assignments": {
+      "x": 3.45
+    },
+    "expected": 4.177319714841085
+  },
+  {
+    "id": 66,
+    "expression": "x + 15",
+    "assignments": {
+      "x": 3.5
+    },
+    "expected": 18.5
+  },
+  {
+    "id": 67,
+    "expression": "x * 16",
+    "assignments": {
+      "x": 3.55
+    },
+    "expected": 56.8
+  },
+  {
+    "id": 68,
+    "expression": "x ^ 2 + 17",
+    "assignments": {
+      "x": 3.6
+    },
+    "expected": 29.96
+  },
+  {
+    "id": 69,
+    "expression": "sin(x) + 1",
+    "assignments": {
+      "x": 3.65
+    },
+    "expected": 0.5132133513443006
+  },
+  {
+    "id": 70,
+    "expression": "sqrt(x + 2)",
+    "assignments": {
+      "x": 3.7
+    },
+    "expected": 2.3874672772626644
+  },
+  {
+    "id": 71,
+    "expression": "x + 3",
+    "assignments": {
+      "x": 3.75
+    },
+    "expected": 6.75
+  },
+  {
+    "id": 72,
+    "expression": "x * 4",
+    "assignments": {
+      "x": 3.8
+    },
+    "expected": 15.2
+  },
+  {
+    "id": 73,
+    "expression": "x ^ 2 + 5",
+    "assignments": {
+      "x": 3.85
+    },
+    "expected": 19.8225
+  },
+  {
+    "id": 74,
+    "expression": "sin(x) + 6",
+    "assignments": {
+      "x": 3.9
+    },
+    "expected": 5.312233840816027
+  },
+  {
+    "id": 75,
+    "expression": "sqrt(x + 7)",
+    "assignments": {
+      "x": 3.95
+    },
+    "expected": 3.3090784215548594
+  },
+  {
+    "id": 76,
+    "expression": "x + 8",
+    "assignments": {
+      "x": 4
+    },
+    "expected": 12
+  },
+  {
+    "id": 77,
+    "expression": "x * 9",
+    "assignments": {
+      "x": 4.05
+    },
+    "expected": 36.449999999999996
+  },
+  {
+    "id": 78,
+    "expression": "x ^ 2 + 10",
+    "assignments": {
+      "x": 4.1
+    },
+    "expected": 26.81
+  },
+  {
+    "id": 79,
+    "expression": "sin(x) + 11",
+    "assignments": {
+      "x": 4.15
+    },
+    "expected": 10.154016298924553
+  },
+  {
+    "id": 80,
+    "expression": "sqrt(x + 12)",
+    "assignments": {
+      "x": 4.2
+    },
+    "expected": 4.024922359499621
+  },
+  {
+    "id": 81,
+    "expression": "x + 13",
+    "assignments": {
+      "x": 4.25
+    },
+    "expected": 17.25
+  },
+  {
+    "id": 82,
+    "expression": "x * 14",
+    "assignments": {
+      "x": 4.3
+    },
+    "expected": 60.199999999999996
+  },
+  {
+    "id": 83,
+    "expression": "x ^ 2 + 15",
+    "assignments": {
+      "x": 4.35
+    },
+    "expected": 33.9225
+  },
+  {
+    "id": 84,
+    "expression": "sin(x) + 16",
+    "assignments": {
+      "x": 4.4
+    },
+    "expected": 15.048397926110484
+  },
+  {
+    "id": 85,
+    "expression": "sqrt(x + 17)",
+    "assignments": {
+      "x": 4.45
+    },
+    "expected": 4.631414470763764
+  },
+  {
+    "id": 86,
+    "expression": "x + 1",
+    "assignments": {
+      "x": 4.5
+    },
+    "expected": 5.5
+  },
+  {
+    "id": 87,
+    "expression": "x * 2",
+    "assignments": {
+      "x": 4.55
+    },
+    "expected": 9.1
+  },
+  {
+    "id": 88,
+    "expression": "x ^ 2 + 3",
+    "assignments": {
+      "x": 4.6
+    },
+    "expected": 24.159999999999997
+  },
+  {
+    "id": 89,
+    "expression": "sin(x) + 4",
+    "assignments": {
+      "x": 4.65
+    },
+    "expected": 3.0019455612411203
+  },
+  {
+    "id": 90,
+    "expression": "sqrt(x + 5)",
+    "assignments": {
+      "x": 4.7
+    },
+    "expected": 3.1144823004794873
+  },
+  {
+    "id": 91,
+    "expression": "x + 6",
+    "assignments": {
+      "x": 4.75
+    },
+    "expected": 10.75
+  },
+  {
+    "id": 92,
+    "expression": "x * 7",
+    "assignments": {
+      "x": 4.8
+    },
+    "expected": 33.6
+  },
+  {
+    "id": 93,
+    "expression": "x ^ 2 + 8",
+    "assignments": {
+      "x": 4.85
+    },
+    "expected": 31.522499999999997
+  },
+  {
+    "id": 94,
+    "expression": "sin(x) + 9",
+    "assignments": {
+      "x": 4.9
+    },
+    "expected": 8.017547387375668
+  },
+  {
+    "id": 95,
+    "expression": "sqrt(x + 10)",
+    "assignments": {
+      "x": 4.95
+    },
+    "expected": 3.866522985836241
+  },
+  {
+    "id": 96,
+    "expression": "x + 11",
+    "assignments": {
+      "x": 5
+    },
+    "expected": 16
+  },
+  {
+    "id": 97,
+    "expression": "x * 12",
+    "assignments": {
+      "x": 5.05
+    },
+    "expected": 60.599999999999994
+  },
+  {
+    "id": 98,
+    "expression": "x ^ 2 + 13",
+    "assignments": {
+      "x": 5.1
+    },
+    "expected": 39.01
+  },
+  {
+    "id": 99,
+    "expression": "sin(x) + 14",
+    "assignments": {
+      "x": 5.15
+    },
+    "expected": 13.094233358531296
+  },
+  {
+    "id": 100,
+    "expression": "sqrt(x + 15)",
+    "assignments": {
+      "x": 5.2
+    },
+    "expected": 4.494441010848846
+  },
+  {
+    "id": 101,
+    "expression": "x + 16",
+    "assignments": {
+      "x": 0.25
+    },
+    "expected": 16.25
+  },
+  {
+    "id": 102,
+    "expression": "x * 17",
+    "assignments": {
+      "x": 0.3
+    },
+    "expected": 5.1
+  },
+  {
+    "id": 103,
+    "expression": "x ^ 2 + 1",
+    "assignments": {
+      "x": 0.35
+    },
+    "expected": 1.1225
+  },
+  {
+    "id": 104,
+    "expression": "sin(x) + 2",
+    "assignments": {
+      "x": 0.4
+    },
+    "expected": 2.3894183423086504
+  },
+  {
+    "id": 105,
+    "expression": "sqrt(x + 3)",
+    "assignments": {
+      "x": 0.45
+    },
+    "expected": 1.857417562100671
+  },
+  {
+    "id": 106,
+    "expression": "x + 4",
+    "assignments": {
+      "x": 0.5
+    },
+    "expected": 4.5
+  },
+  {
+    "id": 107,
+    "expression": "x * 5",
+    "assignments": {
+      "x": 0.55
+    },
+    "expected": 2.75
+  },
+  {
+    "id": 108,
+    "expression": "x ^ 2 + 6",
+    "assignments": {
+      "x": 0.6
+    },
+    "expected": 6.36
+  },
+  {
+    "id": 109,
+    "expression": "sin(x) + 7",
+    "assignments": {
+      "x": 0.65
+    },
+    "expected": 7.605186405736039
+  },
+  {
+    "id": 110,
+    "expression": "sqrt(x + 8)",
+    "assignments": {
+      "x": 0.7
+    },
+    "expected": 2.949576240750525
+  },
+  {
+    "id": 111,
+    "expression": "x + 9",
+    "assignments": {
+      "x": 0.75
+    },
+    "expected": 9.75
+  },
+  {
+    "id": 112,
+    "expression": "x * 10",
+    "assignments": {
+      "x": 0.8
+    },
+    "expected": 8
+  },
+  {
+    "id": 113,
+    "expression": "x ^ 2 + 11",
+    "assignments": {
+      "x": 0.85
+    },
+    "expected": 11.7225
+  },
+  {
+    "id": 114,
+    "expression": "sin(x) + 12",
+    "assignments": {
+      "x": 0.9
+    },
+    "expected": 12.783326909627483
+  },
+  {
+    "id": 115,
+    "expression": "sqrt(x + 13)",
+    "assignments": {
+      "x": 0.95
+    },
+    "expected": 3.7349698793966195
+  },
+  {
+    "id": 116,
+    "expression": "x + 14",
+    "assignments": {
+      "x": 1
+    },
+    "expected": 15
+  },
+  {
+    "id": 117,
+    "expression": "x * 15",
+    "assignments": {
+      "x": 1.05
+    },
+    "expected": 15.75
+  },
+  {
+    "id": 118,
+    "expression": "x ^ 2 + 16",
+    "assignments": {
+      "x": 1.1
+    },
+    "expected": 17.21
+  },
+  {
+    "id": 119,
+    "expression": "sin(x) + 17",
+    "assignments": {
+      "x": 1.15
+    },
+    "expected": 17.912763940260522
+  },
+  {
+    "id": 120,
+    "expression": "sqrt(x + 1)",
+    "assignments": {
+      "x": 1.2
+    },
+    "expected": 1.4832396974191326
+  },
+  {
+    "id": 121,
+    "expression": "x + 2",
+    "assignments": {
+      "x": 1.25
+    },
+    "expected": 3.25
+  },
+  {
+    "id": 122,
+    "expression": "x * 3",
+    "assignments": {
+      "x": 1.3
+    },
+    "expected": 3.9000000000000004
+  },
+  {
+    "id": 123,
+    "expression": "x ^ 2 + 4",
+    "assignments": {
+      "x": 1.35
+    },
+    "expected": 5.8225
+  },
+  {
+    "id": 124,
+    "expression": "sin(x) + 5",
+    "assignments": {
+      "x": 1.4
+    },
+    "expected": 5.98544972998846
+  },
+  {
+    "id": 125,
+    "expression": "sqrt(x + 6)",
+    "assignments": {
+      "x": 1.45
+    },
+    "expected": 2.7294688127912363
+  },
+  {
+    "id": 126,
+    "expression": "x + 7",
+    "assignments": {
+      "x": 1.5
+    },
+    "expected": 8.5
+  },
+  {
+    "id": 127,
+    "expression": "x * 8",
+    "assignments": {
+      "x": 1.55
+    },
+    "expected": 12.4
+  },
+  {
+    "id": 128,
+    "expression": "x ^ 2 + 9",
+    "assignments": {
+      "x": 1.6
+    },
+    "expected": 11.56
+  },
+  {
+    "id": 129,
+    "expression": "sin(x) + 10",
+    "assignments": {
+      "x": 1.65
+    },
+    "expected": 10.996865028453918
+  },
+  {
+    "id": 130,
+    "expression": "sqrt(x + 11)",
+    "assignments": {
+      "x": 1.7
+    },
+    "expected": 3.5637059362410923
+  },
+  {
+    "id": 131,
+    "expression": "x + 12",
+    "assignments": {
+      "x": 1.75
+    },
+    "expected": 13.75
+  },
+  {
+    "id": 132,
+    "expression": "x * 13",
+    "assignments": {
+      "x": 1.8
+    },
+    "expected": 23.400000000000002
+  },
+  {
+    "id": 133,
+    "expression": "x ^ 2 + 14",
+    "assignments": {
+      "x": 1.85
+    },
+    "expected": 17.4225
+  },
+  {
+    "id": 134,
+    "expression": "sin(x) + 15",
+    "assignments": {
+      "x": 1.9
+    },
+    "expected": 15.946300087687414
+  },
+  {
+    "id": 135,
+    "expression": "sqrt(x + 16)",
+    "assignments": {
+      "x": 1.95
+    },
+    "expected": 4.236744032862972
+  },
+  {
+    "id": 136,
+    "expression": "x + 17",
+    "assignments": {
+      "x": 2
+    },
+    "expected": 19
+  },
+  {
+    "id": 137,
+    "expression": "x * 1",
+    "assignments": {
+      "x": 2.05
+    },
+    "expected": 2.05
+  },
+  {
+    "id": 138,
+    "expression": "x ^ 2 + 2",
+    "assignments": {
+      "x": 2.1
+    },
+    "expected": 6.41
+  },
+  {
+    "id": 139,
+    "expression": "sin(x) + 3",
+    "assignments": {
+      "x": 2.15
+    },
+    "expected": 3.8368987907984975
+  },
+  {
+    "id": 140,
+    "expression": "sqrt(x + 4)",
+    "assignments": {
+      "x": 2.2
+    },
+    "expected": 2.4899799195977463
+  },
+  {
+    "id": 141,
+    "expression": "x + 5",
+    "assignments": {
+      "x": 2.25
+    },
+    "expected": 7.25
+  },
+  {
+    "id": 142,
+    "expression": "x * 6",
+    "assignments": {
+      "x": 2.3
+    },
+    "expected": 13.799999999999999
+  },
+  {
+    "id": 143,
+    "expression": "x ^ 2 + 7",
+    "assignments": {
+      "x": 2.35
+    },
+    "expected": 12.5225
+  },
+  {
+    "id": 144,
+    "expression": "sin(x) + 8",
+    "assignments": {
+      "x": 2.4
+    },
+    "expected": 8.675463180551152
+  },
+  {
+    "id": 145,
+    "expression": "sqrt(x + 9)",
+    "assignments": {
+      "x": 2.45
+    },
+    "expected": 3.383784863137726
+  },
+  {
+    "id": 146,
+    "expression": "x + 10",
+    "assignments": {
+      "x": 2.5
+    },
+    "expected": 12.5
+  },
+  {
+    "id": 147,
+    "expression": "x * 11",
+    "assignments": {
+      "x": 2.55
+    },
+    "expected": 28.049999999999997
+  },
+  {
+    "id": 148,
+    "expression": "x ^ 2 + 12",
+    "assignments": {
+      "x": 2.6
+    },
+    "expected": 18.76
+  },
+  {
+    "id": 149,
+    "expression": "sin(x) + 13",
+    "assignments": {
+      "x": 2.65
+    },
+    "expected": 13.472030541289882
+  },
+  {
+    "id": 150,
+    "expression": "sqrt(x + 14)",
+    "assignments": {
+      "x": 2.7
+    },
+    "expected": 4.08656334834051
+  },
+  {
+    "id": 151,
+    "expression": "x + 15",
+    "assignments": {
+      "x": 2.75
+    },
+    "expected": 17.75
+  },
+  {
+    "id": 152,
+    "expression": "x * 16",
+    "assignments": {
+      "x": 2.8
+    },
+    "expected": 44.8
+  },
+  {
+    "id": 153,
+    "expression": "x ^ 2 + 17",
+    "assignments": {
+      "x": 2.85
+    },
+    "expected": 25.122500000000002
+  },
+  {
+    "id": 154,
+    "expression": "sin(x) + 1",
+    "assignments": {
+      "x": 2.9
+    },
+    "expected": 1.2392493292139823
+  },
+  {
+    "id": 155,
+    "expression": "sqrt(x + 2)",
+    "assignments": {
+      "x": 2.95
+    },
+    "expected": 2.224859546128699
+  },
+  {
+    "id": 156,
+    "expression": "x + 3",
+    "assignments": {
+      "x": 3
+    },
+    "expected": 6
+  },
+  {
+    "id": 157,
+    "expression": "x * 4",
+    "assignments": {
+      "x": 3.05
+    },
+    "expected": 12.2
+  },
+  {
+    "id": 158,
+    "expression": "x ^ 2 + 5",
+    "assignments": {
+      "x": 3.1
+    },
+    "expected": 14.610000000000001
+  },
+  {
+    "id": 159,
+    "expression": "sin(x) + 6",
+    "assignments": {
+      "x": 3.15
+    },
+    "expected": 5.991592752632851
+  },
+  {
+    "id": 160,
+    "expression": "sqrt(x + 7)",
+    "assignments": {
+      "x": 3.2
+    },
+    "expected": 3.1937438845342623
+  },
+  {
+    "id": 161,
+    "expression": "x + 8",
+    "assignments": {
+      "x": 3.25
+    },
+    "expected": 11.25
+  },
+  {
+    "id": 162,
+    "expression": "x * 9",
+    "assignments": {
+      "x": 3.3
+    },
+    "expected": 29.7
+  },
+  {
+    "id": 163,
+    "expression": "x ^ 2 + 10",
+    "assignments": {
+      "x": 3.35
+    },
+    "expected": 21.2225
+  },
+  {
+    "id": 164,
+    "expression": "sin(x) + 11",
+    "assignments": {
+      "x": 3.4
+    },
+    "expected": 10.74445889797317
+  },
+  {
+    "id": 165,
+    "expression": "sqrt(x + 12)",
+    "assignments": {
+      "x": 3.45
+    },
+    "expected": 3.930648801406709
+  },
+  {
+    "id": 166,
+    "expression": "x + 13",
+    "assignments": {
+      "x": 3.5
+    },
+    "expected": 16.5
+  },
+  {
+    "id": 167,
+    "expression": "x * 14",
+    "assignments": {
+      "x": 3.55
+    },
+    "expected": 49.699999999999996
+  },
+  {
+    "id": 168,
+    "expression": "x ^ 2 + 15",
+    "assignments": {
+      "x": 3.6
+    },
+    "expected": 27.96
+  },
+  {
+    "id": 169,
+    "expression": "sin(x) + 16",
+    "assignments": {
+      "x": 3.65
+    },
+    "expected": 15.5132133513443
+  },
+  {
+    "id": 170,
+    "expression": "sqrt(x + 17)",
+    "assignments": {
+      "x": 3.7
+    },
+    "expected": 4.54972526643093
+  },
+  {
+    "id": 171,
+    "expression": "x + 1",
+    "assignments": {
+      "x": 3.75
+    },
+    "expected": 4.75
+  },
+  {
+    "id": 172,
+    "expression": "x * 2",
+    "assignments": {
+      "x": 3.8
+    },
+    "expected": 7.6
+  },
+  {
+    "id": 173,
+    "expression": "x ^ 2 + 3",
+    "assignments": {
+      "x": 3.85
+    },
+    "expected": 17.8225
+  },
+  {
+    "id": 174,
+    "expression": "sin(x) + 4",
+    "assignments": {
+      "x": 3.9
+    },
+    "expected": 3.312233840816026
+  },
+  {
+    "id": 175,
+    "expression": "sqrt(x + 5)",
+    "assignments": {
+      "x": 3.95
+    },
+    "expected": 2.9916550603303182
+  },
+  {
+    "id": 176,
+    "expression": "x + 6",
+    "assignments": {
+      "x": 4
+    },
+    "expected": 10
+  },
+  {
+    "id": 177,
+    "expression": "x * 7",
+    "assignments": {
+      "x": 4.05
+    },
+    "expected": 28.349999999999998
+  },
+  {
+    "id": 178,
+    "expression": "x ^ 2 + 8",
+    "assignments": {
+      "x": 4.1
+    },
+    "expected": 24.81
+  },
+  {
+    "id": 179,
+    "expression": "sin(x) + 9",
+    "assignments": {
+      "x": 4.15
+    },
+    "expected": 8.154016298924553
+  },
+  {
+    "id": 180,
+    "expression": "sqrt(x + 10)",
+    "assignments": {
+      "x": 4.2
+    },
+    "expected": 3.7682887362833544
+  },
+  {
+    "id": 181,
+    "expression": "x + 11",
+    "assignments": {
+      "x": 4.25
+    },
+    "expected": 15.25
+  },
+  {
+    "id": 182,
+    "expression": "x * 12",
+    "assignments": {
+      "x": 4.3
+    },
+    "expected": 51.599999999999994
+  },
+  {
+    "id": 183,
+    "expression": "x ^ 2 + 13",
+    "assignments": {
+      "x": 4.35
+    },
+    "expected": 31.922499999999996
+  },
+  {
+    "id": 184,
+    "expression": "sin(x) + 14",
+    "assignments": {
+      "x": 4.4
+    },
+    "expected": 13.048397926110484
+  },
+  {
+    "id": 185,
+    "expression": "sqrt(x + 15)",
+    "assignments": {
+      "x": 4.45
+    },
+    "expected": 4.410215414239989
+  },
+  {
+    "id": 186,
+    "expression": "x + 16",
+    "assignments": {
+      "x": 4.5
+    },
+    "expected": 20.5
+  },
+  {
+    "id": 187,
+    "expression": "x * 17",
+    "assignments": {
+      "x": 4.55
+    },
+    "expected": 77.35
+  },
+  {
+    "id": 188,
+    "expression": "x ^ 2 + 1",
+    "assignments": {
+      "x": 4.6
+    },
+    "expected": 22.159999999999997
+  },
+  {
+    "id": 189,
+    "expression": "sin(x) + 2",
+    "assignments": {
+      "x": 4.65
+    },
+    "expected": 1.0019455612411206
+  },
+  {
+    "id": 190,
+    "expression": "sqrt(x + 3)",
+    "assignments": {
+      "x": 4.7
+    },
+    "expected": 2.7748873851023217
+  },
+  {
+    "id": 191,
+    "expression": "x + 4",
+    "assignments": {
+      "x": 4.75
+    },
+    "expected": 8.75
+  },
+  {
+    "id": 192,
+    "expression": "x * 5",
+    "assignments": {
+      "x": 4.8
+    },
+    "expected": 24
+  },
+  {
+    "id": 193,
+    "expression": "x ^ 2 + 6",
+    "assignments": {
+      "x": 4.85
+    },
+    "expected": 29.522499999999997
+  },
+  {
+    "id": 194,
+    "expression": "sin(x) + 7",
+    "assignments": {
+      "x": 4.9
+    },
+    "expected": 6.017547387375668
+  },
+  {
+    "id": 195,
+    "expression": "sqrt(x + 8)",
+    "assignments": {
+      "x": 4.95
+    },
+    "expected": 3.598610843089316
+  },
+  {
+    "id": 196,
+    "expression": "x + 9",
+    "assignments": {
+      "x": 5
+    },
+    "expected": 14
+  },
+  {
+    "id": 197,
+    "expression": "x * 10",
+    "assignments": {
+      "x": 5.05
+    },
+    "expected": 50.5
+  },
+  {
+    "id": 198,
+    "expression": "x ^ 2 + 11",
+    "assignments": {
+      "x": 5.1
+    },
+    "expected": 37.01
+  },
+  {
+    "id": 199,
+    "expression": "sin(x) + 12",
+    "assignments": {
+      "x": 5.15
+    },
+    "expected": 11.094233358531296
+  },
+  {
+    "id": 200,
+    "expression": "sqrt(x + 13)",
+    "assignments": {
+      "x": 5.2
+    },
+    "expected": 4.266145801540309
+  },
+  {
+    "id": 201,
+    "expression": "x + 14",
+    "assignments": {
+      "x": 0.25
+    },
+    "expected": 14.25
+  },
+  {
+    "id": 202,
+    "expression": "x * 15",
+    "assignments": {
+      "x": 0.3
+    },
+    "expected": 4.5
+  },
+  {
+    "id": 203,
+    "expression": "x ^ 2 + 16",
+    "assignments": {
+      "x": 0.35
+    },
+    "expected": 16.1225
+  },
+  {
+    "id": 204,
+    "expression": "sin(x) + 17",
+    "assignments": {
+      "x": 0.4
+    },
+    "expected": 17.38941834230865
+  },
+  {
+    "id": 205,
+    "expression": "sqrt(x + 1)",
+    "assignments": {
+      "x": 0.45
+    },
+    "expected": 1.2041594578792296
+  },
+  {
+    "id": 206,
+    "expression": "x + 2",
+    "assignments": {
+      "x": 0.5
+    },
+    "expected": 2.5
+  },
+  {
+    "id": 207,
+    "expression": "x * 3",
+    "assignments": {
+      "x": 0.55
+    },
+    "expected": 1.6500000000000001
+  },
+  {
+    "id": 208,
+    "expression": "x ^ 2 + 4",
+    "assignments": {
+      "x": 0.6
+    },
+    "expected": 4.36
+  },
+  {
+    "id": 209,
+    "expression": "sin(x) + 5",
+    "assignments": {
+      "x": 0.65
+    },
+    "expected": 5.605186405736039
+  },
+  {
+    "id": 210,
+    "expression": "sqrt(x + 6)",
+    "assignments": {
+      "x": 0.7
+    },
+    "expected": 2.588435821108957
+  },
+  {
+    "id": 211,
+    "expression": "x + 7",
+    "assignments": {
+      "x": 0.75
+    },
+    "expected": 7.75
+  },
+  {
+    "id": 212,
+    "expression": "x * 8",
+    "assignments": {
+      "x": 0.8
+    },
+    "expected": 6.4
+  },
+  {
+    "id": 213,
+    "expression": "x ^ 2 + 9",
+    "assignments": {
+      "x": 0.85
+    },
+    "expected": 9.7225
+  },
+  {
+    "id": 214,
+    "expression": "sin(x) + 10",
+    "assignments": {
+      "x": 0.9
+    },
+    "expected": 10.783326909627483
+  },
+  {
+    "id": 215,
+    "expression": "sqrt(x + 11)",
+    "assignments": {
+      "x": 0.95
+    },
+    "expected": 3.456877203488721
+  },
+  {
+    "id": 216,
+    "expression": "x + 12",
+    "assignments": {
+      "x": 1
+    },
+    "expected": 13
+  },
+  {
+    "id": 217,
+    "expression": "x * 13",
+    "assignments": {
+      "x": 1.05
+    },
+    "expected": 13.65
+  },
+  {
+    "id": 218,
+    "expression": "x ^ 2 + 14",
+    "assignments": {
+      "x": 1.1
+    },
+    "expected": 15.21
+  },
+  {
+    "id": 219,
+    "expression": "sin(x) + 15",
+    "assignments": {
+      "x": 1.15
+    },
+    "expected": 15.912763940260522
+  },
+  {
+    "id": 220,
+    "expression": "sqrt(x + 16)",
+    "assignments": {
+      "x": 1.2
+    },
+    "expected": 4.147288270665544
+  },
+  {
+    "id": 221,
+    "expression": "x + 17",
+    "assignments": {
+      "x": 1.25
+    },
+    "expected": 18.25
+  },
+  {
+    "id": 222,
+    "expression": "x * 1",
+    "assignments": {
+      "x": 1.3
+    },
+    "expected": 1.3
+  },
+  {
+    "id": 223,
+    "expression": "x ^ 2 + 2",
+    "assignments": {
+      "x": 1.35
+    },
+    "expected": 3.8225000000000002
+  },
+  {
+    "id": 224,
+    "expression": "sin(x) + 3",
+    "assignments": {
+      "x": 1.4
+    },
+    "expected": 3.98544972998846
+  },
+  {
+    "id": 225,
+    "expression": "sqrt(x + 4)",
+    "assignments": {
+      "x": 1.45
+    },
+    "expected": 2.3345235059857505
+  },
+  {
+    "id": 226,
+    "expression": "x + 5",
+    "assignments": {
+      "x": 1.5
+    },
+    "expected": 6.5
+  },
+  {
+    "id": 227,
+    "expression": "x * 6",
+    "assignments": {
+      "x": 1.55
+    },
+    "expected": 9.3
+  },
+  {
+    "id": 228,
+    "expression": "x ^ 2 + 7",
+    "assignments": {
+      "x": 1.6
+    },
+    "expected": 9.56
+  },
+  {
+    "id": 229,
+    "expression": "sin(x) + 8",
+    "assignments": {
+      "x": 1.65
+    },
+    "expected": 8.996865028453918
+  },
+  {
+    "id": 230,
+    "expression": "sqrt(x + 9)",
+    "assignments": {
+      "x": 1.7
+    },
+    "expected": 3.271085446759225
+  },
+  {
+    "id": 231,
+    "expression": "x + 10",
+    "assignments": {
+      "x": 1.75
+    },
+    "expected": 11.75
+  },
+  {
+    "id": 232,
+    "expression": "x * 11",
+    "assignments": {
+      "x": 1.8
+    },
+    "expected": 19.8
+  },
+  {
+    "id": 233,
+    "expression": "x ^ 2 + 12",
+    "assignments": {
+      "x": 1.85
+    },
+    "expected": 15.4225
+  },
+  {
+    "id": 234,
+    "expression": "sin(x) + 13",
+    "assignments": {
+      "x": 1.9
+    },
+    "expected": 13.946300087687414
+  },
+  {
+    "id": 235,
+    "expression": "sqrt(x + 14)",
+    "assignments": {
+      "x": 1.95
+    },
+    "expected": 3.9937451095431715
+  },
+  {
+    "id": 236,
+    "expression": "x + 15",
+    "assignments": {
+      "x": 2
+    },
+    "expected": 17
+  },
+  {
+    "id": 237,
+    "expression": "x * 16",
+    "assignments": {
+      "x": 2.05
+    },
+    "expected": 32.8
+  },
+  {
+    "id": 238,
+    "expression": "x ^ 2 + 17",
+    "assignments": {
+      "x": 2.1
+    },
+    "expected": 21.41
+  },
+  {
+    "id": 239,
+    "expression": "sin(x) + 1",
+    "assignments": {
+      "x": 2.15
+    },
+    "expected": 1.8368987907984977
+  },
+  {
+    "id": 240,
+    "expression": "sqrt(x + 2)",
+    "assignments": {
+      "x": 2.2
+    },
+    "expected": 2.04939015319192
+  },
+  {
+    "id": 241,
+    "expression": "x + 3",
+    "assignments": {
+      "x": 2.25
+    },
+    "expected": 5.25
+  },
+  {
+    "id": 242,
+    "expression": "x * 4",
+    "assignments": {
+      "x": 2.3
+    },
+    "expected": 9.2
+  },
+  {
+    "id": 243,
+    "expression": "x ^ 2 + 5",
+    "assignments": {
+      "x": 2.35
+    },
+    "expected": 10.5225
+  },
+  {
+    "id": 244,
+    "expression": "sin(x) + 6",
+    "assignments": {
+      "x": 2.4
+    },
+    "expected": 6.675463180551151
+  },
+  {
+    "id": 245,
+    "expression": "sqrt(x + 7)",
+    "assignments": {
+      "x": 2.45
+    },
+    "expected": 3.0740852297878796
+  },
+  {
+    "id": 246,
+    "expression": "x + 8",
+    "assignments": {
+      "x": 2.5
+    },
+    "expected": 10.5
+  },
+  {
+    "id": 247,
+    "expression": "x * 9",
+    "assignments": {
+      "x": 2.55
+    },
+    "expected": 22.95
+  },
+  {
+    "id": 248,
+    "expression": "x ^ 2 + 10",
+    "assignments": {
+      "x": 2.6
+    },
+    "expected": 16.76
+  },
+  {
+    "id": 249,
+    "expression": "sin(x) + 11",
+    "assignments": {
+      "x": 2.65
+    },
+    "expected": 11.472030541289882
+  },
+  {
+    "id": 250,
+    "expression": "sqrt(x + 12)",
+    "assignments": {
+      "x": 2.7
+    },
+    "expected": 3.8340579025361627
+  },
+  {
+    "id": 251,
+    "expression": "x + 13",
+    "assignments": {
+      "x": 2.75
+    },
+    "expected": 15.75
+  },
+  {
+    "id": 252,
+    "expression": "x * 14",
+    "assignments": {
+      "x": 2.8
+    },
+    "expected": 39.199999999999996
+  },
+  {
+    "id": 253,
+    "expression": "x ^ 2 + 15",
+    "assignments": {
+      "x": 2.85
+    },
+    "expected": 23.122500000000002
+  },
+  {
+    "id": 254,
+    "expression": "sin(x) + 16",
+    "assignments": {
+      "x": 2.9
+    },
+    "expected": 16.239249329213983
+  },
+  {
+    "id": 255,
+    "expression": "sqrt(x + 17)",
+    "assignments": {
+      "x": 2.95
+    },
+    "expected": 4.466542286825459
+  },
+  {
+    "id": 256,
+    "expression": "x + 1",
+    "assignments": {
+      "x": 3
+    },
+    "expected": 4
+  },
+  {
+    "id": 257,
+    "expression": "x * 2",
+    "assignments": {
+      "x": 3.05
+    },
+    "expected": 6.1
+  },
+  {
+    "id": 258,
+    "expression": "x ^ 2 + 3",
+    "assignments": {
+      "x": 3.1
+    },
+    "expected": 12.610000000000001
+  },
+  {
+    "id": 259,
+    "expression": "sin(x) + 4",
+    "assignments": {
+      "x": 3.15
+    },
+    "expected": 3.9915927526328514
+  },
+  {
+    "id": 260,
+    "expression": "sqrt(x + 5)",
+    "assignments": {
+      "x": 3.2
+    },
+    "expected": 2.8635642126552705
+  },
+  {
+    "id": 261,
+    "expression": "x + 6",
+    "assignments": {
+      "x": 3.25
+    },
+    "expected": 9.25
+  },
+  {
+    "id": 262,
+    "expression": "x * 7",
+    "assignments": {
+      "x": 3.3
+    },
+    "expected": 23.099999999999998
+  },
+  {
+    "id": 263,
+    "expression": "x ^ 2 + 8",
+    "assignments": {
+      "x": 3.35
+    },
+    "expected": 19.2225
+  },
+  {
+    "id": 264,
+    "expression": "sin(x) + 9",
+    "assignments": {
+      "x": 3.4
+    },
+    "expected": 8.74445889797317
+  },
+  {
+    "id": 265,
+    "expression": "sqrt(x + 10)",
+    "assignments": {
+      "x": 3.45
+    },
+    "expected": 3.6674241641784495
+  },
+  {
+    "id": 266,
+    "expression": "x + 11",
+    "assignments": {
+      "x": 3.5
+    },
+    "expected": 14.5
+  },
+  {
+    "id": 267,
+    "expression": "x * 12",
+    "assignments": {
+      "x": 3.55
+    },
+    "expected": 42.599999999999994
+  },
+  {
+    "id": 268,
+    "expression": "x ^ 2 + 13",
+    "assignments": {
+      "x": 3.6
+    },
+    "expected": 25.96
+  },
+  {
+    "id": 269,
+    "expression": "sin(x) + 14",
+    "assignments": {
+      "x": 3.65
+    },
+    "expected": 13.5132133513443
+  },
+  {
+    "id": 270,
+    "expression": "sqrt(x + 15)",
+    "assignments": {
+      "x": 3.7
+    },
+    "expected": 4.324349662087931
+  },
+  {
+    "id": 271,
+    "expression": "x + 16",
+    "assignments": {
+      "x": 3.75
+    },
+    "expected": 19.75
+  },
+  {
+    "id": 272,
+    "expression": "x * 17",
+    "assignments": {
+      "x": 3.8
+    },
+    "expected": 64.6
+  },
+  {
+    "id": 273,
+    "expression": "x ^ 2 + 1",
+    "assignments": {
+      "x": 3.85
+    },
+    "expected": 15.822500000000002
+  },
+  {
+    "id": 274,
+    "expression": "sin(x) + 2",
+    "assignments": {
+      "x": 3.9
+    },
+    "expected": 1.3122338408160261
+  },
+  {
+    "id": 275,
+    "expression": "sqrt(x + 3)",
+    "assignments": {
+      "x": 3.95
+    },
+    "expected": 2.6362852652928135
+  },
+  {
+    "id": 276,
+    "expression": "x + 4",
+    "assignments": {
+      "x": 4
+    },
+    "expected": 8
+  },
+  {
+    "id": 277,
+    "expression": "x * 5",
+    "assignments": {
+      "x": 4.05
+    },
+    "expected": 20.25
+  },
+  {
+    "id": 278,
+    "expression": "x ^ 2 + 6",
+    "assignments": {
+      "x": 4.1
+    },
+    "expected": 22.81
+  },
+  {
+    "id": 279,
+    "expression": "sin(x) + 7",
+    "assignments": {
+      "x": 4.15
+    },
+    "expected": 6.154016298924553
+  },
+  {
+    "id": 280,
+    "expression": "sqrt(x + 8)",
+    "assignments": {
+      "x": 4.2
+    },
+    "expected": 3.492849839314596
+  },
+  {
+    "id": 281,
+    "expression": "x + 9",
+    "assignments": {
+      "x": 4.25
+    },
+    "expected": 13.25
+  },
+  {
+    "id": 282,
+    "expression": "x * 10",
+    "assignments": {
+      "x": 4.3
+    },
+    "expected": 43
+  },
+  {
+    "id": 283,
+    "expression": "x ^ 2 + 11",
+    "assignments": {
+      "x": 4.35
+    },
+    "expected": 29.922499999999996
+  },
+  {
+    "id": 284,
+    "expression": "sin(x) + 12",
+    "assignments": {
+      "x": 4.4
+    },
+    "expected": 11.048397926110484
+  },
+  {
+    "id": 285,
+    "expression": "sqrt(x + 13)",
+    "assignments": {
+      "x": 4.45
+    },
+    "expected": 4.177319714841085
+  },
+  {
+    "id": 286,
+    "expression": "x + 14",
+    "assignments": {
+      "x": 4.5
+    },
+    "expected": 18.5
+  },
+  {
+    "id": 287,
+    "expression": "x * 15",
+    "assignments": {
+      "x": 4.55
+    },
+    "expected": 68.25
+  },
+  {
+    "id": 288,
+    "expression": "x ^ 2 + 16",
+    "assignments": {
+      "x": 4.6
+    },
+    "expected": 37.16
+  },
+  {
+    "id": 289,
+    "expression": "sin(x) + 17",
+    "assignments": {
+      "x": 4.65
+    },
+    "expected": 16.001945561241122
+  },
+  {
+    "id": 290,
+    "expression": "sqrt(x + 1)",
+    "assignments": {
+      "x": 4.7
+    },
+    "expected": 2.3874672772626644
+  },
+  {
+    "id": 291,
+    "expression": "x + 2",
+    "assignments": {
+      "x": 4.75
+    },
+    "expected": 6.75
+  },
+  {
+    "id": 292,
+    "expression": "x * 3",
+    "assignments": {
+      "x": 4.8
+    },
+    "expected": 14.399999999999999
+  },
+  {
+    "id": 293,
+    "expression": "x ^ 2 + 4",
+    "assignments": {
+      "x": 4.85
+    },
+    "expected": 27.522499999999997
+  },
+  {
+    "id": 294,
+    "expression": "sin(x) + 5",
+    "assignments": {
+      "x": 4.9
+    },
+    "expected": 4.017547387375668
+  },
+  {
+    "id": 295,
+    "expression": "sqrt(x + 6)",
+    "assignments": {
+      "x": 4.95
+    },
+    "expected": 3.3090784215548594
+  },
+  {
+    "id": 296,
+    "expression": "x + 7",
+    "assignments": {
+      "x": 5
+    },
+    "expected": 12
+  },
+  {
+    "id": 297,
+    "expression": "x * 8",
+    "assignments": {
+      "x": 5.05
+    },
+    "expected": 40.4
+  },
+  {
+    "id": 298,
+    "expression": "x ^ 2 + 9",
+    "assignments": {
+      "x": 5.1
+    },
+    "expected": 35.01
+  },
+  {
+    "id": 299,
+    "expression": "sin(x) + 10",
+    "assignments": {
+      "x": 5.15
+    },
+    "expected": 9.094233358531296
+  },
+  {
+    "id": 300,
+    "expression": "sqrt(x + 11)",
+    "assignments": {
+      "x": 5.2
+    },
+    "expected": 4.024922359499621
+  },
+  {
+    "id": 301,
+    "expression": "x + 12",
+    "assignments": {
+      "x": 0.25
+    },
+    "expected": 12.25
+  },
+  {
+    "id": 302,
+    "expression": "x * 13",
+    "assignments": {
+      "x": 0.3
+    },
+    "expected": 3.9
+  },
+  {
+    "id": 303,
+    "expression": "x ^ 2 + 14",
+    "assignments": {
+      "x": 0.35
+    },
+    "expected": 14.1225
+  },
+  {
+    "id": 304,
+    "expression": "sin(x) + 15",
+    "assignments": {
+      "x": 0.4
+    },
+    "expected": 15.38941834230865
+  },
+  {
+    "id": 305,
+    "expression": "sqrt(x + 16)",
+    "assignments": {
+      "x": 0.45
+    },
+    "expected": 4.05585995813465
+  },
+  {
+    "id": 306,
+    "expression": "x + 17",
+    "assignments": {
+      "x": 0.5
+    },
+    "expected": 17.5
+  },
+  {
+    "id": 307,
+    "expression": "x * 1",
+    "assignments": {
+      "x": 0.55
+    },
+    "expected": 0.55
+  },
+  {
+    "id": 308,
+    "expression": "x ^ 2 + 2",
+    "assignments": {
+      "x": 0.6
+    },
+    "expected": 2.36
+  },
+  {
+    "id": 309,
+    "expression": "sin(x) + 3",
+    "assignments": {
+      "x": 0.65
+    },
+    "expected": 3.6051864057360397
+  },
+  {
+    "id": 310,
+    "expression": "sqrt(x + 4)",
+    "assignments": {
+      "x": 0.7
+    },
+    "expected": 2.16794833886788
+  },
+  {
+    "id": 311,
+    "expression": "x + 5",
+    "assignments": {
+      "x": 0.75
+    },
+    "expected": 5.75
+  },
+  {
+    "id": 312,
+    "expression": "x * 6",
+    "assignments": {
+      "x": 0.8
+    },
+    "expected": 4.800000000000001
+  },
+  {
+    "id": 313,
+    "expression": "x ^ 2 + 7",
+    "assignments": {
+      "x": 0.85
+    },
+    "expected": 7.7225
+  },
+  {
+    "id": 314,
+    "expression": "sin(x) + 8",
+    "assignments": {
+      "x": 0.9
+    },
+    "expected": 8.783326909627483
+  },
+  {
+    "id": 315,
+    "expression": "sqrt(x + 9)",
+    "assignments": {
+      "x": 0.95
+    },
+    "expected": 3.1543620591175006
+  },
+  {
+    "id": 316,
+    "expression": "x + 10",
+    "assignments": {
+      "x": 1
+    },
+    "expected": 11
+  },
+  {
+    "id": 317,
+    "expression": "x * 11",
+    "assignments": {
+      "x": 1.05
+    },
+    "expected": 11.55
+  },
+  {
+    "id": 318,
+    "expression": "x ^ 2 + 12",
+    "assignments": {
+      "x": 1.1
+    },
+    "expected": 13.21
+  },
+  {
+    "id": 319,
+    "expression": "sin(x) + 13",
+    "assignments": {
+      "x": 1.15
+    },
+    "expected": 13.912763940260522
+  },
+  {
+    "id": 320,
+    "expression": "sqrt(x + 14)",
+    "assignments": {
+      "x": 1.2
+    },
+    "expected": 3.8987177379235853
+  },
+  {
+    "id": 321,
+    "expression": "x + 15",
+    "assignments": {
+      "x": 1.25
+    },
+    "expected": 16.25
+  },
+  {
+    "id": 322,
+    "expression": "x * 16",
+    "assignments": {
+      "x": 1.3
+    },
+    "expected": 20.8
+  },
+  {
+    "id": 323,
+    "expression": "x ^ 2 + 17",
+    "assignments": {
+      "x": 1.35
+    },
+    "expected": 18.8225
+  },
+  {
+    "id": 324,
+    "expression": "sin(x) + 1",
+    "assignments": {
+      "x": 1.4
+    },
+    "expected": 1.9854497299884601
+  },
+  {
+    "id": 325,
+    "expression": "sqrt(x + 2)",
+    "assignments": {
+      "x": 1.45
+    },
+    "expected": 1.857417562100671
+  },
+  {
+    "id": 326,
+    "expression": "x + 3",
+    "assignments": {
+      "x": 1.5
+    },
+    "expected": 4.5
+  },
+  {
+    "id": 327,
+    "expression": "x * 4",
+    "assignments": {
+      "x": 1.55
+    },
+    "expected": 6.2
+  },
+  {
+    "id": 328,
+    "expression": "x ^ 2 + 5",
+    "assignments": {
+      "x": 1.6
+    },
+    "expected": 7.5600000000000005
+  },
+  {
+    "id": 329,
+    "expression": "sin(x) + 6",
+    "assignments": {
+      "x": 1.65
+    },
+    "expected": 6.996865028453919
+  },
+  {
+    "id": 330,
+    "expression": "sqrt(x + 7)",
+    "assignments": {
+      "x": 1.7
+    },
+    "expected": 2.949576240750525
+  },
+  {
+    "id": 331,
+    "expression": "x + 8",
+    "assignments": {
+      "x": 1.75
+    },
+    "expected": 9.75
+  },
+  {
+    "id": 332,
+    "expression": "x * 9",
+    "assignments": {
+      "x": 1.8
+    },
+    "expected": 16.2
+  },
+  {
+    "id": 333,
+    "expression": "x ^ 2 + 10",
+    "assignments": {
+      "x": 1.85
+    },
+    "expected": 13.4225
+  },
+  {
+    "id": 334,
+    "expression": "sin(x) + 11",
+    "assignments": {
+      "x": 1.9
+    },
+    "expected": 11.946300087687414
+  },
+  {
+    "id": 335,
+    "expression": "sqrt(x + 12)",
+    "assignments": {
+      "x": 1.95
+    },
+    "expected": 3.7349698793966195
+  },
+  {
+    "id": 336,
+    "expression": "x + 13",
+    "assignments": {
+      "x": 2
+    },
+    "expected": 15
+  },
+  {
+    "id": 337,
+    "expression": "x * 14",
+    "assignments": {
+      "x": 2.05
+    },
+    "expected": 28.699999999999996
+  },
+  {
+    "id": 338,
+    "expression": "x ^ 2 + 15",
+    "assignments": {
+      "x": 2.1
+    },
+    "expected": 19.41
+  },
+  {
+    "id": 339,
+    "expression": "sin(x) + 16",
+    "assignments": {
+      "x": 2.15
+    },
+    "expected": 16.836898790798497
+  },
+  {
+    "id": 340,
+    "expression": "sqrt(x + 17)",
+    "assignments": {
+      "x": 2.2
+    },
+    "expected": 4.381780460041329
+  },
+  {
+    "id": 341,
+    "expression": "x + 1",
+    "assignments": {
+      "x": 2.25
+    },
+    "expected": 3.25
+  },
+  {
+    "id": 342,
+    "expression": "x * 2",
+    "assignments": {
+      "x": 2.3
+    },
+    "expected": 4.6
+  },
+  {
+    "id": 343,
+    "expression": "x ^ 2 + 3",
+    "assignments": {
+      "x": 2.35
+    },
+    "expected": 8.5225
+  },
+  {
+    "id": 344,
+    "expression": "sin(x) + 4",
+    "assignments": {
+      "x": 2.4
+    },
+    "expected": 4.675463180551151
+  },
+  {
+    "id": 345,
+    "expression": "sqrt(x + 5)",
+    "assignments": {
+      "x": 2.45
+    },
+    "expected": 2.7294688127912363
+  },
+  {
+    "id": 346,
+    "expression": "x + 6",
+    "assignments": {
+      "x": 2.5
+    },
+    "expected": 8.5
+  },
+  {
+    "id": 347,
+    "expression": "x * 7",
+    "assignments": {
+      "x": 2.55
+    },
+    "expected": 17.849999999999998
+  },
+  {
+    "id": 348,
+    "expression": "x ^ 2 + 8",
+    "assignments": {
+      "x": 2.6
+    },
+    "expected": 14.760000000000002
+  },
+  {
+    "id": 349,
+    "expression": "sin(x) + 9",
+    "assignments": {
+      "x": 2.65
+    },
+    "expected": 9.472030541289882
+  },
+  {
+    "id": 350,
+    "expression": "sqrt(x + 10)",
+    "assignments": {
+      "x": 2.7
+    },
+    "expected": 3.5637059362410923
+  },
+  {
+    "id": 351,
+    "expression": "x + 11",
+    "assignments": {
+      "x": 2.75
+    },
+    "expected": 13.75
+  },
+  {
+    "id": 352,
+    "expression": "x * 12",
+    "assignments": {
+      "x": 2.8
+    },
+    "expected": 33.599999999999994
+  },
+  {
+    "id": 353,
+    "expression": "x ^ 2 + 13",
+    "assignments": {
+      "x": 2.85
+    },
+    "expected": 21.122500000000002
+  },
+  {
+    "id": 354,
+    "expression": "sin(x) + 14",
+    "assignments": {
+      "x": 2.9
+    },
+    "expected": 14.239249329213983
+  },
+  {
+    "id": 355,
+    "expression": "sqrt(x + 15)",
+    "assignments": {
+      "x": 2.95
+    },
+    "expected": 4.236744032862972
+  },
+  {
+    "id": 356,
+    "expression": "x + 16",
+    "assignments": {
+      "x": 3
+    },
+    "expected": 19
+  },
+  {
+    "id": 357,
+    "expression": "x * 17",
+    "assignments": {
+      "x": 3.05
+    },
+    "expected": 51.849999999999994
+  },
+  {
+    "id": 358,
+    "expression": "x ^ 2 + 1",
+    "assignments": {
+      "x": 3.1
+    },
+    "expected": 10.610000000000001
+  },
+  {
+    "id": 359,
+    "expression": "sin(x) + 2",
+    "assignments": {
+      "x": 3.15
+    },
+    "expected": 1.9915927526328514
+  },
+  {
+    "id": 360,
+    "expression": "sqrt(x + 3)",
+    "assignments": {
+      "x": 3.2
+    },
+    "expected": 2.4899799195977463
+  },
+  {
+    "id": 361,
+    "expression": "x + 4",
+    "assignments": {
+      "x": 3.25
+    },
+    "expected": 7.25
+  },
+  {
+    "id": 362,
+    "expression": "x * 5",
+    "assignments": {
+      "x": 3.3
+    },
+    "expected": 16.5
+  },
+  {
+    "id": 363,
+    "expression": "x ^ 2 + 6",
+    "assignments": {
+      "x": 3.35
+    },
+    "expected": 17.2225
+  },
+  {
+    "id": 364,
+    "expression": "sin(x) + 7",
+    "assignments": {
+      "x": 3.4
+    },
+    "expected": 6.7444588979731686
+  },
+  {
+    "id": 365,
+    "expression": "sqrt(x + 8)",
+    "assignments": {
+      "x": 3.45
+    },
+    "expected": 3.383784863137726
+  },
+  {
+    "id": 366,
+    "expression": "x + 9",
+    "assignments": {
+      "x": 3.5
+    },
+    "expected": 12.5
+  },
+  {
+    "id": 367,
+    "expression": "x * 10",
+    "assignments": {
+      "x": 3.55
+    },
+    "expected": 35.5
+  },
+  {
+    "id": 368,
+    "expression": "x ^ 2 + 11",
+    "assignments": {
+      "x": 3.6
+    },
+    "expected": 23.96
+  },
+  {
+    "id": 369,
+    "expression": "sin(x) + 12",
+    "assignments": {
+      "x": 3.65
+    },
+    "expected": 11.5132133513443
+  },
+  {
+    "id": 370,
+    "expression": "sqrt(x + 13)",
+    "assignments": {
+      "x": 3.7
+    },
+    "expected": 4.08656334834051
+  },
+  {
+    "id": 371,
+    "expression": "x + 14",
+    "assignments": {
+      "x": 3.75
+    },
+    "expected": 17.75
+  },
+  {
+    "id": 372,
+    "expression": "x * 15",
+    "assignments": {
+      "x": 3.8
+    },
+    "expected": 57
+  },
+  {
+    "id": 373,
+    "expression": "x ^ 2 + 16",
+    "assignments": {
+      "x": 3.85
+    },
+    "expected": 30.8225
+  },
+  {
+    "id": 374,
+    "expression": "sin(x) + 17",
+    "assignments": {
+      "x": 3.9
+    },
+    "expected": 16.312233840816027
+  },
+  {
+    "id": 375,
+    "expression": "sqrt(x + 1)",
+    "assignments": {
+      "x": 3.95
+    },
+    "expected": 2.224859546128699
+  },
+  {
+    "id": 376,
+    "expression": "x + 2",
+    "assignments": {
+      "x": 4
+    },
+    "expected": 6
+  },
+  {
+    "id": 377,
+    "expression": "x * 3",
+    "assignments": {
+      "x": 4.05
+    },
+    "expected": 12.149999999999999
+  },
+  {
+    "id": 378,
+    "expression": "x ^ 2 + 4",
+    "assignments": {
+      "x": 4.1
+    },
+    "expected": 20.81
+  },
+  {
+    "id": 379,
+    "expression": "sin(x) + 5",
+    "assignments": {
+      "x": 4.15
+    },
+    "expected": 4.154016298924553
+  },
+  {
+    "id": 380,
+    "expression": "sqrt(x + 6)",
+    "assignments": {
+      "x": 4.2
+    },
+    "expected": 3.1937438845342623
+  },
+  {
+    "id": 381,
+    "expression": "x + 7",
+    "assignments": {
+      "x": 4.25
+    },
+    "expected": 11.25
+  },
+  {
+    "id": 382,
+    "expression": "x * 8",
+    "assignments": {
+      "x": 4.3
+    },
+    "expected": 34.4
+  },
+  {
+    "id": 383,
+    "expression": "x ^ 2 + 9",
+    "assignments": {
+      "x": 4.35
+    },
+    "expected": 27.922499999999996
+  },
+  {
+    "id": 384,
+    "expression": "sin(x) + 10",
+    "assignments": {
+      "x": 4.4
+    },
+    "expected": 9.048397926110484
+  },
+  {
+    "id": 385,
+    "expression": "sqrt(x + 11)",
+    "assignments": {
+      "x": 4.45
+    },
+    "expected": 3.930648801406709
+  },
+  {
+    "id": 386,
+    "expression": "x + 12",
+    "assignments": {
+      "x": 4.5
+    },
+    "expected": 16.5
+  },
+  {
+    "id": 387,
+    "expression": "x * 13",
+    "assignments": {
+      "x": 4.55
+    },
+    "expected": 59.15
+  },
+  {
+    "id": 388,
+    "expression": "x ^ 2 + 14",
+    "assignments": {
+      "x": 4.6
+    },
+    "expected": 35.16
+  },
+  {
+    "id": 389,
+    "expression": "sin(x) + 15",
+    "assignments": {
+      "x": 4.65
+    },
+    "expected": 14.00194556124112
+  },
+  {
+    "id": 390,
+    "expression": "sqrt(x + 16)",
+    "assignments": {
+      "x": 4.7
+    },
+    "expected": 4.54972526643093
+  },
+  {
+    "id": 391,
+    "expression": "x + 17",
+    "assignments": {
+      "x": 4.75
+    },
+    "expected": 21.75
+  },
+  {
+    "id": 392,
+    "expression": "x * 1",
+    "assignments": {
+      "x": 4.8
+    },
+    "expected": 4.8
+  },
+  {
+    "id": 393,
+    "expression": "x ^ 2 + 2",
+    "assignments": {
+      "x": 4.85
+    },
+    "expected": 25.522499999999997
+  },
+  {
+    "id": 394,
+    "expression": "sin(x) + 3",
+    "assignments": {
+      "x": 4.9
+    },
+    "expected": 2.0175473873756675
+  },
+  {
+    "id": 395,
+    "expression": "sqrt(x + 4)",
+    "assignments": {
+      "x": 4.95
+    },
+    "expected": 2.9916550603303182
+  },
+  {
+    "id": 396,
+    "expression": "x + 5",
+    "assignments": {
+      "x": 5
+    },
+    "expected": 10
+  },
+  {
+    "id": 397,
+    "expression": "x * 6",
+    "assignments": {
+      "x": 5.05
+    },
+    "expected": 30.299999999999997
+  },
+  {
+    "id": 398,
+    "expression": "x ^ 2 + 7",
+    "assignments": {
+      "x": 5.1
+    },
+    "expected": 33.01
+  },
+  {
+    "id": 399,
+    "expression": "sin(x) + 8",
+    "assignments": {
+      "x": 5.15
+    },
+    "expected": 7.094233358531295
+  },
+  {
+    "id": 400,
+    "expression": "sqrt(x + 9)",
+    "assignments": {
+      "x": 5.2
+    },
+    "expected": 3.7682887362833544
+  },
+  {
+    "id": 401,
+    "expression": "x + 10",
+    "assignments": {
+      "x": 0.25
+    },
+    "expected": 10.25
+  },
+  {
+    "id": 402,
+    "expression": "x * 11",
+    "assignments": {
+      "x": 0.3
+    },
+    "expected": 3.3
+  },
+  {
+    "id": 403,
+    "expression": "x ^ 2 + 12",
+    "assignments": {
+      "x": 0.35
+    },
+    "expected": 12.1225
+  },
+  {
+    "id": 404,
+    "expression": "sin(x) + 13",
+    "assignments": {
+      "x": 0.4
+    },
+    "expected": 13.38941834230865
+  },
+  {
+    "id": 405,
+    "expression": "sqrt(x + 14)",
+    "assignments": {
+      "x": 0.45
+    },
+    "expected": 3.8013155617496426
+  },
+  {
+    "id": 406,
+    "expression": "x + 15",
+    "assignments": {
+      "x": 0.5
+    },
+    "expected": 15.5
+  },
+  {
+    "id": 407,
+    "expression": "x * 16",
+    "assignments": {
+      "x": 0.55
+    },
+    "expected": 8.8
+  },
+  {
+    "id": 408,
+    "expression": "x ^ 2 + 17",
+    "assignments": {
+      "x": 0.6
+    },
+    "expected": 17.36
+  },
+  {
+    "id": 409,
+    "expression": "sin(x) + 1",
+    "assignments": {
+      "x": 0.65
+    },
+    "expected": 1.6051864057360397
+  },
+  {
+    "id": 410,
+    "expression": "sqrt(x + 2)",
+    "assignments": {
+      "x": 0.7
+    },
+    "expected": 1.6431676725154984
+  },
+  {
+    "id": 411,
+    "expression": "x + 3",
+    "assignments": {
+      "x": 0.75
+    },
+    "expected": 3.75
+  },
+  {
+    "id": 412,
+    "expression": "x * 4",
+    "assignments": {
+      "x": 0.8
+    },
+    "expected": 3.2
+  },
+  {
+    "id": 413,
+    "expression": "x ^ 2 + 5",
+    "assignments": {
+      "x": 0.85
+    },
+    "expected": 5.7225
+  },
+  {
+    "id": 414,
+    "expression": "sin(x) + 6",
+    "assignments": {
+      "x": 0.9
+    },
+    "expected": 6.783326909627483
+  },
+  {
+    "id": 415,
+    "expression": "sqrt(x + 7)",
+    "assignments": {
+      "x": 0.95
+    },
+    "expected": 2.819574435974337
+  },
+  {
+    "id": 416,
+    "expression": "x + 8",
+    "assignments": {
+      "x": 1
+    },
+    "expected": 9
+  },
+  {
+    "id": 417,
+    "expression": "x * 9",
+    "assignments": {
+      "x": 1.05
+    },
+    "expected": 9.450000000000001
+  },
+  {
+    "id": 418,
+    "expression": "x ^ 2 + 10",
+    "assignments": {
+      "x": 1.1
+    },
+    "expected": 11.21
+  },
+  {
+    "id": 419,
+    "expression": "sin(x) + 11",
+    "assignments": {
+      "x": 1.15
+    },
+    "expected": 11.912763940260522
+  },
+  {
+    "id": 420,
+    "expression": "sqrt(x + 12)",
+    "assignments": {
+      "x": 1.2
+    },
+    "expected": 3.63318042491699
+  },
+  {
+    "id": 421,
+    "expression": "x + 13",
+    "assignments": {
+      "x": 1.25
+    },
+    "expected": 14.25
+  },
+  {
+    "id": 422,
+    "expression": "x * 14",
+    "assignments": {
+      "x": 1.3
+    },
+    "expected": 18.2
+  },
+  {
+    "id": 423,
+    "expression": "x ^ 2 + 15",
+    "assignments": {
+      "x": 1.35
+    },
+    "expected": 16.8225
+  },
+  {
+    "id": 424,
+    "expression": "sin(x) + 16",
+    "assignments": {
+      "x": 1.4
+    },
+    "expected": 16.98544972998846
+  },
+  {
+    "id": 425,
+    "expression": "sqrt(x + 17)",
+    "assignments": {
+      "x": 1.45
+    },
+    "expected": 4.295346318982906
+  },
+  {
+    "id": 426,
+    "expression": "x + 1",
+    "assignments": {
+      "x": 1.5
+    },
+    "expected": 2.5
+  },
+  {
+    "id": 427,
+    "expression": "x * 2",
+    "assignments": {
+      "x": 1.55
+    },
+    "expected": 3.1
+  },
+  {
+    "id": 428,
+    "expression": "x ^ 2 + 3",
+    "assignments": {
+      "x": 1.6
+    },
+    "expected": 5.5600000000000005
+  },
+  {
+    "id": 429,
+    "expression": "sin(x) + 4",
+    "assignments": {
+      "x": 1.65
+    },
+    "expected": 4.996865028453919
+  },
+  {
+    "id": 430,
+    "expression": "sqrt(x + 5)",
+    "assignments": {
+      "x": 1.7
+    },
+    "expected": 2.588435821108957
+  },
+  {
+    "id": 431,
+    "expression": "x + 6",
+    "assignments": {
+      "x": 1.75
+    },
+    "expected": 7.75
+  },
+  {
+    "id": 432,
+    "expression": "x * 7",
+    "assignments": {
+      "x": 1.8
+    },
+    "expected": 12.6
+  },
+  {
+    "id": 433,
+    "expression": "x ^ 2 + 8",
+    "assignments": {
+      "x": 1.85
+    },
+    "expected": 11.4225
+  },
+  {
+    "id": 434,
+    "expression": "sin(x) + 9",
+    "assignments": {
+      "x": 1.9
+    },
+    "expected": 9.946300087687414
+  },
+  {
+    "id": 435,
+    "expression": "sqrt(x + 10)",
+    "assignments": {
+      "x": 1.95
+    },
+    "expected": 3.456877203488721
+  },
+  {
+    "id": 436,
+    "expression": "x + 11",
+    "assignments": {
+      "x": 2
+    },
+    "expected": 13
+  },
+  {
+    "id": 437,
+    "expression": "x * 12",
+    "assignments": {
+      "x": 2.05
+    },
+    "expected": 24.599999999999998
+  },
+  {
+    "id": 438,
+    "expression": "x ^ 2 + 13",
+    "assignments": {
+      "x": 2.1
+    },
+    "expected": 17.41
+  },
+  {
+    "id": 439,
+    "expression": "sin(x) + 14",
+    "assignments": {
+      "x": 2.15
+    },
+    "expected": 14.836898790798498
+  },
+  {
+    "id": 440,
+    "expression": "sqrt(x + 15)",
+    "assignments": {
+      "x": 2.2
+    },
+    "expected": 4.147288270665544
+  },
+  {
+    "id": 441,
+    "expression": "x + 16",
+    "assignments": {
+      "x": 2.25
+    },
+    "expected": 18.25
+  },
+  {
+    "id": 442,
+    "expression": "x * 17",
+    "assignments": {
+      "x": 2.3
+    },
+    "expected": 39.099999999999994
+  },
+  {
+    "id": 443,
+    "expression": "x ^ 2 + 1",
+    "assignments": {
+      "x": 2.35
+    },
+    "expected": 6.522500000000001
+  },
+  {
+    "id": 444,
+    "expression": "sin(x) + 2",
+    "assignments": {
+      "x": 2.4
+    },
+    "expected": 2.675463180551151
+  },
+  {
+    "id": 445,
+    "expression": "sqrt(x + 3)",
+    "assignments": {
+      "x": 2.45
+    },
+    "expected": 2.3345235059857505
+  },
+  {
+    "id": 446,
+    "expression": "x + 4",
+    "assignments": {
+      "x": 2.5
+    },
+    "expected": 6.5
+  },
+  {
+    "id": 447,
+    "expression": "x * 5",
+    "assignments": {
+      "x": 2.55
+    },
+    "expected": 12.75
+  },
+  {
+    "id": 448,
+    "expression": "x ^ 2 + 6",
+    "assignments": {
+      "x": 2.6
+    },
+    "expected": 12.760000000000002
+  },
+  {
+    "id": 449,
+    "expression": "sin(x) + 7",
+    "assignments": {
+      "x": 2.65
+    },
+    "expected": 7.472030541289882
+  },
+  {
+    "id": 450,
+    "expression": "sqrt(x + 8)",
+    "assignments": {
+      "x": 2.7
+    },
+    "expected": 3.271085446759225
+  },
+  {
+    "id": 451,
+    "expression": "x + 9",
+    "assignments": {
+      "x": 2.75
+    },
+    "expected": 11.75
+  },
+  {
+    "id": 452,
+    "expression": "x * 10",
+    "assignments": {
+      "x": 2.8
+    },
+    "expected": 28
+  },
+  {
+    "id": 453,
+    "expression": "x ^ 2 + 11",
+    "assignments": {
+      "x": 2.85
+    },
+    "expected": 19.122500000000002
+  },
+  {
+    "id": 454,
+    "expression": "sin(x) + 12",
+    "assignments": {
+      "x": 2.9
+    },
+    "expected": 12.239249329213983
+  },
+  {
+    "id": 455,
+    "expression": "sqrt(x + 13)",
+    "assignments": {
+      "x": 2.95
+    },
+    "expected": 3.9937451095431715
+  },
+  {
+    "id": 456,
+    "expression": "x + 14",
+    "assignments": {
+      "x": 3
+    },
+    "expected": 17
+  },
+  {
+    "id": 457,
+    "expression": "x * 15",
+    "assignments": {
+      "x": 3.05
+    },
+    "expected": 45.75
+  },
+  {
+    "id": 458,
+    "expression": "x ^ 2 + 16",
+    "assignments": {
+      "x": 3.1
+    },
+    "expected": 25.61
+  },
+  {
+    "id": 459,
+    "expression": "sin(x) + 17",
+    "assignments": {
+      "x": 3.15
+    },
+    "expected": 16.99159275263285
+  },
+  {
+    "id": 460,
+    "expression": "sqrt(x + 1)",
+    "assignments": {
+      "x": 3.2
+    },
+    "expected": 2.04939015319192
+  },
+  {
+    "id": 461,
+    "expression": "x + 2",
+    "assignments": {
+      "x": 3.25
+    },
+    "expected": 5.25
+  },
+  {
+    "id": 462,
+    "expression": "x * 3",
+    "assignments": {
+      "x": 3.3
+    },
+    "expected": 9.899999999999999
+  },
+  {
+    "id": 463,
+    "expression": "x ^ 2 + 4",
+    "assignments": {
+      "x": 3.35
+    },
+    "expected": 15.2225
+  },
+  {
+    "id": 464,
+    "expression": "sin(x) + 5",
+    "assignments": {
+      "x": 3.4
+    },
+    "expected": 4.7444588979731686
+  },
+  {
+    "id": 465,
+    "expression": "sqrt(x + 6)",
+    "assignments": {
+      "x": 3.45
+    },
+    "expected": 3.0740852297878796
+  },
+  {
+    "id": 466,
+    "expression": "x + 7",
+    "assignments": {
+      "x": 3.5
+    },
+    "expected": 10.5
+  },
+  {
+    "id": 467,
+    "expression": "x * 8",
+    "assignments": {
+      "x": 3.55
+    },
+    "expected": 28.4
+  },
+  {
+    "id": 468,
+    "expression": "x ^ 2 + 9",
+    "assignments": {
+      "x": 3.6
+    },
+    "expected": 21.96
+  },
+  {
+    "id": 469,
+    "expression": "sin(x) + 10",
+    "assignments": {
+      "x": 3.65
+    },
+    "expected": 9.5132133513443
+  },
+  {
+    "id": 470,
+    "expression": "sqrt(x + 11)",
+    "assignments": {
+      "x": 3.7
+    },
+    "expected": 3.8340579025361627
+  },
+  {
+    "id": 471,
+    "expression": "x + 12",
+    "assignments": {
+      "x": 3.75
+    },
+    "expected": 15.75
+  },
+  {
+    "id": 472,
+    "expression": "x * 13",
+    "assignments": {
+      "x": 3.8
+    },
+    "expected": 49.4
+  },
+  {
+    "id": 473,
+    "expression": "x ^ 2 + 14",
+    "assignments": {
+      "x": 3.85
+    },
+    "expected": 28.8225
+  },
+  {
+    "id": 474,
+    "expression": "sin(x) + 15",
+    "assignments": {
+      "x": 3.9
+    },
+    "expected": 14.312233840816026
+  },
+  {
+    "id": 475,
+    "expression": "sqrt(x + 16)",
+    "assignments": {
+      "x": 3.95
+    },
+    "expected": 4.466542286825459
+  },
+  {
+    "id": 476,
+    "expression": "x + 17",
+    "assignments": {
+      "x": 4
+    },
+    "expected": 21
+  },
+  {
+    "id": 477,
+    "expression": "x * 1",
+    "assignments": {
+      "x": 4.05
+    },
+    "expected": 4.05
+  },
+  {
+    "id": 478,
+    "expression": "x ^ 2 + 2",
+    "assignments": {
+      "x": 4.1
+    },
+    "expected": 18.81
+  },
+  {
+    "id": 479,
+    "expression": "sin(x) + 3",
+    "assignments": {
+      "x": 4.15
+    },
+    "expected": 2.1540162989245535
+  },
+  {
+    "id": 480,
+    "expression": "sqrt(x + 4)",
+    "assignments": {
+      "x": 4.2
+    },
+    "expected": 2.8635642126552705
+  },
+  {
+    "id": 481,
+    "expression": "x + 5",
+    "assignments": {
+      "x": 4.25
+    },
+    "expected": 9.25
+  },
+  {
+    "id": 482,
+    "expression": "x * 6",
+    "assignments": {
+      "x": 4.3
+    },
+    "expected": 25.799999999999997
+  },
+  {
+    "id": 483,
+    "expression": "x ^ 2 + 7",
+    "assignments": {
+      "x": 4.35
+    },
+    "expected": 25.922499999999996
+  },
+  {
+    "id": 484,
+    "expression": "sin(x) + 8",
+    "assignments": {
+      "x": 4.4
+    },
+    "expected": 7.048397926110484
+  },
+  {
+    "id": 485,
+    "expression": "sqrt(x + 9)",
+    "assignments": {
+      "x": 4.45
+    },
+    "expected": 3.6674241641784495
+  },
+  {
+    "id": 486,
+    "expression": "x + 10",
+    "assignments": {
+      "x": 4.5
+    },
+    "expected": 14.5
+  },
+  {
+    "id": 487,
+    "expression": "x * 11",
+    "assignments": {
+      "x": 4.55
+    },
+    "expected": 50.05
+  },
+  {
+    "id": 488,
+    "expression": "x ^ 2 + 12",
+    "assignments": {
+      "x": 4.6
+    },
+    "expected": 33.16
+  },
+  {
+    "id": 489,
+    "expression": "sin(x) + 13",
+    "assignments": {
+      "x": 4.65
+    },
+    "expected": 12.00194556124112
+  },
+  {
+    "id": 490,
+    "expression": "sqrt(x + 14)",
+    "assignments": {
+      "x": 4.7
+    },
+    "expected": 4.324349662087931
+  },
+  {
+    "id": 491,
+    "expression": "x + 15",
+    "assignments": {
+      "x": 4.75
+    },
+    "expected": 19.75
+  },
+  {
+    "id": 492,
+    "expression": "x * 16",
+    "assignments": {
+      "x": 4.8
+    },
+    "expected": 76.8
+  },
+  {
+    "id": 493,
+    "expression": "x ^ 2 + 17",
+    "assignments": {
+      "x": 4.85
+    },
+    "expected": 40.522499999999994
+  },
+  {
+    "id": 494,
+    "expression": "sin(x) + 1",
+    "assignments": {
+      "x": 4.9
+    },
+    "expected": 0.017547387375667522
+  },
+  {
+    "id": 495,
+    "expression": "sqrt(x + 2)",
+    "assignments": {
+      "x": 4.95
+    },
+    "expected": 2.6362852652928135
+  },
+  {
+    "id": 496,
+    "expression": "x + 3",
+    "assignments": {
+      "x": 5
+    },
+    "expected": 8
+  },
+  {
+    "id": 497,
+    "expression": "x * 4",
+    "assignments": {
+      "x": 5.05
+    },
+    "expected": 20.2
+  },
+  {
+    "id": 498,
+    "expression": "x ^ 2 + 5",
+    "assignments": {
+      "x": 5.1
+    },
+    "expected": 31.009999999999998
+  },
+  {
+    "id": 499,
+    "expression": "sin(x) + 6",
+    "assignments": {
+      "x": 5.15
+    },
+    "expected": 5.094233358531295
+  },
+  {
+    "id": 500,
+    "expression": "sqrt(x + 7)",
+    "assignments": {
+      "x": 5.2
+    },
+    "expected": 3.492849839314596
+  }
+]

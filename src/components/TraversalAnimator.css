@@ -1,0 +1,222 @@
+.traversal-panel {
+    margin-top: 12px;
+    padding: 14px 0 2px;
+    border-top: 1px solid #edf0f5;
+    text-align: left;
+}
+
+.traversal-heading-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.traversal-eyebrow {
+    margin: 0 0 3px;
+    color: #718096;
+    font-size: 11px;
+    font-weight: 750;
+    letter-spacing: .09em;
+    text-transform: uppercase;
+}
+
+.traversal-panel h2 {
+    margin: 0;
+    color: var(--ink-strong);
+    font-size: 18px;
+}
+
+.traversal-count {
+    padding: 5px 9px;
+    border: 1px solid #e1e8f0;
+    border-radius: 999px;
+    color: #596a82;
+    font-size: 12px;
+    font-weight: 650;
+}
+
+.traversal-modes {
+    display: flex;
+    width: fit-content;
+    max-width: 100%;
+    margin: 14px auto 0;
+    padding: 3px;
+    gap: 3px;
+    border: 1px solid #e1e8f0;
+    border-radius: 10px;
+    background: #f7f9fc;
+}
+
+.traversal-panel button {
+    min-height: 36px;
+    padding: 7px 12px;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    background: transparent;
+    color: #4b5c73;
+    font-size: 13px;
+    font-weight: 650;
+    transition: color 160ms ease, background-color 160ms ease, border-color 160ms ease;
+}
+
+.traversal-panel button:hover:not(:disabled) {
+    background: #edf2fa;
+    color: #203c6b;
+}
+
+.traversal-modes button.selected {
+    border-color: #d2eee5;
+    background: #fff;
+    color: var(--teal);
+    box-shadow: 0 1px 3px rgb(25 43 74 / 8%);
+}
+
+.traversal-controls button {
+    min-width: 82px;
+    border-color: #d5deea;
+    background: #fff;
+    color: #34445d;
+}
+
+.traversal-controls .play-control {
+    border-color: var(--accent);
+    background: var(--accent);
+    color: #fff;
+}
+
+.traversal-controls .play-control:hover:not(:disabled) {
+    background: var(--accent-hover);
+    color: #fff;
+}
+
+.traversal-panel button:disabled {
+    cursor: not-allowed;
+    opacity: .45;
+}
+
+.traversal-progress {
+    height: 5px;
+    overflow: hidden;
+    margin-top: 12px;
+    border-radius: 99px;
+    background: #edf1f6;
+}
+
+.traversal-progress span {
+    display: block;
+    height: 100%;
+    border-radius: inherit;
+    background: var(--teal);
+    transition: width 220ms ease;
+}
+
+.traversal-status {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px 16px;
+    margin: 10px 0 0;
+    color: #687890;
+    font-size: 13px;
+}
+
+.traversal-status p {
+    margin: 0;
+}
+
+.traversal-step strong,
+.traversal-current strong {
+    color: #263956;
+}
+
+.traversal-current strong {
+    display: inline-flex;
+    min-width: 28px;
+    justify-content: center;
+    margin-left: 4px;
+    padding: 2px 7px;
+    border-radius: 6px;
+    background: var(--teal-soft);
+    color: #087f6b;
+}
+
+.traversal-controls {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 13px;
+}
+
+.traversal-result {
+    margin-top: 16px;
+    padding-top: 13px;
+    border-top: 1px solid #edf1f6;
+}
+
+.traversal-result-label {
+    margin: 0 0 9px;
+    color: #687890;
+    font-size: 12px;
+    font-weight: 650;
+}
+
+.traversal-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.traversal-token {
+    display: inline-flex;
+    min-width: 32px;
+    min-height: 29px;
+    align-items: center;
+    justify-content: center;
+    padding: 4px 8px;
+    border: 1px solid #dfe6ef;
+    border-radius: 7px;
+    background: #fff;
+    color: #43536a;
+    font-family: ui-monospace, Consolas, monospace;
+    font-size: 12px;
+    font-weight: 650;
+    transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease;
+}
+
+.traversal-token--visited {
+    border-color: #d5eee5;
+    background: #f3fbf8;
+    color: #337f70;
+}
+
+.traversal-token--current {
+    border-color: var(--teal);
+    background: var(--teal);
+    color: #fff;
+}
+
+@media (max-width: 480px) {
+    .traversal-modes {
+        width: 100%;
+    }
+
+    .traversal-modes button {
+        flex: 1;
+        padding-right: 6px;
+        padding-left: 6px;
+    }
+
+    .traversal-controls button {
+        min-width: calc(50% - 4px);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .traversal-panel button,
+    .traversal-progress span,
+    .traversal-token {
+        transition: none;
+    }
+}

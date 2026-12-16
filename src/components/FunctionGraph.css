@@ -1,0 +1,26 @@
+.function-graph { min-width: 0; text-align: left; }
+.graph-header { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 13px; }
+.graph-header h2 { margin: 0; color: var(--ink-strong); font-size: 17px; font-weight: 670; }
+.graph-subtitle { margin: 3px 0 0; color: #8995a6; font-size: 9px; }
+.graph-symbol { display: inline-flex; min-height: 27px; align-items: center; padding: 0 8px; border: 1px solid #f2e2cc; border-radius: 7px; background: var(--amber-soft); color: #ad701f; font-family: ui-monospace, Consolas, monospace; font-size: 10px; }
+.graph-controls { display: grid; grid-template-columns: repeat(5, minmax(80px, 1fr)); gap: 8px; margin: 0 0 12px; padding: 9px; border: 1px solid #f0e5d6; border-radius: 9px; background: #fffbf5; }
+.graph-controls label { display: grid; min-width: 0; gap: 5px; margin: 0; color: #69788e; font-size: 9px; font-weight: 650; }
+.graph-controls input { width: 100%; min-width: 0; height: 30px; padding: 4px 7px; border: 1px solid #eadcc8; border-radius: 7px; background: #fff; color: #34465e; font-size: 10px; }
+.graph-canvas { width: 100%; overflow: hidden; border: 1px solid #e4e9f0; border-radius: 11px; background: #fbfcfe; }
+.graph-canvas svg { display: block; width: 100%; min-height: 300px; background-color: #fffdfa; background-image: linear-gradient(#f1ebe2 1px, transparent 1px), linear-gradient(90deg, #f1ebe2 1px, transparent 1px); background-size: 40px 40px; }
+.graph-axis { stroke: #aeb8c4; stroke-width: 1.2; }
+.graph-line { fill: none; stroke: var(--blue); stroke-width: 2.5; vector-effect: non-scaling-stroke; }
+.graph-range { margin: 0; padding: 9px 12px; border-top: 1px solid #e9edf3; background: #fff; color: #77869a; font-family: ui-monospace, Consolas, monospace; font-size: 10px; }
+.graph-error { margin: 0 0 12px; padding: 9px 11px; border: 1px solid #f0dfdc; border-radius: 8px; background: #fcf7f6; color: #92504b; font-size: 11px; }
+
+@media (max-width: 950px) {
+    .graph-controls { grid-template-columns: repeat(3, minmax(90px, 1fr)); }
+}
+
+@media (max-width: 600px) {
+    .graph-header { align-items: flex-start; }
+    .graph-header > div { min-width: 0; }
+    .graph-subtitle { max-width: 220px; line-height: 1.4; }
+    .graph-controls { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; padding: 9px; }
+    .graph-canvas svg { min-height: 220px; }
+}
