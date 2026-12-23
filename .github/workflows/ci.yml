@@ -43,6 +43,7 @@ jobs:
         uses: leanprover/lean-action@v1
         with:
           auto-config: false
+          use-mathlib-cache: false
 
       - name: Compile formal proof
         run: lean lean/CalcTreeProof.lean
