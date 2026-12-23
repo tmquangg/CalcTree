@@ -1,0 +1,48 @@
+name: CalcTree CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Install locked dependencies
+        run: npm ci
+
+      - name: Run core tests
+        run: npm test
+
+      - name: Check source branch coverage
+        run: npm run test:coverage
+
+      - name: Check TypeScript
+        run: npm exec -- tsc --noEmit -p tsconfig.app.json
+
+      - name: Run ESLint
+        run: npm run lint
+
+      - name: Build production bundle
+        run: npm run build
+
+      - name: Set up Lean 4.37.0
+        uses: leanprover/lean-action@v1
+        with:
+          auto-config: false
+
+      - name: Compile formal proof
+        run: lean lean/CalcTreeProof.lean

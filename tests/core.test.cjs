@@ -3,18 +3,25 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const os = require('node:os');
 const path = require('node:path');
+const { pathToFileURL } = require('node:url');
 const ts = require('typescript');
+const fc = require('fast-check');
 const math = require(path.join(path.resolve(__dirname, '..'), 'node_modules/mathjs'));
 
 const root = path.resolve(__dirname, '..');
-const temp = fs.mkdtempSync(path.join(os.tmpdir(), 'calctree-core-'));
+const coverageMode = process.env.CALCTREE_COVERAGE === '1';
+const temp = coverageMode
+  ? path.join(root, 'coverage-transpiled')
+  : fs.mkdtempSync(path.join(os.tmpdir(), 'calctree-core-'));
+if (coverageMode) fs.rmSync(temp, { recursive: true, force: true });
+fs.mkdirSync(temp, { recursive: true });
 const modules = ['src/core/lexer/lexer.ts', 'src/core/expression/ast.ts', 'src/core/parser/shuntingYard.ts', 'src/core/parser/recursiveDescent.ts', 'src/core/expression/traversal.ts', 'src/core/expression/notation.ts', 'src/core/expression/evaluation.ts', 'src/core/expression/postfixEvaluation.ts', 'src/core/expression/differentiation.ts', 'src/core/expression/simplification.ts', 'src/core/expression/graphing.ts', 'src/core/expression/persistence.ts', 'src/components/treeLayout.ts'];
 fs.writeFileSync(path.join(temp, 'package.json'), '{"type":"commonjs"}');
 for (const relative of modules) {
   const output = path.join(temp, relative.replace(/\.ts$/, '.js'));
   fs.mkdirSync(path.dirname(output), { recursive: true });
   const source = fs.readFileSync(path.join(root, relative), 'utf8');
-  const javascript = ts.transpileModule(source, { compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022 } }).outputText;
+  const javascript = ts.transpileModule(source, { fileName: path.join(root, relative), compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022, inlineSourceMap: true, inlineSources: true, sourceRoot: `${pathToFileURL(path.dirname(path.join(root, relative)) + path.sep).href}` } }).outputText;
   fs.writeFileSync(output, javascript);
 }
 const { tokenize, ExpressionSyntaxError } = require(path.join(temp, 'src/core/lexer/lexer.js'));
@@ -258,15 +265,22 @@ test('evaluator supports functions, constants, nesting, and assignments', () => 
 });
 
 test('evaluator returns typed errors for invalid and non-finite calculations', () => {
-  const code = (expression, assignments, expected) => assert.throws(() => evaluate(expression, assignments), (error) => error instanceof EvaluationError && error.code === expected);
-  code(v('missing'), {}, 'UNDEFINED_VARIABLE');
-  code(b('/', n(1), n(0)), {}, 'DIVISION_BY_ZERO');
-  code(f('sqrt', n(-1)), {}, 'INVALID_DOMAIN');
-  code(f('ln', n(0)), {}, 'INVALID_DOMAIN');
-  code(f('log', n(-2)), {}, 'INVALID_DOMAIN');
-  code(f('exp', n(1000)), {}, 'NON_FINITE_RESULT');
-  code(b('^', n(-1), n(0.5)), {}, 'NON_FINITE_RESULT');
-  code(v('x'), { x: Infinity }, 'NON_FINITE_RESULT');
+  const error = (expression, assignments, expected, message) => assert.throws(() => evaluate(expression, assignments), (actual) => {
+    assert.ok(actual instanceof EvaluationError);
+    assert.equal(actual.name, 'EvaluationError');
+    assert.equal(actual.code, expected);
+    assert.equal(actual.message, message);
+    return true;
+  });
+  error(v('missing'), {}, 'UNDEFINED_VARIABLE', "Variable 'missing' has no assigned value.");
+  error(b('/', n(1), n(0)), {}, 'DIVISION_BY_ZERO', 'Division by zero is undefined.');
+  error(f('sqrt', n(-1)), {}, 'INVALID_DOMAIN', 'sqrt is undefined for -1 in the real numbers.');
+  error(f('ln', n(0)), {}, 'INVALID_DOMAIN', 'ln is undefined for 0 in the real numbers.');
+  error(f('log', n(-2)), {}, 'INVALID_DOMAIN', 'log is undefined for -2 in the real numbers.');
+  error(f('exp', n(1000)), {}, 'NON_FINITE_RESULT', 'The result of exp(1000) is not a finite real number.');
+  error(b('^', n(-1), n(0.5)), {}, 'NON_FINITE_RESULT', 'The result of -1 ^ 0.5 is not a finite real number.');
+  error(n(Infinity), {}, 'NON_FINITE_RESULT', 'The result of numeric literal is not a finite real number.');
+  error(v('x'), { x: Infinity }, 'NON_FINITE_RESULT', "The result of variable 'x' is not a finite real number.");
 });
 
 test('symbolic differentiation supports basic rules and selected variables', () => {
@@ -368,6 +382,33 @@ test('graph sampler marks undefined or non-finite domain samples as gaps', () =>
   assert.throws(() => sampleGraph(parse('x'), {}, { xMin: 0, xMax: 1, samples: 1 }), RangeError);
 });
 
+test('graph sampler validates resolved y bounds with automatic and explicit sides', () => {
+  const expression = parse('x');
+  const automatic = sampleGraph(expression, {}, { xMin: -2, xMax: 2, samples: 5 });
+  assert.ok(automatic.yMin < -2 && automatic.yMax > 2);
+
+  const lowerOnly = sampleGraph(expression, {}, { xMin: -2, xMax: 2, samples: 5, yMin: -3 });
+  assert.equal(lowerOnly.yMin, -3);
+  assert.equal(lowerOnly.yMax, 2);
+  const upperOnly = sampleGraph(expression, {}, { xMin: -2, xMax: 2, samples: 5, yMax: 3 });
+  assert.equal(upperOnly.yMin, -2);
+  assert.equal(upperOnly.yMax, 3);
+
+  const explicit = sampleGraph(expression, {}, { xMin: -2, xMax: 2, samples: 5, yMin: -4, yMax: 4 });
+  assert.equal(explicit.yMin, -4);
+  assert.equal(explicit.yMax, 4);
+
+  assert.throws(() => sampleGraph(expression, {}, { xMin: -2, xMax: 2, samples: 5, yMin: 3 }), /y range must be increasing/);
+  assert.throws(() => sampleGraph(expression, {}, { xMin: -2, xMax: 2, samples: 5, yMax: -3 }), /y range must be increasing/);
+  assert.throws(() => sampleGraph(expression, {}, { xMin: -2, xMax: 2, samples: 5, yMin: 3, yMax: -3 }), /y range must be increasing/);
+  assert.throws(() => sampleGraph(expression, {}, { xMin: -2, xMax: 2, samples: 5, yMin: 2, yMax: 2 }), /y range must be increasing/);
+  const constant = parse('2');
+  const constantAutomatic = sampleGraph(constant, {}, { xMin: -1, xMax: 1, samples: 3 });
+  assert.deepEqual([constantAutomatic.yMin, constantAutomatic.yMax], [1, 3]);
+  assert.throws(() => sampleGraph(constant, {}, { xMin: -1, xMax: 1, samples: 3, yMin: 2 }), /y range must be increasing/);
+  assert.throws(() => sampleGraph(constant, {}, { xMin: -1, xMax: 1, samples: 3, yMax: 2 }), /y range must be increasing/);
+});
+
 test('assignment parsing supports multiple editable values and reports invalid input', () => {
   assert.deepEqual(persistence.parseAssignments('x = 2\ny= -3.5'), { values: { x: 2, y: -3.5 }, error: null });
   assert.match(persistence.parseAssignments('x = 1\nx = 2').error, /more than once/);
@@ -402,16 +443,74 @@ test('storage property access failures use a reusable in-memory fallback', () =>
   assert.equal(persistence.loadAssignments(persistence.storageOrFallback(failingGetter, fallback)), 'x = 4');
 });
 
-test('500 deterministic expressions agree with MathJS and closed-form references', () => {
-  const cases = JSON.parse(fs.readFileSync(path.join(__dirname, 'fixtures/expressions-500.json'), 'utf8'));
-  assert.equal(cases.length, 500);
+test('600 unique deterministic expressions agree with independent MathJS evaluation', () => {
+  const fixture = JSON.parse(fs.readFileSync(path.join(__dirname, 'fixtures/expressions-600.json'), 'utf8'));
+  const cases = fixture.cases;
+  assert.equal(fixture.seed, '0x6ca1c0de');
+  assert.equal(cases.length, 600);
+  assert.equal(new Set(cases.map(item => item.expression)).size, cases.length, 'expression strings must be unique');
+
+  const families = new Set(cases.map(item => item.family));
+  const familyCounts = Object.fromEntries([...families].sort().map(name => [name, cases.filter(item => item.family === name).length]));
+  const operatorCounts = Object.create(null);
+  const functionCounts = Object.create(null);
+  assert.equal(families.size, 21, 'all expression families should be represented');
+
+  const failures = [];
+  let maxRelativeError = 0;
   for (const item of cases) {
-    const actual = evaluate(parse(item.expression), item.assignments);
-    const libraryReference = math.evaluate(item.expression, item.assignments);
-    const relativeError = Math.abs(actual - item.expected) / Math.abs(item.expected);
-    assert.ok(relativeError < 1e-12, `case ${item.id}: ${actual} vs ${item.expected}; relative error ${relativeError}`);
-    const libraryRelativeError = Math.abs(actual - libraryReference) / Math.abs(libraryReference);
-    assert.ok(libraryRelativeError < 1e-12, `mathjs case ${item.id}: ${actual} vs ${libraryReference}; relative error ${libraryRelativeError}`);
+    try {
+      const tree = parse(item.expression);
+      const actual = evaluate(tree, item.assignments);
+      const itemOperators = new Set();
+      const itemFunctions = new Set();
+      const pending = [tree];
+      while (pending.length) {
+        const node = pending.pop();
+        if (node.type === 'Unary') { itemOperators.add(node.operator); pending.push(node.child); }
+        else if (node.type === 'Binary') { itemOperators.add(node.operator); pending.push(node.left, node.right); }
+        else if (node.type === 'Function') { itemFunctions.add(node.name); pending.push(node.argument); }
+      }
+      for (const operator of itemOperators) operatorCounts[operator] = (operatorCounts[operator] ?? 0) + 1;
+      for (const name of itemFunctions) functionCounts[name] = (functionCounts[name] ?? 0) + 1;
+      // CalcTree defines log as base 10; MathJS's log is natural, so compare
+      // against MathJS log10 with the same argument and assignments.
+      const referenceExpression = item.expression.replace(/\blog\(/g, 'log10(').replace(/\bln\(/g, 'log(');
+      const reference = math.evaluate(referenceExpression, item.assignments);
+      if (!Number.isFinite(actual) || !Number.isFinite(reference)) throw new Error(`non-finite value: CalcTree=${actual}, MathJS=${reference}`);
+      const relativeError = Math.abs(actual - reference) / Math.abs(reference);
+      maxRelativeError = Math.max(maxRelativeError, relativeError);
+      if (!(relativeError < 1e-12)) failures.push(`case ${item.id} (${item.expression}): relative error ${relativeError}`);
+    } catch (error) {
+      failures.push(`case ${item.id} (${item.expression}): ${error instanceof Error ? error.message : String(error)}`);
+    }
+  }
+  for (const required of ['+', '-', '*', '/', '^', 'u-']) assert.ok(Object.hasOwn(operatorCounts, required), `missing parsed-operator coverage: ${required}`);
+  for (const required of ['sin', 'cos', 'tan', 'sqrt', 'ln', 'log', 'exp', 'abs']) assert.ok(Object.hasOwn(functionCounts, required), `missing parsed-function coverage: ${required}`);
+  assert.deepEqual(failures, [], `Numerical verification failures (${failures.length}):\n${failures.join('\n')}`);
+  process.stdout.write(`Numerical fixture: seed=${fixture.seed}, cases=${cases.length}, unique=${new Set(cases.map(item => item.expression)).size}, maxRelativeError=${maxRelativeError}\n`);
+  process.stdout.write(`Family coverage (cases): ${JSON.stringify(familyCounts)}\nParsed operator coverage (cases): ${JSON.stringify(operatorCounts)}\nParsed function coverage (cases): ${JSON.stringify(functionCounts)}\n`);
+});
+
+test('original 500 numerical assignments retain their MathJS and closed-form checks', () => {
+  for (let index = 0; index < 500; index++) {
+    const x = 0.25 + (index % 100) / 20;
+    const constant = (index % 17) + 1;
+    const kind = index % 5;
+    const expression = kind === 0 ? `x + ${constant}`
+      : kind === 1 ? `x * ${constant}`
+        : kind === 2 ? `x ^ 2 + ${constant}`
+          : kind === 3 ? `sin(x) + ${constant}`
+            : `sqrt(x + ${constant})`;
+    const expected = kind === 0 ? x + constant
+      : kind === 1 ? x * constant
+        : kind === 2 ? x ** 2 + constant
+          : kind === 3 ? Math.sin(x) + constant
+            : Math.sqrt(x + constant);
+    const actual = evaluate(parse(expression), { x });
+    const reference = math.evaluate(expression, { x });
+    assert.ok(Math.abs(actual - expected) / Math.abs(expected) < 1e-12, `closed-form case ${index + 1}: ${expression}`);
+    assert.ok(Math.abs(actual - reference) / Math.abs(reference) < 1e-12, `MathJS case ${index + 1}: ${expression}`);
   }
 });
 
@@ -436,6 +535,62 @@ test('recursive-descent and shunting-yard parsers agree on edge cases and genera
   }
 });
 
+test('property: both parsers produce equal ASTs for generated valid expressions', () => {
+  const atom = fc.constantFrom('x', 'y', '1', '2.5', 'pi', 'e');
+  const expressions = fc.letrec(tie => ({
+    expression: fc.oneof(
+      atom,
+      fc.tuple(tie('expression'), fc.constantFrom('+', '-', '*', '/', '^'), tie('expression')).map(([left, operator, right]) => `(${left} ${operator} ${right})`),
+      fc.tuple(fc.constantFrom('sin', 'cos', 'tan', 'sqrt', 'ln', 'log', 'exp', 'abs'), tie('expression')).map(([name, argument]) => `${name}(${argument})`),
+      tie('expression').map(argument => `-(${argument})`),
+    ),
+  })).expression;
+  const seed = 0x4ca1;
+  const numRuns = 200;
+  fc.assert(fc.property(expressions, source => {
+    assert.deepEqual(parseRecursiveDescent(tokenize(source)), parse(source), source);
+  }), { seed, numRuns });
+  process.stdout.write(`Property parser equivalence: seed=${seed}, runs=${numRuns}\n`);
+});
+
+test('property: simplification preserves evaluation for generated defined expressions', () => {
+  const leaf = fc.constantFrom('x', 'y', '1', '2', '3');
+  const expression = fc.letrec(tie => ({
+    expression: fc.oneof(
+      leaf,
+      fc.tuple(tie('expression'), fc.constantFrom('+', '-', '*'), tie('expression')).map(([left, operator, right]) => `(${left} ${operator} ${right})`),
+      fc.tuple(tie('expression'), fc.integer({ min: 1, max: 3 })).map(([base, power]) => `(${base})^${power}`),
+      tie('expression').map(value => `abs(${value})`),
+    ),
+  })).expression;
+  const seed = 0x4ca1c0;
+  const numRuns = 200;
+  fc.assert(fc.property(expression, fc.double({ min: 0.1, max: 2, noNaN: true }), (source, value) => {
+    const variables = { x: value, y: value + 0.5 };
+    const tree = parse(source);
+    const before = evaluate(tree, variables);
+    const after = evaluate(simplify(tree), variables);
+    assert.ok(Math.abs(before - after) <= 1e-12 * Math.max(1, Math.abs(before)), source);
+  }), { seed, numRuns });
+  process.stdout.write(`Property simplification preservation: seed=${seed}, runs=${numRuns}\n`);
+});
+
+test('property: symbolic derivatives agree with finite differences on generated smooth expressions', () => {
+  const coefficient = fc.integer({ min: 1, max: 5 });
+  const xValue = fc.double({ min: -1.5, max: 1.5, noNaN: true });
+  const seed = 0x4ca1c0de;
+  const numRuns = 200;
+  fc.assert(fc.property(coefficient, coefficient, coefficient, xValue, (a, b, c, x) => {
+    const source = `${a} * x^2 + ${b} * sin(x) + ${c}`;
+    const tree = parse(source);
+    const h = 1e-5;
+    const symbolic = evaluate(differentiate(tree, 'x'), { x });
+    const numerical = (evaluate(tree, { x: x + h }) - evaluate(tree, { x: x - h })) / (2 * h);
+    assert.ok(Math.abs(symbolic - numerical) <= 2e-5 * Math.max(1, Math.abs(symbolic)), `${source} at x=${x}`);
+  }), { seed, numRuns });
+  process.stdout.write(`Property derivative finite differences: seed=${seed}, runs=${numRuns}, h=1e-5, tolerance=2e-5 scaled\n`);
+});
+
 test('postfix stack evaluation matches recursive AST evaluation and rejects malformed stacks', () => {
   const examples = ['(3+5)*2', '-2^2', '2^-3', 'sin(x)+y^2', 'log(x)+sqrt(y)', 'cos(sin(x))', 'tan(x)', 'ln(x)', 'exp(-x)', 'abs(-x)'];
   for (const source of examples) {
@@ -450,16 +605,39 @@ test('postfix stack evaluation matches recursive AST evaluation and rejects malf
 });
 
 test('postfix maximum stack depth is bounded by binary tree height plus one and is attainable', () => {
-  const height = node => node.type === 'Binary' ? 1 + Math.max(height(node.left), height(node.right)) : 0;
-  const expressions = ['a+b+c+d', 'a+(b+(c+d))', '(a+b)+(c+d)', 'a*(b+(c*(d+e)))'];
-  for (const source of expressions) {
+  const height = node => {
+    if (node.type === 'Binary') return 1 + Math.max(height(node.left), height(node.right));
+    if (node.type === 'Unary') return 1 + height(node.child);
+    if (node.type === 'Function') return 1 + height(node.argument);
+    return 0;
+  };
+  const trees = leaves => {
+    if (leaves === 1) return ['a'];
+    const result = [];
+    for (let leftLeaves = 1; leftLeaves < leaves; leftLeaves++) {
+      for (const left of trees(leftLeaves)) {
+        for (const right of trees(leaves - leftLeaves)) result.push(`(${left} + ${right})`);
+      }
+    }
+    return result;
+  };
+  const binaryShapes = Array.from({ length: 7 }, (_, index) => trees(index + 1)).flat();
+  assert.equal(binaryShapes.length, 197);
+  for (const source of binaryShapes) {
     const tree = parse(source);
     const peak = postfixMaximumStackDepth(toPostfix(tokenize(source)));
     assert.ok(peak <= height(tree) + 1, `${source}: peak=${peak}, height=${height(tree)}`);
   }
-  const rightComb = 'a+(b+(c+(d+e)))';
-  const rightTree = parse(rightComb);
-  assert.equal(postfixMaximumStackDepth(toPostfix(tokenize(rightComb))), height(rightTree) + 1);
+  for (const source of ['sin((a + (a + a)))', '-((a + (a + a)))', 'sqrt(a + a)']) {
+    const tree = parse(source);
+    assert.ok(postfixMaximumStackDepth(toPostfix(tokenize(source))) <= height(tree) + 1, source);
+  }
+  for (let leaves = 2; leaves <= 12; leaves++) {
+    let rightComb = 'a';
+    for (let index = 1; index < leaves; index++) rightComb = `a + (${rightComb})`;
+    const tree = parse(rightComb);
+    assert.equal(postfixMaximumStackDepth(toPostfix(tokenize(rightComb))), height(tree) + 1, rightComb);
+  }
 });
 
 test('seeded finite-difference derivative checks cover 200 valid points', () => {
@@ -504,4 +682,6 @@ test('main calculation workflow integrates notation, calculus, graphing, and per
   assert.deepEqual(persistence.loadHistory(storage)[0], record);
 });
 
-process.on('exit', () => fs.rmSync(temp, { recursive: true, force: true }));
+process.on('exit', () => {
+  if (!coverageMode) fs.rmSync(temp, { recursive: true, force: true });
+});

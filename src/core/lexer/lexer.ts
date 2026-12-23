@@ -23,6 +23,21 @@ export class ExpressionSyntaxError extends Error {
     }
 }
 
+function isDigitOrDot(input: string, index: number): boolean {
+    const code = input.charCodeAt(index);
+    return code === 46 || (code >= 48 && code <= 57);
+}
+
+function isIdentifierStart(input: string, index: number): boolean {
+    const code = input.charCodeAt(index);
+    return code === 95 || (code >= 65 && code <= 90) || (code >= 97 && code <= 122);
+}
+
+function isIdentifierPart(input: string, index: number): boolean {
+    const code = input.charCodeAt(index);
+    return isIdentifierStart(input, index) || (code >= 48 && code <= 57);
+}
+
 export function tokenize(input: string): Token[] {
     const tokens: Token[] = [];
 
@@ -38,9 +53,9 @@ export function tokenize(input: string): Token[] {
         }
 
         // 2. Đọc số
-        if (/[0-9.]/.test(char)) {
+        if (isDigitOrDot(input, i)) {
             const start = i;
-            while (i < input.length && /[0-9.]/.test(input[i])) i++;
+            while (i < input.length && isDigitOrDot(input, i)) i++;
 
             const value = input.slice(start, i);
 
@@ -58,12 +73,12 @@ export function tokenize(input: string): Token[] {
         }
 
         // 3. Đọc tên biến hoặc tên hàm
-        if (/[a-zA-Z_]/.test(char)) {
+        if (isIdentifierStart(input, i)) {
             const start = i;
 
             while (
                 i < input.length &&
-                /[a-zA-Z0-9_]/.test(input[i])
+                isIdentifierPart(input, i)
             ) {
                 i++;
             }

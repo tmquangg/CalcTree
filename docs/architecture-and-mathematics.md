@@ -51,7 +51,7 @@ For a postfix encoding of expression tree T, stack evaluation preserves this inv
 
 ### Postfix maximum stack depth bound
 
-Define binary-tree height in edges, with a leaf at height 0. For every binary expression tree of height h, postfix stack depth is at most h+1. Induction: a leaf reaches depth 1. At a binary node, postfix evaluates the left child to one value, then evaluates the right child with one extra live value below its temporary stack. The right child has height at most h-1, so its peak is at most 1+(h-1+1)=h+1; after the binary operator, one value remains. The left subtree peak is at most h, so the whole peak is at most h+1. The bound is attainable: the right-comb tree `a+(b+(c+d))` has height 3 and postfix `a b c d + + +`, whose stack reaches depth 4. The test harness checks this bound on representative binary trees and checks equality for an n-ary right comb.
+Define expression-tree height in edges, with a leaf at height 0. For every expression tree of height h, postfix numeric stack depth is at most h+1. Induction: a leaf reaches depth 1. A unary/function node preserves stack depth while its child is processed, so its peak is at most the child's height plus one, no greater than h+1. At a binary node, postfix evaluates the left child to one value, then evaluates the right child with one extra live value below its temporary stack. The right child has height at most h-1, so its peak is at most 1+(h-1+1)=h+1; after the binary operator, one value remains. The left subtree peak is at most h, so the whole peak is at most h+1. The bound is attainable: the right-comb tree `a+(b+(c+d))` has height 3 and postfix `a b c d + + +`, whose stack reaches depth 4. Tests exhaustively check all ordered binary tree shapes with up to seven leaves (197 shapes), plus unary/function wrappers, and right combs through 12 leaves. This finite test supports but does not prove the bound for all trees; the induction argument remains informal.
 
 ### Differentiation example
 
@@ -67,7 +67,7 @@ The implementation is one recursive postorder pass, not an open-ended rewrite lo
 
 The shunting-yard stack contains operators not yet safe to emit; the output contains operands and operators whose precedence/associativity is settled. On encountering an operator, higher-precedence stacked operators (or equal-precedence operators for left-associative input) are emitted first. Right-associative `^` is not popped on equal precedence. Parenthesized regions bound stack popping. Therefore postfix preserves the grammar’s grouping under the configured precedence table, and the postfix builder creates the corresponding ordered operator tree.
 
-For recursive descent, induction on grammar productions shows `primary` builds the corresponding leaf, grouped expression, or function subtree; `power` attaches an exponent with a unary-expression right operand, yielding right associativity; `unary` wraps signs around powers; and the left folds in `product` and `sum` create left-associative trees at successively lower precedence. Thus valid input has a unique tree under this grammar. Deterministic generated tests compare its AST to shunting-yard output for 400 generated expressions and 14 specified edge examples. These arguments are informal and test-supported, not a machine-checked equivalence proof.
+For recursive descent, induction on grammar productions shows `primary` builds the corresponding leaf, grouped expression, or function subtree; `power` attaches an exponent with a unary-expression right operand, yielding right associativity; `unary` wraps signs around powers; and the left folds in `product` and `sum` create left-associative trees at successively lower precedence. Thus valid input has a unique tree under this grammar. Deterministic generated tests compare its AST to shunting-yard output for 400 generated expressions and 15 specified valid examples; eight malformed examples are separately checked for recursive-descent syntax errors. These arguments are informal and test-supported, not a machine-checked equivalence proof.
 
 ### Recursive evaluator (structural induction)
 
@@ -79,16 +79,16 @@ For leaves, the constant and selected-variable rules are exact. Assume recursive
 
 ## Numeric experiment and limitations
 
-`tests/generate-500-expressions.cjs` deterministically creates `tests/fixtures/expressions-500.json` containing 500 cases from five expression families. The test compares CalcTree evaluation with the independently parsed/evaluated `mathjs` 15.3.0 library and precomputed closed-form JavaScript references. It asserts relative error below `1e-12`. The deterministic derivative experiment uses seed `0xdecafbad`, 200 sample points across polynomial, trigonometric, logarithmic, square-root, and exponential/quotient families. It excludes invalid domains by sampling positive inputs for `ln`/`sqrt` and a range away from the quotient pole; symbolic values are checked to `1e-10` relative-scaled tolerance and central finite differences (step `1e-5`) to `2e-5`. This is reproducible numerical evidence, not proof.
+`tests/generate-600-expressions.cjs` deterministically creates `tests/fixtures/expressions-600.json` containing 600 unique source strings, using fixed seed `0x6ca1c0de`, 21 expression families, and assignments for two variables. The test compares CalcTree evaluation with independently parsed/evaluated MathJS 15.3.0, translating CalcTree's `ln`/base-10 `log` names to MathJS's corresponding `log`/`log10` functions. It asserts relative error below `1e-12` and reports all failures rather than skipping invalid cases. Coverage includes all five binary operators, unary minus, all eight functions, nested calls and parentheses, right-associative powers, and valid boundary values for tangent, square root, and logarithm. The deterministic derivative experiment uses seed `0xdecafbad`, 200 sample points across polynomial, trigonometric, logarithmic, square-root, and exponential/quotient families. It excludes invalid domains by sampling positive inputs for `ln`/`sqrt` and a range away from the quotient pole; symbolic values are checked to `1e-10` relative-scaled tolerance and central finite differences (step `1e-5`) to `2e-5`. This is reproducible numerical evidence, not proof.
 
-`node benchmarks/core.bench.cjs` performs two warmups and seven measured runs per operation; the reported statistic is the median. A representative run on Node v24.24.0 (times in milliseconds; measurements are noisy and hardware/process specific):
+`npm run benchmark` performs two warmups and seven measured runs per operation and reports the median and interquartile range (IQR, Q3 minus Q1 using linear interpolation). It also records Node/npm/V8, TypeScript, MathJS and Vite versions, platform, CPU, logical core count, and memory. The table below is an earlier representative snapshot and is historical; use the current dated R3/R8 evidence in `docs/FINAL_AUDIT_REPORT.md` for the latest results. `npm run benchmark:profile` runs 100 operation iterations per profiler sample using Node's built-in CPU profiler. Timings are local and hardware/process specific.
 
 | Terms | Input chars | Shunting parse | Recursive descent | Evaluation | Differentiation | Simplification |
 |---:|---:|---:|---:|---:|---:|---:|
-| 10 | 98 | 0.0396 | 0.0409 | 0.0078 | 0.0036 | 0.0078 |
-| 50 | 538 | 0.2288 | 0.1728 | 0.0442 | 0.0200 | 0.0307 |
-| 100 | 1089 | 0.1935 | 0.2114 | 0.0316 | 0.0355 | 0.0198 |
-| 200 | 2289 | 0.2600 | 0.2995 | 0.0771 | 0.0132 | 0.0317 |
+| 10 | 98 | 0.0275 | 0.0269 | 0.0049 | 0.0037 | 0.0072 |
+| 50 | 538 | 0.1237 | 0.1037 | 0.0320 | 0.0118 | 0.0358 |
+| 100 | 1089 | 0.1428 | 0.0873 | 0.0237 | 0.0258 | 0.0159 |
+| 200 | 2289 | 0.3488 | 0.1421 | 0.0472 | 0.0077 | 0.0198 |
 
 These small timings are exploratory empirical observations, not a guarantee and not a formal performance validation for mobile browsers. The non-monotonic samples show measurement noise and runtime effects; asymptotic claims in the table are theoretical.
 

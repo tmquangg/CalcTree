@@ -1,0 +1,9428 @@
+{
+  "seed": "0x6ca1c0de",
+  "cases": [
+    {
+      "id": 1,
+      "expression": "x + y - 1",
+      "assignments": {
+        "x": -1.39250803,
+        "y": 0.81019868
+      },
+      "family": "sum-difference",
+      "operators": [
+        "+",
+        "-"
+      ],
+      "functions": []
+    },
+    {
+      "id": 2,
+      "expression": "(x - y) * 2",
+      "assignments": {
+        "x": -1.13924144,
+        "y": 0.40208992
+      },
+      "family": "product",
+      "operators": [
+        "-",
+        "*"
+      ],
+      "functions": []
+    },
+    {
+      "id": 3,
+      "expression": "-(x + 3) / (abs(y) + 1)",
+      "assignments": {
+        "x": -0.05045027,
+        "y": 2.48693466
+      },
+      "family": "quotient",
+      "operators": [
+        "+",
+        "/",
+        "u-"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "x ^ 2 + y + 4",
+      "assignments": {
+        "x": -0.62981383,
+        "y": 2.34898139
+      },
+      "family": "power-and-sum",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 5,
+      "expression": "2 ^ (x ^ 2) + 5",
+      "assignments": {
+        "x": 0.73649149,
+        "y": 2.70732751
+      },
+      "family": "right-power",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 6,
+      "expression": "sin(x) + cos(y) + 6",
+      "assignments": {
+        "x": -1.42576081,
+        "y": 0.73733831
+      },
+      "family": "trigonometric-pair",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sin",
+        "cos"
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "tan(x / 3) + 7",
+      "assignments": {
+        "x": 0,
+        "y": 2.85189195
+      },
+      "family": "tangent",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "tan"
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "sqrt(x ^ 2 + y + 8)",
+      "assignments": {
+        "x": 1.19119724,
+        "y": 1.81273228
+      },
+      "family": "square-root",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": [
+        "sqrt"
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "ln(y + 9) + 9",
+      "assignments": {
+        "x": -0.1331112,
+        "y": 0.33083457
+      },
+      "family": "natural-log",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "ln"
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "log(y + 10) + 10",
+      "assignments": {
+        "x": 1.35091141,
+        "y": 2.0419841
+      },
+      "family": "base-ten-log",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "log"
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "exp(x / 10) + 11",
+      "assignments": {
+        "x": 0.96874956,
+        "y": 1.10660938
+      },
+      "family": "exponential",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "exp"
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "abs(x - y) + 12",
+      "assignments": {
+        "x": 0.30348351,
+        "y": 0.15317536
+      },
+      "family": "absolute-value",
+      "operators": [
+        "-",
+        "+"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 13,
+      "expression": "cos(sin(x) + sqrt(y + 13)) + 13",
+      "assignments": {
+        "x": -0.00736812,
+        "y": 1.80900268
+      },
+      "family": "nested-functions",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "cos",
+        "sin",
+        "sqrt"
+      ]
+    },
+    {
+      "id": 14,
+      "expression": "sqrt(abs(x) + ln(y + 14)) + 14",
+      "assignments": {
+        "x": -1.36912506,
+        "y": 0.36311123
+      },
+      "family": "nested-logarithm",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sqrt",
+        "abs",
+        "ln"
+      ]
+    },
+    {
+      "id": 15,
+      "expression": "(x + y * 15) / (abs(y) + 15) + 1",
+      "assignments": {
+        "x": 1.26974756,
+        "y": 1.7794659
+      },
+      "family": "mixed-fraction",
+      "operators": [
+        "+",
+        "*",
+        "/"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 16,
+      "expression": "(-x) ^ 2 + y + 16",
+      "assignments": {
+        "x": -1.36667975,
+        "y": 2.59770313
+      },
+      "family": "negative-base-square",
+      "operators": [
+        "u-",
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 17,
+      "expression": "(x + 17) ^ (y ^ 2)",
+      "assignments": {
+        "x": 1.28900417,
+        "y": 2.86891534
+      },
+      "family": "nested-power",
+      "operators": [
+        "+",
+        "^"
+      ],
+      "functions": []
+    },
+    {
+      "id": 18,
+      "expression": "exp(sin(x / 5)) + log(abs(y) + 18)",
+      "assignments": {
+        "x": -0.68757959,
+        "y": 2.79824007
+      },
+      "family": "mixed-function-chain",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "exp",
+        "sin",
+        "log",
+        "abs"
+      ]
+    },
+    {
+      "id": 19,
+      "expression": "(x - (y - 19)) * (abs(x) + 1)",
+      "assignments": {
+        "x": -1.34773371,
+        "y": 2.75071732
+      },
+      "family": "parenthesized-subtraction",
+      "operators": [
+        "-",
+        "*",
+        "+"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 20,
+      "expression": "sqrt(y) + abs(x) + 20",
+      "assignments": {
+        "x": 0.12279079,
+        "y": 0
+      },
+      "family": "boundary-safe-root",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sqrt",
+        "abs"
+      ]
+    },
+    {
+      "id": 21,
+      "expression": "ln(y) + 21",
+      "assignments": {
+        "x": 0.91535891,
+        "y": 1
+      },
+      "family": "boundary-logarithm",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "ln"
+      ]
+    },
+    {
+      "id": 22,
+      "expression": "x + y - 22",
+      "assignments": {
+        "x": 0.41413875,
+        "y": 0.5592922
+      },
+      "family": "sum-difference",
+      "operators": [
+        "+",
+        "-"
+      ],
+      "functions": []
+    },
+    {
+      "id": 23,
+      "expression": "(x - y) * 23",
+      "assignments": {
+        "x": -0.88831194,
+        "y": 0.81255485
+      },
+      "family": "product",
+      "operators": [
+        "-",
+        "*"
+      ],
+      "functions": []
+    },
+    {
+      "id": 24,
+      "expression": "-(x + 24) / (abs(y) + 1)",
+      "assignments": {
+        "x": 0.23564599,
+        "y": 2.86003221
+      },
+      "family": "quotient",
+      "operators": [
+        "+",
+        "/",
+        "u-"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 25,
+      "expression": "x ^ 2 + y + 25",
+      "assignments": {
+        "x": -1.49464643,
+        "y": 1.87791313
+      },
+      "family": "power-and-sum",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 26,
+      "expression": "2 ^ (x ^ 2) + 26",
+      "assignments": {
+        "x": -0.07546944,
+        "y": 0.48343032
+      },
+      "family": "right-power",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 27,
+      "expression": "sin(x) + cos(y) + 27",
+      "assignments": {
+        "x": -0.12937093,
+        "y": 1.10103873
+      },
+      "family": "trigonometric-pair",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sin",
+        "cos"
+      ]
+    },
+    {
+      "id": 28,
+      "expression": "tan(x / 3) + 28",
+      "assignments": {
+        "x": 0,
+        "y": 0.98065011
+      },
+      "family": "tangent",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "tan"
+      ]
+    },
+    {
+      "id": 29,
+      "expression": "sqrt(x ^ 2 + y + 29)",
+      "assignments": {
+        "x": 0.34468417,
+        "y": 2.63913339
+      },
+      "family": "square-root",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": [
+        "sqrt"
+      ]
+    },
+    {
+      "id": 30,
+      "expression": "ln(y + 30) + 30",
+      "assignments": {
+        "x": 0.83911547,
+        "y": 2.89077303
+      },
+      "family": "natural-log",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "ln"
+      ]
+    },
+    {
+      "id": 31,
+      "expression": "log(y + 31) + 31",
+      "assignments": {
+        "x": -0.34957621,
+        "y": 0.8999068
+      },
+      "family": "base-ten-log",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "log"
+      ]
+    },
+    {
+      "id": 32,
+      "expression": "exp(x / 10) + 32",
+      "assignments": {
+        "x": 0.14250737,
+        "y": 2.30141554
+      },
+      "family": "exponential",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "exp"
+      ]
+    },
+    {
+      "id": 33,
+      "expression": "abs(x - y) + 33",
+      "assignments": {
+        "x": 1.2363197,
+        "y": 1.28898563
+      },
+      "family": "absolute-value",
+      "operators": [
+        "-",
+        "+"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 34,
+      "expression": "cos(sin(x) + sqrt(y + 34)) + 34",
+      "assignments": {
+        "x": 0.38504154,
+        "y": 2.48898474
+      },
+      "family": "nested-functions",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "cos",
+        "sin",
+        "sqrt"
+      ]
+    },
+    {
+      "id": 35,
+      "expression": "sqrt(abs(x) + ln(y + 35)) + 35",
+      "assignments": {
+        "x": -1.36989071,
+        "y": 0.91625813
+      },
+      "family": "nested-logarithm",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sqrt",
+        "abs",
+        "ln"
+      ]
+    },
+    {
+      "id": 36,
+      "expression": "(x + y * 36) / (abs(y) + 36) + 1",
+      "assignments": {
+        "x": 0.650087,
+        "y": 0.31904166
+      },
+      "family": "mixed-fraction",
+      "operators": [
+        "+",
+        "*",
+        "/"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 37,
+      "expression": "(-x) ^ 2 + y + 37",
+      "assignments": {
+        "x": 1.05323646,
+        "y": 0.66037305
+      },
+      "family": "negative-base-square",
+      "operators": [
+        "u-",
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 38,
+      "expression": "(x + 38) ^ (y ^ 2)",
+      "assignments": {
+        "x": 0.43319462,
+        "y": 0.52474046
+      },
+      "family": "nested-power",
+      "operators": [
+        "+",
+        "^"
+      ],
+      "functions": []
+    },
+    {
+      "id": 39,
+      "expression": "exp(sin(x / 5)) + log(abs(y) + 39)",
+      "assignments": {
+        "x": 0.0929097,
+        "y": 2.72811157
+      },
+      "family": "mixed-function-chain",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "exp",
+        "sin",
+        "log",
+        "abs"
+      ]
+    },
+    {
+      "id": 40,
+      "expression": "(x - (y - 40)) * (abs(x) + 1)",
+      "assignments": {
+        "x": -0.46758305,
+        "y": 0.5688128
+      },
+      "family": "parenthesized-subtraction",
+      "operators": [
+        "-",
+        "*",
+        "+"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 41,
+      "expression": "sqrt(y) + abs(x) + 41",
+      "assignments": {
+        "x": -1.02134756,
+        "y": 0
+      },
+      "family": "boundary-safe-root",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sqrt",
+        "abs"
+      ]
+    },
+    {
+      "id": 42,
+      "expression": "ln(y) + 42",
+      "assignments": {
+        "x": 0.09780772,
+        "y": 1
+      },
+      "family": "boundary-logarithm",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "ln"
+      ]
+    },
+    {
+      "id": 43,
+      "expression": "x + y - 43",
+      "assignments": {
+        "x": -1.23977951,
+        "y": 1.25383938
+      },
+      "family": "sum-difference",
+      "operators": [
+        "+",
+        "-"
+      ],
+      "functions": []
+    },
+    {
+      "id": 44,
+      "expression": "(x - y) * 44",
+      "assignments": {
+        "x": 0.01197608,
+        "y": 1.7088618
+      },
+      "family": "product",
+      "operators": [
+        "-",
+        "*"
+      ],
+      "functions": []
+    },
+    {
+      "id": 45,
+      "expression": "-(x + 45) / (abs(y) + 1)",
+      "assignments": {
+        "x": 1.43376173,
+        "y": 1.47549841
+      },
+      "family": "quotient",
+      "operators": [
+        "+",
+        "/",
+        "u-"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 46,
+      "expression": "x ^ 2 + y + 46",
+      "assignments": {
+        "x": 0.52357041,
+        "y": 1.27755115
+      },
+      "family": "power-and-sum",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 47,
+      "expression": "2 ^ (x ^ 2) + 47",
+      "assignments": {
+        "x": 0.81309293,
+        "y": 1.74347578
+      },
+      "family": "right-power",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 48,
+      "expression": "sin(x) + cos(y) + 48",
+      "assignments": {
+        "x": 0.80556699,
+        "y": 2.60132236
+      },
+      "family": "trigonometric-pair",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sin",
+        "cos"
+      ]
+    },
+    {
+      "id": 49,
+      "expression": "tan(x / 3) + 49",
+      "assignments": {
+        "x": 0,
+        "y": 1.21166322
+      },
+      "family": "tangent",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "tan"
+      ]
+    },
+    {
+      "id": 50,
+      "expression": "sqrt(x ^ 2 + y + 50)",
+      "assignments": {
+        "x": 0.86023816,
+        "y": 2.15244284
+      },
+      "family": "square-root",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": [
+        "sqrt"
+      ]
+    },
+    {
+      "id": 51,
+      "expression": "ln(y + 51) + 51",
+      "assignments": {
+        "x": 0.60121841,
+        "y": 2.2919006
+      },
+      "family": "natural-log",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "ln"
+      ]
+    },
+    {
+      "id": 52,
+      "expression": "log(y + 52) + 52",
+      "assignments": {
+        "x": -1.05732462,
+        "y": 2.94035636
+      },
+      "family": "base-ten-log",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "log"
+      ]
+    },
+    {
+      "id": 53,
+      "expression": "exp(x / 10) + 53",
+      "assignments": {
+        "x": 0.18662315,
+        "y": 0.15558414
+      },
+      "family": "exponential",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "exp"
+      ]
+    },
+    {
+      "id": 54,
+      "expression": "abs(x - y) + 54",
+      "assignments": {
+        "x": 0.42474175,
+        "y": 0.51160667
+      },
+      "family": "absolute-value",
+      "operators": [
+        "-",
+        "+"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 55,
+      "expression": "cos(sin(x) + sqrt(y + 55)) + 55",
+      "assignments": {
+        "x": 1.03941282,
+        "y": 0.87389782
+      },
+      "family": "nested-functions",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "cos",
+        "sin",
+        "sqrt"
+      ]
+    },
+    {
+      "id": 56,
+      "expression": "sqrt(abs(x) + ln(y + 56)) + 56",
+      "assignments": {
+        "x": -1.22867057,
+        "y": 0.37705623
+      },
+      "family": "nested-logarithm",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sqrt",
+        "abs",
+        "ln"
+      ]
+    },
+    {
+      "id": 57,
+      "expression": "(x + y * 57) / (abs(y) + 57) + 1",
+      "assignments": {
+        "x": -0.50874682,
+        "y": 2.42088642
+      },
+      "family": "mixed-fraction",
+      "operators": [
+        "+",
+        "*",
+        "/"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 58,
+      "expression": "(-x) ^ 2 + y + 58",
+      "assignments": {
+        "x": 1.05079661,
+        "y": 1.45936842
+      },
+      "family": "negative-base-square",
+      "operators": [
+        "u-",
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 59,
+      "expression": "(x + 59) ^ (y ^ 2)",
+      "assignments": {
+        "x": -0.30839903,
+        "y": 0.35108922
+      },
+      "family": "nested-power",
+      "operators": [
+        "+",
+        "^"
+      ],
+      "functions": []
+    },
+    {
+      "id": 60,
+      "expression": "exp(sin(x / 5)) + log(abs(y) + 60)",
+      "assignments": {
+        "x": 0.15145919,
+        "y": 1.84122231
+      },
+      "family": "mixed-function-chain",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "exp",
+        "sin",
+        "log",
+        "abs"
+      ]
+    },
+    {
+      "id": 61,
+      "expression": "(x - (y - 61)) * (abs(x) + 1)",
+      "assignments": {
+        "x": 1.00730107,
+        "y": 1.05095297
+      },
+      "family": "parenthesized-subtraction",
+      "operators": [
+        "-",
+        "*",
+        "+"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 62,
+      "expression": "sqrt(y) + abs(x) + 62",
+      "assignments": {
+        "x": 0.62601222,
+        "y": 0
+      },
+      "family": "boundary-safe-root",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sqrt",
+        "abs"
+      ]
+    },
+    {
+      "id": 63,
+      "expression": "ln(y) + 63",
+      "assignments": {
+        "x": 0.54230089,
+        "y": 1
+      },
+      "family": "boundary-logarithm",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "ln"
+      ]
+    },
+    {
+      "id": 64,
+      "expression": "x + y - 64",
+      "assignments": {
+        "x": -1.16424407,
+        "y": 1.86001514
+      },
+      "family": "sum-difference",
+      "operators": [
+        "+",
+        "-"
+      ],
+      "functions": []
+    },
+    {
+      "id": 65,
+      "expression": "(x - y) * 65",
+      "assignments": {
+        "x": 0.32435688,
+        "y": 1.37117052
+      },
+      "family": "product",
+      "operators": [
+        "-",
+        "*"
+      ],
+      "functions": []
+    },
+    {
+      "id": 66,
+      "expression": "-(x + 66) / (abs(y) + 1)",
+      "assignments": {
+        "x": -1.18349851,
+        "y": 1.37845201
+      },
+      "family": "quotient",
+      "operators": [
+        "+",
+        "/",
+        "u-"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 67,
+      "expression": "x ^ 2 + y + 67",
+      "assignments": {
+        "x": 0.45560828,
+        "y": 0.61645697
+      },
+      "family": "power-and-sum",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 68,
+      "expression": "2 ^ (x ^ 2) + 68",
+      "assignments": {
+        "x": -0.96196849,
+        "y": 1.62348283
+      },
+      "family": "right-power",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 69,
+      "expression": "sin(x) + cos(y) + 69",
+      "assignments": {
+        "x": -0.72610698,
+        "y": 1.01305066
+      },
+      "family": "trigonometric-pair",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sin",
+        "cos"
+      ]
+    },
+    {
+      "id": 70,
+      "expression": "tan(x / 3) + 70",
+      "assignments": {
+        "x": 0,
+        "y": 1.73453317
+      },
+      "family": "tangent",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "tan"
+      ]
+    },
+    {
+      "id": 71,
+      "expression": "sqrt(x ^ 2 + y + 71)",
+      "assignments": {
+        "x": 1.32168083,
+        "y": 1.03071803
+      },
+      "family": "square-root",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": [
+        "sqrt"
+      ]
+    },
+    {
+      "id": 72,
+      "expression": "ln(y + 72) + 72",
+      "assignments": {
+        "x": -0.81092221,
+        "y": 0.94696344
+      },
+      "family": "natural-log",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "ln"
+      ]
+    },
+    {
+      "id": 73,
+      "expression": "log(y + 73) + 73",
+      "assignments": {
+        "x": -1.33050143,
+        "y": 0.36022596
+      },
+      "family": "base-ten-log",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "log"
+      ]
+    },
+    {
+      "id": 74,
+      "expression": "exp(x / 10) + 74",
+      "assignments": {
+        "x": 1.26042593,
+        "y": 1.6985356
+      },
+      "family": "exponential",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "exp"
+      ]
+    },
+    {
+      "id": 75,
+      "expression": "abs(x - y) + 75",
+      "assignments": {
+        "x": -0.10927736,
+        "y": 0.35933487
+      },
+      "family": "absolute-value",
+      "operators": [
+        "-",
+        "+"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 76,
+      "expression": "cos(sin(x) + sqrt(y + 76)) + 76",
+      "assignments": {
+        "x": -1.11997402,
+        "y": 1.48036226
+      },
+      "family": "nested-functions",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "cos",
+        "sin",
+        "sqrt"
+      ]
+    },
+    {
+      "id": 77,
+      "expression": "sqrt(abs(x) + ln(y + 77)) + 77",
+      "assignments": {
+        "x": -1.26538629,
+        "y": 2.11632104
+      },
+      "family": "nested-logarithm",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sqrt",
+        "abs",
+        "ln"
+      ]
+    },
+    {
+      "id": 78,
+      "expression": "(x + y * 78) / (abs(y) + 78) + 1",
+      "assignments": {
+        "x": -1.11491164,
+        "y": 0.95030692
+      },
+      "family": "mixed-fraction",
+      "operators": [
+        "+",
+        "*",
+        "/"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 79,
+      "expression": "(-x) ^ 2 + y + 79",
+      "assignments": {
+        "x": 0.29446855,
+        "y": 0.517747
+      },
+      "family": "negative-base-square",
+      "operators": [
+        "u-",
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 80,
+      "expression": "(x + 80) ^ (y ^ 2)",
+      "assignments": {
+        "x": -0.00679397,
+        "y": 0.51430419
+      },
+      "family": "nested-power",
+      "operators": [
+        "+",
+        "^"
+      ],
+      "functions": []
+    },
+    {
+      "id": 81,
+      "expression": "exp(sin(x / 5)) + log(abs(y) + 81)",
+      "assignments": {
+        "x": 1.21776407,
+        "y": 2.9446987
+      },
+      "family": "mixed-function-chain",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "exp",
+        "sin",
+        "log",
+        "abs"
+      ]
+    },
+    {
+      "id": 82,
+      "expression": "(x - (y - 82)) * (abs(x) + 1)",
+      "assignments": {
+        "x": 0.62919773,
+        "y": 2.56856864
+      },
+      "family": "parenthesized-subtraction",
+      "operators": [
+        "-",
+        "*",
+        "+"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 83,
+      "expression": "sqrt(y) + abs(x) + 83",
+      "assignments": {
+        "x": 1.25516855,
+        "y": 0
+      },
+      "family": "boundary-safe-root",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sqrt",
+        "abs"
+      ]
+    },
+    {
+      "id": 84,
+      "expression": "ln(y) + 84",
+      "assignments": {
+        "x": -0.97949403,
+        "y": 1
+      },
+      "family": "boundary-logarithm",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "ln"
+      ]
+    },
+    {
+      "id": 85,
+      "expression": "x + y - 85",
+      "assignments": {
+        "x": 1.19529507,
+        "y": 0.78008097
+      },
+      "family": "sum-difference",
+      "operators": [
+        "+",
+        "-"
+      ],
+      "functions": []
+    },
+    {
+      "id": 86,
+      "expression": "(x - y) * 86",
+      "assignments": {
+        "x": -0.51697535,
+        "y": 0.84488104
+      },
+      "family": "product",
+      "operators": [
+        "-",
+        "*"
+      ],
+      "functions": []
+    },
+    {
+      "id": 87,
+      "expression": "-(x + 87) / (abs(y) + 1)",
+      "assignments": {
+        "x": -0.01792787,
+        "y": 1.8348454
+      },
+      "family": "quotient",
+      "operators": [
+        "+",
+        "/",
+        "u-"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 88,
+      "expression": "x ^ 2 + y + 88",
+      "assignments": {
+        "x": 0.56923135,
+        "y": 0.06495409
+      },
+      "family": "power-and-sum",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 89,
+      "expression": "2 ^ (x ^ 2) + 89",
+      "assignments": {
+        "x": -1.43839362,
+        "y": 0.11204524
+      },
+      "family": "right-power",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 90,
+      "expression": "sin(x) + cos(y) + 90",
+      "assignments": {
+        "x": -1.49950061,
+        "y": 0.99448297
+      },
+      "family": "trigonometric-pair",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sin",
+        "cos"
+      ]
+    },
+    {
+      "id": 91,
+      "expression": "tan(x / 3) + 91",
+      "assignments": {
+        "x": 0,
+        "y": 0.52559173
+      },
+      "family": "tangent",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "tan"
+      ]
+    },
+    {
+      "id": 92,
+      "expression": "sqrt(x ^ 2 + y + 92)",
+      "assignments": {
+        "x": 1.05546453,
+        "y": 1.328131
+      },
+      "family": "square-root",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": [
+        "sqrt"
+      ]
+    },
+    {
+      "id": 93,
+      "expression": "ln(y + 93) + 93",
+      "assignments": {
+        "x": -0.79311381,
+        "y": 0.49039535
+      },
+      "family": "natural-log",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "ln"
+      ]
+    },
+    {
+      "id": 94,
+      "expression": "log(y + 94) + 94",
+      "assignments": {
+        "x": -0.1636787,
+        "y": 2.91400673
+      },
+      "family": "base-ten-log",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "log"
+      ]
+    },
+    {
+      "id": 95,
+      "expression": "exp(x / 10) + 95",
+      "assignments": {
+        "x": 1.19789182,
+        "y": 0.14599563
+      },
+      "family": "exponential",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "exp"
+      ]
+    },
+    {
+      "id": 96,
+      "expression": "abs(x - y) + 96",
+      "assignments": {
+        "x": -0.41507587,
+        "y": 1.07521855
+      },
+      "family": "absolute-value",
+      "operators": [
+        "-",
+        "+"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 97,
+      "expression": "cos(sin(x) + sqrt(y + 97)) + 97",
+      "assignments": {
+        "x": -0.11765431,
+        "y": 0.70240765
+      },
+      "family": "nested-functions",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "cos",
+        "sin",
+        "sqrt"
+      ]
+    },
+    {
+      "id": 98,
+      "expression": "sqrt(abs(x) + ln(y + 98)) + 98",
+      "assignments": {
+        "x": -0.0294319,
+        "y": 2.08606788
+      },
+      "family": "nested-logarithm",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sqrt",
+        "abs",
+        "ln"
+      ]
+    },
+    {
+      "id": 99,
+      "expression": "(x + y * 99) / (abs(y) + 99) + 1",
+      "assignments": {
+        "x": 1.23366387,
+        "y": 2.56990421
+      },
+      "family": "mixed-fraction",
+      "operators": [
+        "+",
+        "*",
+        "/"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 100,
+      "expression": "(-x) ^ 2 + y + 100",
+      "assignments": {
+        "x": 0.02132437,
+        "y": 1.18334985
+      },
+      "family": "negative-base-square",
+      "operators": [
+        "u-",
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 101,
+      "expression": "(x + 101) ^ (y ^ 2)",
+      "assignments": {
+        "x": -1.24704665,
+        "y": 0.92195215
+      },
+      "family": "nested-power",
+      "operators": [
+        "+",
+        "^"
+      ],
+      "functions": []
+    },
+    {
+      "id": 102,
+      "expression": "exp(sin(x / 5)) + log(abs(y) + 102)",
+      "assignments": {
+        "x": 0.12080534,
+        "y": 1.73073011
+      },
+      "family": "mixed-function-chain",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "exp",
+        "sin",
+        "log",
+        "abs"
+      ]
+    },
+    {
+      "id": 103,
+      "expression": "(x - (y - 103)) * (abs(x) + 1)",
+      "assignments": {
+        "x": -1.2651799,
+        "y": 0.67802187
+      },
+      "family": "parenthesized-subtraction",
+      "operators": [
+        "-",
+        "*",
+        "+"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 104,
+      "expression": "sqrt(y) + abs(x) + 104",
+      "assignments": {
+        "x": 1.24223445,
+        "y": 0
+      },
+      "family": "boundary-safe-root",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sqrt",
+        "abs"
+      ]
+    },
+    {
+      "id": 105,
+      "expression": "ln(y) + 105",
+      "assignments": {
+        "x": -1.36233062,
+        "y": 1
+      },
+      "family": "boundary-logarithm",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "ln"
+      ]
+    },
+    {
+      "id": 106,
+      "expression": "x + y - 106",
+      "assignments": {
+        "x": -1.15830429,
+        "y": 0.80384506
+      },
+      "family": "sum-difference",
+      "operators": [
+        "+",
+        "-"
+      ],
+      "functions": []
+    },
+    {
+      "id": 107,
+      "expression": "(x - y) * 107",
+      "assignments": {
+        "x": -1.1446268,
+        "y": 0.32734391
+      },
+      "family": "product",
+      "operators": [
+        "-",
+        "*"
+      ],
+      "functions": []
+    },
+    {
+      "id": 108,
+      "expression": "-(x + 108) / (abs(y) + 1)",
+      "assignments": {
+        "x": -0.41756208,
+        "y": 2.68559665
+      },
+      "family": "quotient",
+      "operators": [
+        "+",
+        "/",
+        "u-"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 109,
+      "expression": "x ^ 2 + y + 109",
+      "assignments": {
+        "x": -0.06281997,
+        "y": 1.80993737
+      },
+      "family": "power-and-sum",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 110,
+      "expression": "2 ^ (x ^ 2) + 110",
+      "assignments": {
+        "x": -0.18789152,
+        "y": 2.0922672
+      },
+      "family": "right-power",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 111,
+      "expression": "sin(x) + cos(y) + 111",
+      "assignments": {
+        "x": 1.0527416,
+        "y": 1.94246511
+      },
+      "family": "trigonometric-pair",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sin",
+        "cos"
+      ]
+    },
+    {
+      "id": 112,
+      "expression": "tan(x / 3) + 112",
+      "assignments": {
+        "x": 0,
+        "y": 2.22800604
+      },
+      "family": "tangent",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "tan"
+      ]
+    },
+    {
+      "id": 113,
+      "expression": "sqrt(x ^ 2 + y + 113)",
+      "assignments": {
+        "x": 1.24913201,
+        "y": 0.70742606
+      },
+      "family": "square-root",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": [
+        "sqrt"
+      ]
+    },
+    {
+      "id": 114,
+      "expression": "ln(y + 114) + 114",
+      "assignments": {
+        "x": -1.1902712,
+        "y": 2.05594363
+      },
+      "family": "natural-log",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "ln"
+      ]
+    },
+    {
+      "id": 115,
+      "expression": "log(y + 115) + 115",
+      "assignments": {
+        "x": -0.20326611,
+        "y": 0.72876334
+      },
+      "family": "base-ten-log",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "log"
+      ]
+    },
+    {
+      "id": 116,
+      "expression": "exp(x / 10) + 116",
+      "assignments": {
+        "x": 0.21858727,
+        "y": 0.23722661
+      },
+      "family": "exponential",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "exp"
+      ]
+    },
+    {
+      "id": 117,
+      "expression": "abs(x - y) + 117",
+      "assignments": {
+        "x": -1.32913313,
+        "y": 0.92191006
+      },
+      "family": "absolute-value",
+      "operators": [
+        "-",
+        "+"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 118,
+      "expression": "cos(sin(x) + sqrt(y + 118)) + 118",
+      "assignments": {
+        "x": 0.87316713,
+        "y": 0.76687897
+      },
+      "family": "nested-functions",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "cos",
+        "sin",
+        "sqrt"
+      ]
+    },
+    {
+      "id": 119,
+      "expression": "sqrt(abs(x) + ln(y + 119)) + 119",
+      "assignments": {
+        "x": -1.03396684,
+        "y": 2.55745813
+      },
+      "family": "nested-logarithm",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sqrt",
+        "abs",
+        "ln"
+      ]
+    },
+    {
+      "id": 120,
+      "expression": "(x + y * 120) / (abs(y) + 120) + 1",
+      "assignments": {
+        "x": 1.08540642,
+        "y": 1.36195821
+      },
+      "family": "mixed-fraction",
+      "operators": [
+        "+",
+        "*",
+        "/"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 121,
+      "expression": "(-x) ^ 2 + y + 121",
+      "assignments": {
+        "x": -1.21034466,
+        "y": 0.3126689
+      },
+      "family": "negative-base-square",
+      "operators": [
+        "u-",
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 122,
+      "expression": "(x + 122) ^ (y ^ 2)",
+      "assignments": {
+        "x": -1.3484314,
+        "y": 2.44497514
+      },
+      "family": "nested-power",
+      "operators": [
+        "+",
+        "^"
+      ],
+      "functions": []
+    },
+    {
+      "id": 123,
+      "expression": "exp(sin(x / 5)) + log(abs(y) + 123)",
+      "assignments": {
+        "x": 0.93218138,
+        "y": 2.4225443
+      },
+      "family": "mixed-function-chain",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "exp",
+        "sin",
+        "log",
+        "abs"
+      ]
+    },
+    {
+      "id": 124,
+      "expression": "(x - (y - 124)) * (abs(x) + 1)",
+      "assignments": {
+        "x": -0.58751577,
+        "y": 1.55304608
+      },
+      "family": "parenthesized-subtraction",
+      "operators": [
+        "-",
+        "*",
+        "+"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 125,
+      "expression": "sqrt(y) + abs(x) + 125",
+      "assignments": {
+        "x": 0.36043174,
+        "y": 0
+      },
+      "family": "boundary-safe-root",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sqrt",
+        "abs"
+      ]
+    },
+    {
+      "id": 126,
+      "expression": "ln(y) + 126",
+      "assignments": {
+        "x": -1.05827762,
+        "y": 1
+      },
+      "family": "boundary-logarithm",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "ln"
+      ]
+    },
+    {
+      "id": 127,
+      "expression": "x + y - 127",
+      "assignments": {
+        "x": 0.33106379,
+        "y": 2.16960051
+      },
+      "family": "sum-difference",
+      "operators": [
+        "+",
+        "-"
+      ],
+      "functions": []
+    },
+    {
+      "id": 128,
+      "expression": "(x - y) * 128",
+      "assignments": {
+        "x": 1.03356667,
+        "y": 1.7821332
+      },
+      "family": "product",
+      "operators": [
+        "-",
+        "*"
+      ],
+      "functions": []
+    },
+    {
+      "id": 129,
+      "expression": "-(x + 129) / (abs(y) + 1)",
+      "assignments": {
+        "x": -1.32897169,
+        "y": 2.61585132
+      },
+      "family": "quotient",
+      "operators": [
+        "+",
+        "/",
+        "u-"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 130,
+      "expression": "x ^ 2 + y + 130",
+      "assignments": {
+        "x": 1.41267105,
+        "y": 1.51490854
+      },
+      "family": "power-and-sum",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 131,
+      "expression": "2 ^ (x ^ 2) + 131",
+      "assignments": {
+        "x": 0.52189326,
+        "y": 2.5964729
+      },
+      "family": "right-power",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 132,
+      "expression": "sin(x) + cos(y) + 132",
+      "assignments": {
+        "x": 0.83727028,
+        "y": 0.55718761
+      },
+      "family": "trigonometric-pair",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sin",
+        "cos"
+      ]
+    },
+    {
+      "id": 133,
+      "expression": "tan(x / 3) + 133",
+      "assignments": {
+        "x": 0,
+        "y": 1.2311693
+      },
+      "family": "tangent",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "tan"
+      ]
+    },
+    {
+      "id": 134,
+      "expression": "sqrt(x ^ 2 + y + 134)",
+      "assignments": {
+        "x": -1.48218,
+        "y": 1.56484495
+      },
+      "family": "square-root",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": [
+        "sqrt"
+      ]
+    },
+    {
+      "id": 135,
+      "expression": "ln(y + 135) + 135",
+      "assignments": {
+        "x": -1.26630531,
+        "y": 2.37583363
+      },
+      "family": "natural-log",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "ln"
+      ]
+    },
+    {
+      "id": 136,
+      "expression": "log(y + 136) + 136",
+      "assignments": {
+        "x": -1.47705839,
+        "y": 0.63490478
+      },
+      "family": "base-ten-log",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "log"
+      ]
+    },
+    {
+      "id": 137,
+      "expression": "exp(x / 10) + 137",
+      "assignments": {
+        "x": -0.66859295,
+        "y": 1.54866811
+      },
+      "family": "exponential",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "exp"
+      ]
+    },
+    {
+      "id": 138,
+      "expression": "abs(x - y) + 138",
+      "assignments": {
+        "x": -0.40545323,
+        "y": 1.19794523
+      },
+      "family": "absolute-value",
+      "operators": [
+        "-",
+        "+"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 139,
+      "expression": "cos(sin(x) + sqrt(y + 139)) + 139",
+      "assignments": {
+        "x": -0.10071065,
+        "y": 0.84961453
+      },
+      "family": "nested-functions",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "cos",
+        "sin",
+        "sqrt"
+      ]
+    },
+    {
+      "id": 140,
+      "expression": "sqrt(abs(x) + ln(y + 140)) + 140",
+      "assignments": {
+        "x": -0.45598343,
+        "y": 0.42998491
+      },
+      "family": "nested-logarithm",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sqrt",
+        "abs",
+        "ln"
+      ]
+    },
+    {
+      "id": 141,
+      "expression": "(x + y * 141) / (abs(y) + 141) + 1",
+      "assignments": {
+        "x": -1.16654715,
+        "y": 2.32231418
+      },
+      "family": "mixed-fraction",
+      "operators": [
+        "+",
+        "*",
+        "/"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 142,
+      "expression": "(-x) ^ 2 + y + 142",
+      "assignments": {
+        "x": 1.15131045,
+        "y": 2.25182068
+      },
+      "family": "negative-base-square",
+      "operators": [
+        "u-",
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 143,
+      "expression": "(x + 143) ^ (y ^ 2)",
+      "assignments": {
+        "x": -0.82322073,
+        "y": 1.74531566
+      },
+      "family": "nested-power",
+      "operators": [
+        "+",
+        "^"
+      ],
+      "functions": []
+    },
+    {
+      "id": 144,
+      "expression": "exp(sin(x / 5)) + log(abs(y) + 144)",
+      "assignments": {
+        "x": 1.23887977,
+        "y": 2.57128534
+      },
+      "family": "mixed-function-chain",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "exp",
+        "sin",
+        "log",
+        "abs"
+      ]
+    },
+    {
+      "id": 145,
+      "expression": "(x - (y - 145)) * (abs(x) + 1)",
+      "assignments": {
+        "x": 0.92281486,
+        "y": 2.6267496
+      },
+      "family": "parenthesized-subtraction",
+      "operators": [
+        "-",
+        "*",
+        "+"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 146,
+      "expression": "sqrt(y) + abs(x) + 146",
+      "assignments": {
+        "x": -0.65773894,
+        "y": 0
+      },
+      "family": "boundary-safe-root",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sqrt",
+        "abs"
+      ]
+    },
+    {
+      "id": 147,
+      "expression": "ln(y) + 147",
+      "assignments": {
+        "x": -0.84146837,
+        "y": 1
+      },
+      "family": "boundary-logarithm",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "ln"
+      ]
+    },
+    {
+      "id": 148,
+      "expression": "x + y - 148",
+      "assignments": {
+        "x": 0.14922396,
+        "y": 1.25484785
+      },
+      "family": "sum-difference",
+      "operators": [
+        "+",
+        "-"
+      ],
+      "functions": []
+    },
+    {
+      "id": 149,
+      "expression": "(x - y) * 149",
+      "assignments": {
+        "x": 0.09283073,
+        "y": 0.31891321
+      },
+      "family": "product",
+      "operators": [
+        "-",
+        "*"
+      ],
+      "functions": []
+    },
+    {
+      "id": 150,
+      "expression": "-(x + 150) / (abs(y) + 1)",
+      "assignments": {
+        "x": -0.37065111,
+        "y": 0.22286413
+      },
+      "family": "quotient",
+      "operators": [
+        "+",
+        "/",
+        "u-"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 151,
+      "expression": "x ^ 2 + y + 151",
+      "assignments": {
+        "x": -1.2323369,
+        "y": 2.64129656
+      },
+      "family": "power-and-sum",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 152,
+      "expression": "2 ^ (x ^ 2) + 152",
+      "assignments": {
+        "x": -0.47409065,
+        "y": 1.493801
+      },
+      "family": "right-power",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 153,
+      "expression": "sin(x) + cos(y) + 153",
+      "assignments": {
+        "x": 0.99864227,
+        "y": 0.27153669
+      },
+      "family": "trigonometric-pair",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sin",
+        "cos"
+      ]
+    },
+    {
+      "id": 154,
+      "expression": "tan(x / 3) + 154",
+      "assignments": {
+        "x": 0,
+        "y": 1.0545461
+      },
+      "family": "tangent",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "tan"
+      ]
+    },
+    {
+      "id": 155,
+      "expression": "sqrt(x ^ 2 + y + 155)",
+      "assignments": {
+        "x": -1.15797573,
+        "y": 1.67744499
+      },
+      "family": "square-root",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": [
+        "sqrt"
+      ]
+    },
+    {
+      "id": 156,
+      "expression": "ln(y + 156) + 156",
+      "assignments": {
+        "x": -0.977677,
+        "y": 2.41513749
+      },
+      "family": "natural-log",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "ln"
+      ]
+    },
+    {
+      "id": 157,
+      "expression": "log(y + 157) + 157",
+      "assignments": {
+        "x": -1.36507011,
+        "y": 2.87851568
+      },
+      "family": "base-ten-log",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "log"
+      ]
+    },
+    {
+      "id": 158,
+      "expression": "exp(x / 10) + 158",
+      "assignments": {
+        "x": -0.83610484,
+        "y": 2.80458586
+      },
+      "family": "exponential",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "exp"
+      ]
+    },
+    {
+      "id": 159,
+      "expression": "abs(x - y) + 159",
+      "assignments": {
+        "x": 0.40568396,
+        "y": 0.34299311
+      },
+      "family": "absolute-value",
+      "operators": [
+        "-",
+        "+"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 160,
+      "expression": "cos(sin(x) + sqrt(y + 160)) + 160",
+      "assignments": {
+        "x": -0.42476178,
+        "y": 0.65336651
+      },
+      "family": "nested-functions",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "cos",
+        "sin",
+        "sqrt"
+      ]
+    },
+    {
+      "id": 161,
+      "expression": "sqrt(abs(x) + ln(y + 161)) + 161",
+      "assignments": {
+        "x": -0.79885306,
+        "y": 2.33215582
+      },
+      "family": "nested-logarithm",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sqrt",
+        "abs",
+        "ln"
+      ]
+    },
+    {
+      "id": 162,
+      "expression": "(x + y * 162) / (abs(y) + 162) + 1",
+      "assignments": {
+        "x": 1.45824004,
+        "y": 0.25555016
+      },
+      "family": "mixed-fraction",
+      "operators": [
+        "+",
+        "*",
+        "/"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 163,
+      "expression": "(-x) ^ 2 + y + 163",
+      "assignments": {
+        "x": -1.37208636,
+        "y": 0.20353609
+      },
+      "family": "negative-base-square",
+      "operators": [
+        "u-",
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 164,
+      "expression": "(x + 164) ^ (y ^ 2)",
+      "assignments": {
+        "x": -0.52682608,
+        "y": 2.04104106
+      },
+      "family": "nested-power",
+      "operators": [
+        "+",
+        "^"
+      ],
+      "functions": []
+    },
+    {
+      "id": 165,
+      "expression": "exp(sin(x / 5)) + log(abs(y) + 165)",
+      "assignments": {
+        "x": 0.65425411,
+        "y": 0.57229391
+      },
+      "family": "mixed-function-chain",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "exp",
+        "sin",
+        "log",
+        "abs"
+      ]
+    },
+    {
+      "id": 166,
+      "expression": "(x - (y - 166)) * (abs(x) + 1)",
+      "assignments": {
+        "x": -0.42078622,
+        "y": 0.07589135
+      },
+      "family": "parenthesized-subtraction",
+      "operators": [
+        "-",
+        "*",
+        "+"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 167,
+      "expression": "sqrt(y) + abs(x) + 167",
+      "assignments": {
+        "x": -0.53032821,
+        "y": 0
+      },
+      "family": "boundary-safe-root",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sqrt",
+        "abs"
+      ]
+    },
+    {
+      "id": 168,
+      "expression": "ln(y) + 168",
+      "assignments": {
+        "x": -0.38774603,
+        "y": 1
+      },
+      "family": "boundary-logarithm",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "ln"
+      ]
+    },
+    {
+      "id": 169,
+      "expression": "x + y - 169",
+      "assignments": {
+        "x": -1.05104623,
+        "y": 1.50729395
+      },
+      "family": "sum-difference",
+      "operators": [
+        "+",
+        "-"
+      ],
+      "functions": []
+    },
+    {
+      "id": 170,
+      "expression": "(x - y) * 170",
+      "assignments": {
+        "x": -0.97809122,
+        "y": 2.91828727
+      },
+      "family": "product",
+      "operators": [
+        "-",
+        "*"
+      ],
+      "functions": []
+    },
+    {
+      "id": 171,
+      "expression": "-(x + 171) / (abs(y) + 1)",
+      "assignments": {
+        "x": -0.98241172,
+        "y": 2.35539479
+      },
+      "family": "quotient",
+      "operators": [
+        "+",
+        "/",
+        "u-"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 172,
+      "expression": "x ^ 2 + y + 172",
+      "assignments": {
+        "x": -0.06043337,
+        "y": 2.35644695
+      },
+      "family": "power-and-sum",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 173,
+      "expression": "2 ^ (x ^ 2) + 173",
+      "assignments": {
+        "x": -1.03457563,
+        "y": 0.25691828
+      },
+      "family": "right-power",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 174,
+      "expression": "sin(x) + cos(y) + 174",
+      "assignments": {
+        "x": 1.49937397,
+        "y": 2.66485603
+      },
+      "family": "trigonometric-pair",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sin",
+        "cos"
+      ]
+    },
+    {
+      "id": 175,
+      "expression": "tan(x / 3) + 175",
+      "assignments": {
+        "x": 0,
+        "y": 2.29148419
+      },
+      "family": "tangent",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "tan"
+      ]
+    },
+    {
+      "id": 176,
+      "expression": "sqrt(x ^ 2 + y + 176)",
+      "assignments": {
+        "x": -0.91597615,
+        "y": 0.06049951
+      },
+      "family": "square-root",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": [
+        "sqrt"
+      ]
+    },
+    {
+      "id": 177,
+      "expression": "ln(y + 177) + 177",
+      "assignments": {
+        "x": 0.12455482,
+        "y": 2.81707363
+      },
+      "family": "natural-log",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "ln"
+      ]
+    },
+    {
+      "id": 178,
+      "expression": "log(y + 178) + 178",
+      "assignments": {
+        "x": 0.9172242,
+        "y": 2.81924591
+      },
+      "family": "base-ten-log",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "log"
+      ]
+    },
+    {
+      "id": 179,
+      "expression": "exp(x / 10) + 179",
+      "assignments": {
+        "x": 0.02317894,
+        "y": 1.16660798
+      },
+      "family": "exponential",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "exp"
+      ]
+    },
+    {
+      "id": 180,
+      "expression": "abs(x - y) + 180",
+      "assignments": {
+        "x": 0.17472073,
+        "y": 0.27581973
+      },
+      "family": "absolute-value",
+      "operators": [
+        "-",
+        "+"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 181,
+      "expression": "cos(sin(x) + sqrt(y + 181)) + 181",
+      "assignments": {
+        "x": -1.30932117,
+        "y": 2.39643223
+      },
+      "family": "nested-functions",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "cos",
+        "sin",
+        "sqrt"
+      ]
+    },
+    {
+      "id": 182,
+      "expression": "sqrt(abs(x) + ln(y + 182)) + 182",
+      "assignments": {
+        "x": 0.53574962,
+        "y": 2.8456002
+      },
+      "family": "nested-logarithm",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sqrt",
+        "abs",
+        "ln"
+      ]
+    },
+    {
+      "id": 183,
+      "expression": "(x + y * 183) / (abs(y) + 183) + 1",
+      "assignments": {
+        "x": 0.91332915,
+        "y": 2.42342124
+      },
+      "family": "mixed-fraction",
+      "operators": [
+        "+",
+        "*",
+        "/"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 184,
+      "expression": "(-x) ^ 2 + y + 184",
+      "assignments": {
+        "x": -1.15320519,
+        "y": 1.37371489
+      },
+      "family": "negative-base-square",
+      "operators": [
+        "u-",
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 185,
+      "expression": "(x + 185) ^ (y ^ 2)",
+      "assignments": {
+        "x": 0.76180933,
+        "y": 0.92492792
+      },
+      "family": "nested-power",
+      "operators": [
+        "+",
+        "^"
+      ],
+      "functions": []
+    },
+    {
+      "id": 186,
+      "expression": "exp(sin(x / 5)) + log(abs(y) + 186)",
+      "assignments": {
+        "x": 0.31952504,
+        "y": 1.65439701
+      },
+      "family": "mixed-function-chain",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "exp",
+        "sin",
+        "log",
+        "abs"
+      ]
+    },
+    {
+      "id": 187,
+      "expression": "(x - (y - 187)) * (abs(x) + 1)",
+      "assignments": {
+        "x": -0.14494146,
+        "y": 0.56329183
+      },
+      "family": "parenthesized-subtraction",
+      "operators": [
+        "-",
+        "*",
+        "+"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 188,
+      "expression": "sqrt(y) + abs(x) + 188",
+      "assignments": {
+        "x": 1.43478552,
+        "y": 0
+      },
+      "family": "boundary-safe-root",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sqrt",
+        "abs"
+      ]
+    },
+    {
+      "id": 189,
+      "expression": "ln(y) + 189",
+      "assignments": {
+        "x": 0.94737283,
+        "y": 1
+      },
+      "family": "boundary-logarithm",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "ln"
+      ]
+    },
+    {
+      "id": 190,
+      "expression": "x + y - 190",
+      "assignments": {
+        "x": -0.52548067,
+        "y": 0.53516414
+      },
+      "family": "sum-difference",
+      "operators": [
+        "+",
+        "-"
+      ],
+      "functions": []
+    },
+    {
+      "id": 191,
+      "expression": "(x - y) * 191",
+      "assignments": {
+        "x": -1.36438047,
+        "y": 1.82510897
+      },
+      "family": "product",
+      "operators": [
+        "-",
+        "*"
+      ],
+      "functions": []
+    },
+    {
+      "id": 192,
+      "expression": "-(x + 192) / (abs(y) + 1)",
+      "assignments": {
+        "x": 1.35349349,
+        "y": 0.9990259
+      },
+      "family": "quotient",
+      "operators": [
+        "+",
+        "/",
+        "u-"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 193,
+      "expression": "x ^ 2 + y + 193",
+      "assignments": {
+        "x": -1.26655624,
+        "y": 1.70947545
+      },
+      "family": "power-and-sum",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 194,
+      "expression": "2 ^ (x ^ 2) + 194",
+      "assignments": {
+        "x": -0.82729525,
+        "y": 2.58606891
+      },
+      "family": "right-power",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 195,
+      "expression": "sin(x) + cos(y) + 195",
+      "assignments": {
+        "x": -0.39065781,
+        "y": 1.53596683
+      },
+      "family": "trigonometric-pair",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sin",
+        "cos"
+      ]
+    },
+    {
+      "id": 196,
+      "expression": "tan(x / 3) + 196",
+      "assignments": {
+        "x": 0,
+        "y": 2.76845511
+      },
+      "family": "tangent",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "tan"
+      ]
+    },
+    {
+      "id": 197,
+      "expression": "sqrt(x ^ 2 + y + 197)",
+      "assignments": {
+        "x": -1.46452109,
+        "y": 1.26441778
+      },
+      "family": "square-root",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": [
+        "sqrt"
+      ]
+    },
+    {
+      "id": 198,
+      "expression": "ln(y + 198) + 198",
+      "assignments": {
+        "x": -0.53583363,
+        "y": 2.74038301
+      },
+      "family": "natural-log",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "ln"
+      ]
+    },
+    {
+      "id": 199,
+      "expression": "log(y + 199) + 199",
+      "assignments": {
+        "x": -0.15588142,
+        "y": 0.73372313
+      },
+      "family": "base-ten-log",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "log"
+      ]
+    },
+    {
+      "id": 200,
+      "expression": "exp(x / 10) + 200",
+      "assignments": {
+        "x": -1.15877379,
+        "y": 2.28241566
+      },
+      "family": "exponential",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "exp"
+      ]
+    },
+    {
+      "id": 201,
+      "expression": "abs(x - y) + 201",
+      "assignments": {
+        "x": -0.56144827,
+        "y": 2.53639538
+      },
+      "family": "absolute-value",
+      "operators": [
+        "-",
+        "+"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 202,
+      "expression": "cos(sin(x) + sqrt(y + 202)) + 202",
+      "assignments": {
+        "x": -0.62328857,
+        "y": 0.83982235
+      },
+      "family": "nested-functions",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "cos",
+        "sin",
+        "sqrt"
+      ]
+    },
+    {
+      "id": 203,
+      "expression": "sqrt(abs(x) + ln(y + 203)) + 203",
+      "assignments": {
+        "x": -1.04461281,
+        "y": 0.11143274
+      },
+      "family": "nested-logarithm",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sqrt",
+        "abs",
+        "ln"
+      ]
+    },
+    {
+      "id": 204,
+      "expression": "(x + y * 204) / (abs(y) + 204) + 1",
+      "assignments": {
+        "x": -0.30610722,
+        "y": 2.0954027
+      },
+      "family": "mixed-fraction",
+      "operators": [
+        "+",
+        "*",
+        "/"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 205,
+      "expression": "(-x) ^ 2 + y + 205",
+      "assignments": {
+        "x": -1.37491322,
+        "y": 1.80471647
+      },
+      "family": "negative-base-square",
+      "operators": [
+        "u-",
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 206,
+      "expression": "(x + 206) ^ (y ^ 2)",
+      "assignments": {
+        "x": 0.20297871,
+        "y": 2.35476191
+      },
+      "family": "nested-power",
+      "operators": [
+        "+",
+        "^"
+      ],
+      "functions": []
+    },
+    {
+      "id": 207,
+      "expression": "exp(sin(x / 5)) + log(abs(y) + 207)",
+      "assignments": {
+        "x": -0.37238279,
+        "y": 0.78365626
+      },
+      "family": "mixed-function-chain",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "exp",
+        "sin",
+        "log",
+        "abs"
+      ]
+    },
+    {
+      "id": 208,
+      "expression": "(x - (y - 208)) * (abs(x) + 1)",
+      "assignments": {
+        "x": 0.51877898,
+        "y": 2.79950597
+      },
+      "family": "parenthesized-subtraction",
+      "operators": [
+        "-",
+        "*",
+        "+"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 209,
+      "expression": "sqrt(y) + abs(x) + 209",
+      "assignments": {
+        "x": -0.50990595,
+        "y": 0
+      },
+      "family": "boundary-safe-root",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sqrt",
+        "abs"
+      ]
+    },
+    {
+      "id": 210,
+      "expression": "ln(y) + 210",
+      "assignments": {
+        "x": -0.0249521,
+        "y": 1
+      },
+      "family": "boundary-logarithm",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "ln"
+      ]
+    },
+    {
+      "id": 211,
+      "expression": "x + y - 211",
+      "assignments": {
+        "x": 0.82329302,
+        "y": 0.07464363
+      },
+      "family": "sum-difference",
+      "operators": [
+        "+",
+        "-"
+      ],
+      "functions": []
+    },
+    {
+      "id": 212,
+      "expression": "(x - y) * 212",
+      "assignments": {
+        "x": -0.59261774,
+        "y": 2.17743718
+      },
+      "family": "product",
+      "operators": [
+        "-",
+        "*"
+      ],
+      "functions": []
+    },
+    {
+      "id": 213,
+      "expression": "-(x + 213) / (abs(y) + 1)",
+      "assignments": {
+        "x": 0.44390337,
+        "y": 2.4673089
+      },
+      "family": "quotient",
+      "operators": [
+        "+",
+        "/",
+        "u-"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 214,
+      "expression": "x ^ 2 + y + 214",
+      "assignments": {
+        "x": 0.126549,
+        "y": 1.20535085
+      },
+      "family": "power-and-sum",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 215,
+      "expression": "2 ^ (x ^ 2) + 215",
+      "assignments": {
+        "x": -1.32060151,
+        "y": 2.97839272
+      },
+      "family": "right-power",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 216,
+      "expression": "sin(x) + cos(y) + 216",
+      "assignments": {
+        "x": -0.2458825,
+        "y": 2.6524323
+      },
+      "family": "trigonometric-pair",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sin",
+        "cos"
+      ]
+    },
+    {
+      "id": 217,
+      "expression": "tan(x / 3) + 217",
+      "assignments": {
+        "x": 0,
+        "y": 0.99662187
+      },
+      "family": "tangent",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "tan"
+      ]
+    },
+    {
+      "id": 218,
+      "expression": "sqrt(x ^ 2 + y + 218)",
+      "assignments": {
+        "x": 0.34227165,
+        "y": 0.96322906
+      },
+      "family": "square-root",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": [
+        "sqrt"
+      ]
+    },
+    {
+      "id": 219,
+      "expression": "ln(y + 219) + 219",
+      "assignments": {
+        "x": 1.09140137,
+        "y": 2.09058289
+      },
+      "family": "natural-log",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "ln"
+      ]
+    },
+    {
+      "id": 220,
+      "expression": "log(y + 220) + 220",
+      "assignments": {
+        "x": -0.05032353,
+        "y": 0.48502897
+      },
+      "family": "base-ten-log",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "log"
+      ]
+    },
+    {
+      "id": 221,
+      "expression": "exp(x / 10) + 221",
+      "assignments": {
+        "x": -0.03524725,
+        "y": 0.33122875
+      },
+      "family": "exponential",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "exp"
+      ]
+    },
+    {
+      "id": 222,
+      "expression": "abs(x - y) + 222",
+      "assignments": {
+        "x": -0.40472543,
+        "y": 0.64961979
+      },
+      "family": "absolute-value",
+      "operators": [
+        "-",
+        "+"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 223,
+      "expression": "cos(sin(x) + sqrt(y + 223)) + 223",
+      "assignments": {
+        "x": -1.01526231,
+        "y": 2.71238363
+      },
+      "family": "nested-functions",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "cos",
+        "sin",
+        "sqrt"
+      ]
+    },
+    {
+      "id": 224,
+      "expression": "sqrt(abs(x) + ln(y + 224)) + 224",
+      "assignments": {
+        "x": 1.26188716,
+        "y": 0.96671879
+      },
+      "family": "nested-logarithm",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sqrt",
+        "abs",
+        "ln"
+      ]
+    },
+    {
+      "id": 225,
+      "expression": "(x + y * 225) / (abs(y) + 225) + 1",
+      "assignments": {
+        "x": 1.27866096,
+        "y": 0.3934645
+      },
+      "family": "mixed-fraction",
+      "operators": [
+        "+",
+        "*",
+        "/"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 226,
+      "expression": "(-x) ^ 2 + y + 226",
+      "assignments": {
+        "x": 0.37149487,
+        "y": 1.72204095
+      },
+      "family": "negative-base-square",
+      "operators": [
+        "u-",
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 227,
+      "expression": "(x + 227) ^ (y ^ 2)",
+      "assignments": {
+        "x": -0.7262039,
+        "y": 1.67613816
+      },
+      "family": "nested-power",
+      "operators": [
+        "+",
+        "^"
+      ],
+      "functions": []
+    },
+    {
+      "id": 228,
+      "expression": "exp(sin(x / 5)) + log(abs(y) + 228)",
+      "assignments": {
+        "x": 0.90407315,
+        "y": 0.61047468
+      },
+      "family": "mixed-function-chain",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "exp",
+        "sin",
+        "log",
+        "abs"
+      ]
+    },
+    {
+      "id": 229,
+      "expression": "(x - (y - 229)) * (abs(x) + 1)",
+      "assignments": {
+        "x": 0.59307623,
+        "y": 0.46413271
+      },
+      "family": "parenthesized-subtraction",
+      "operators": [
+        "-",
+        "*",
+        "+"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 230,
+      "expression": "sqrt(y) + abs(x) + 230",
+      "assignments": {
+        "x": 1.08185746,
+        "y": 0
+      },
+      "family": "boundary-safe-root",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sqrt",
+        "abs"
+      ]
+    },
+    {
+      "id": 231,
+      "expression": "ln(y) + 231",
+      "assignments": {
+        "x": -0.49159774,
+        "y": 1
+      },
+      "family": "boundary-logarithm",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "ln"
+      ]
+    },
+    {
+      "id": 232,
+      "expression": "x + y - 232",
+      "assignments": {
+        "x": 0.29091302,
+        "y": 1.23815324
+      },
+      "family": "sum-difference",
+      "operators": [
+        "+",
+        "-"
+      ],
+      "functions": []
+    },
+    {
+      "id": 233,
+      "expression": "(x - y) * 233",
+      "assignments": {
+        "x": 0.49844312,
+        "y": 2.25350168
+      },
+      "family": "product",
+      "operators": [
+        "-",
+        "*"
+      ],
+      "functions": []
+    },
+    {
+      "id": 234,
+      "expression": "-(x + 234) / (abs(y) + 1)",
+      "assignments": {
+        "x": 0.66188442,
+        "y": 2.37500166
+      },
+      "family": "quotient",
+      "operators": [
+        "+",
+        "/",
+        "u-"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 235,
+      "expression": "x ^ 2 + y + 235",
+      "assignments": {
+        "x": 0.20780324,
+        "y": 1.92197641
+      },
+      "family": "power-and-sum",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 236,
+      "expression": "2 ^ (x ^ 2) + 236",
+      "assignments": {
+        "x": 1.48179971,
+        "y": 2.86477207
+      },
+      "family": "right-power",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 237,
+      "expression": "sin(x) + cos(y) + 237",
+      "assignments": {
+        "x": -0.14556773,
+        "y": 2.09417553
+      },
+      "family": "trigonometric-pair",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sin",
+        "cos"
+      ]
+    },
+    {
+      "id": 238,
+      "expression": "tan(x / 3) + 238",
+      "assignments": {
+        "x": 0,
+        "y": 1.082427
+      },
+      "family": "tangent",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "tan"
+      ]
+    },
+    {
+      "id": 239,
+      "expression": "sqrt(x ^ 2 + y + 239)",
+      "assignments": {
+        "x": 0.88215186,
+        "y": 1.06201741
+      },
+      "family": "square-root",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": [
+        "sqrt"
+      ]
+    },
+    {
+      "id": 240,
+      "expression": "ln(y + 240) + 240",
+      "assignments": {
+        "x": 0.81169986,
+        "y": 1.92966214
+      },
+      "family": "natural-log",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "ln"
+      ]
+    },
+    {
+      "id": 241,
+      "expression": "log(y + 241) + 241",
+      "assignments": {
+        "x": 0.40517477,
+        "y": 1.75584031
+      },
+      "family": "base-ten-log",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "log"
+      ]
+    },
+    {
+      "id": 242,
+      "expression": "exp(x / 10) + 242",
+      "assignments": {
+        "x": -0.29383814,
+        "y": 0.31695905
+      },
+      "family": "exponential",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "exp"
+      ]
+    },
+    {
+      "id": 243,
+      "expression": "abs(x - y) + 243",
+      "assignments": {
+        "x": 0.74149106,
+        "y": 2.6144189
+      },
+      "family": "absolute-value",
+      "operators": [
+        "-",
+        "+"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 244,
+      "expression": "cos(sin(x) + sqrt(y + 244)) + 244",
+      "assignments": {
+        "x": 0.70951324,
+        "y": 0.7744951
+      },
+      "family": "nested-functions",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "cos",
+        "sin",
+        "sqrt"
+      ]
+    },
+    {
+      "id": 245,
+      "expression": "sqrt(abs(x) + ln(y + 245)) + 245",
+      "assignments": {
+        "x": 0.08199652,
+        "y": 2.48188503
+      },
+      "family": "nested-logarithm",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sqrt",
+        "abs",
+        "ln"
+      ]
+    },
+    {
+      "id": 246,
+      "expression": "(x + y * 246) / (abs(y) + 246) + 1",
+      "assignments": {
+        "x": -1.31407329,
+        "y": 0.40987976
+      },
+      "family": "mixed-fraction",
+      "operators": [
+        "+",
+        "*",
+        "/"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 247,
+      "expression": "(-x) ^ 2 + y + 247",
+      "assignments": {
+        "x": 1.0922383,
+        "y": 0.21827153
+      },
+      "family": "negative-base-square",
+      "operators": [
+        "u-",
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 248,
+      "expression": "(x + 248) ^ (y ^ 2)",
+      "assignments": {
+        "x": 0.70393211,
+        "y": 1.81818565
+      },
+      "family": "nested-power",
+      "operators": [
+        "+",
+        "^"
+      ],
+      "functions": []
+    },
+    {
+      "id": 249,
+      "expression": "exp(sin(x / 5)) + log(abs(y) + 249)",
+      "assignments": {
+        "x": -0.00634734,
+        "y": 2.89789784
+      },
+      "family": "mixed-function-chain",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "exp",
+        "sin",
+        "log",
+        "abs"
+      ]
+    },
+    {
+      "id": 250,
+      "expression": "(x - (y - 250)) * (abs(x) + 1)",
+      "assignments": {
+        "x": 0.07810343,
+        "y": 2.33724341
+      },
+      "family": "parenthesized-subtraction",
+      "operators": [
+        "-",
+        "*",
+        "+"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 251,
+      "expression": "sqrt(y) + abs(x) + 251",
+      "assignments": {
+        "x": 0.42116995,
+        "y": 0
+      },
+      "family": "boundary-safe-root",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sqrt",
+        "abs"
+      ]
+    },
+    {
+      "id": 252,
+      "expression": "ln(y) + 252",
+      "assignments": {
+        "x": 0.61680055,
+        "y": 1
+      },
+      "family": "boundary-logarithm",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "ln"
+      ]
+    },
+    {
+      "id": 253,
+      "expression": "x + y - 253",
+      "assignments": {
+        "x": 1.10406185,
+        "y": 0.79203705
+      },
+      "family": "sum-difference",
+      "operators": [
+        "+",
+        "-"
+      ],
+      "functions": []
+    },
+    {
+      "id": 254,
+      "expression": "(x - y) * 254",
+      "assignments": {
+        "x": -0.00215943,
+        "y": 1.80259149
+      },
+      "family": "product",
+      "operators": [
+        "-",
+        "*"
+      ],
+      "functions": []
+    },
+    {
+      "id": 255,
+      "expression": "-(x + 255) / (abs(y) + 1)",
+      "assignments": {
+        "x": 0.16690562,
+        "y": 2.78875265
+      },
+      "family": "quotient",
+      "operators": [
+        "+",
+        "/",
+        "u-"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 256,
+      "expression": "x ^ 2 + y + 256",
+      "assignments": {
+        "x": 0.94397391,
+        "y": 2.39155259
+      },
+      "family": "power-and-sum",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 257,
+      "expression": "2 ^ (x ^ 2) + 257",
+      "assignments": {
+        "x": -0.40245927,
+        "y": 1.71727727
+      },
+      "family": "right-power",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 258,
+      "expression": "sin(x) + cos(y) + 258",
+      "assignments": {
+        "x": -0.37995992,
+        "y": 0.46654247
+      },
+      "family": "trigonometric-pair",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sin",
+        "cos"
+      ]
+    },
+    {
+      "id": 259,
+      "expression": "tan(x / 3) + 259",
+      "assignments": {
+        "x": 0,
+        "y": 2.34392313
+      },
+      "family": "tangent",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "tan"
+      ]
+    },
+    {
+      "id": 260,
+      "expression": "sqrt(x ^ 2 + y + 260)",
+      "assignments": {
+        "x": 0.42367812,
+        "y": 0.07564469
+      },
+      "family": "square-root",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": [
+        "sqrt"
+      ]
+    },
+    {
+      "id": 261,
+      "expression": "ln(y + 261) + 261",
+      "assignments": {
+        "x": -1.06846173,
+        "y": 1.96553049
+      },
+      "family": "natural-log",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "ln"
+      ]
+    },
+    {
+      "id": 262,
+      "expression": "log(y + 262) + 262",
+      "assignments": {
+        "x": -0.90853328,
+        "y": 1.87325673
+      },
+      "family": "base-ten-log",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "log"
+      ]
+    },
+    {
+      "id": 263,
+      "expression": "exp(x / 10) + 263",
+      "assignments": {
+        "x": -1.13610999,
+        "y": 1.75087089
+      },
+      "family": "exponential",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "exp"
+      ]
+    },
+    {
+      "id": 264,
+      "expression": "abs(x - y) + 264",
+      "assignments": {
+        "x": -0.20763091,
+        "y": 1.39535547
+      },
+      "family": "absolute-value",
+      "operators": [
+        "-",
+        "+"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 265,
+      "expression": "cos(sin(x) + sqrt(y + 265)) + 265",
+      "assignments": {
+        "x": -0.42312988,
+        "y": 1.96364215
+      },
+      "family": "nested-functions",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "cos",
+        "sin",
+        "sqrt"
+      ]
+    },
+    {
+      "id": 266,
+      "expression": "sqrt(abs(x) + ln(y + 266)) + 266",
+      "assignments": {
+        "x": 0.63035742,
+        "y": 0.92377635
+      },
+      "family": "nested-logarithm",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sqrt",
+        "abs",
+        "ln"
+      ]
+    },
+    {
+      "id": 267,
+      "expression": "(x + y * 267) / (abs(y) + 267) + 1",
+      "assignments": {
+        "x": 1.01995365,
+        "y": 1.57877386
+      },
+      "family": "mixed-fraction",
+      "operators": [
+        "+",
+        "*",
+        "/"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 268,
+      "expression": "(-x) ^ 2 + y + 268",
+      "assignments": {
+        "x": -0.2719079,
+        "y": 2.719975
+      },
+      "family": "negative-base-square",
+      "operators": [
+        "u-",
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 269,
+      "expression": "(x + 269) ^ (y ^ 2)",
+      "assignments": {
+        "x": -0.55454698,
+        "y": 2.89126228
+      },
+      "family": "nested-power",
+      "operators": [
+        "+",
+        "^"
+      ],
+      "functions": []
+    },
+    {
+      "id": 270,
+      "expression": "exp(sin(x / 5)) + log(abs(y) + 270)",
+      "assignments": {
+        "x": -0.18646937,
+        "y": 2.29623997
+      },
+      "family": "mixed-function-chain",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "exp",
+        "sin",
+        "log",
+        "abs"
+      ]
+    },
+    {
+      "id": 271,
+      "expression": "(x - (y - 271)) * (abs(x) + 1)",
+      "assignments": {
+        "x": 0.35791987,
+        "y": 1.80425318
+      },
+      "family": "parenthesized-subtraction",
+      "operators": [
+        "-",
+        "*",
+        "+"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 272,
+      "expression": "sqrt(y) + abs(x) + 272",
+      "assignments": {
+        "x": -1.01865884,
+        "y": 0
+      },
+      "family": "boundary-safe-root",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sqrt",
+        "abs"
+      ]
+    },
+    {
+      "id": 273,
+      "expression": "ln(y) + 273",
+      "assignments": {
+        "x": -0.99446086,
+        "y": 1
+      },
+      "family": "boundary-logarithm",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "ln"
+      ]
+    },
+    {
+      "id": 274,
+      "expression": "x + y - 274",
+      "assignments": {
+        "x": 1.05099575,
+        "y": 2.91297262
+      },
+      "family": "sum-difference",
+      "operators": [
+        "+",
+        "-"
+      ],
+      "functions": []
+    },
+    {
+      "id": 275,
+      "expression": "(x - y) * 275",
+      "assignments": {
+        "x": -0.28960977,
+        "y": 0.54955684
+      },
+      "family": "product",
+      "operators": [
+        "-",
+        "*"
+      ],
+      "functions": []
+    },
+    {
+      "id": 276,
+      "expression": "-(x + 276) / (abs(y) + 1)",
+      "assignments": {
+        "x": -1.30658164,
+        "y": 2.41928843
+      },
+      "family": "quotient",
+      "operators": [
+        "+",
+        "/",
+        "u-"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 277,
+      "expression": "x ^ 2 + y + 277",
+      "assignments": {
+        "x": -0.91554951,
+        "y": 2.17800242
+      },
+      "family": "power-and-sum",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 278,
+      "expression": "2 ^ (x ^ 2) + 278",
+      "assignments": {
+        "x": 0.24806245,
+        "y": 0.40445058
+      },
+      "family": "right-power",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 279,
+      "expression": "sin(x) + cos(y) + 279",
+      "assignments": {
+        "x": -0.07178422,
+        "y": 2.59261823
+      },
+      "family": "trigonometric-pair",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sin",
+        "cos"
+      ]
+    },
+    {
+      "id": 280,
+      "expression": "tan(x / 3) + 280",
+      "assignments": {
+        "x": 0,
+        "y": 1.99670737
+      },
+      "family": "tangent",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "tan"
+      ]
+    },
+    {
+      "id": 281,
+      "expression": "sqrt(x ^ 2 + y + 281)",
+      "assignments": {
+        "x": 0.35881329,
+        "y": 0.92753514
+      },
+      "family": "square-root",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": [
+        "sqrt"
+      ]
+    },
+    {
+      "id": 282,
+      "expression": "ln(y + 282) + 282",
+      "assignments": {
+        "x": 0.65495008,
+        "y": 1.02014124
+      },
+      "family": "natural-log",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "ln"
+      ]
+    },
+    {
+      "id": 283,
+      "expression": "log(y + 283) + 283",
+      "assignments": {
+        "x": -0.53551852,
+        "y": 2.2489898
+      },
+      "family": "base-ten-log",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "log"
+      ]
+    },
+    {
+      "id": 284,
+      "expression": "exp(x / 10) + 284",
+      "assignments": {
+        "x": 1.23596244,
+        "y": 0.6311648
+      },
+      "family": "exponential",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "exp"
+      ]
+    },
+    {
+      "id": 285,
+      "expression": "abs(x - y) + 285",
+      "assignments": {
+        "x": -1.4677077,
+        "y": 1.07626894
+      },
+      "family": "absolute-value",
+      "operators": [
+        "-",
+        "+"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 286,
+      "expression": "cos(sin(x) + sqrt(y + 286)) + 286",
+      "assignments": {
+        "x": -1.09610298,
+        "y": 0.4362179
+      },
+      "family": "nested-functions",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "cos",
+        "sin",
+        "sqrt"
+      ]
+    },
+    {
+      "id": 287,
+      "expression": "sqrt(abs(x) + ln(y + 287)) + 287",
+      "assignments": {
+        "x": -1.35400949,
+        "y": 2.57565157
+      },
+      "family": "nested-logarithm",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sqrt",
+        "abs",
+        "ln"
+      ]
+    },
+    {
+      "id": 288,
+      "expression": "(x + y * 288) / (abs(y) + 288) + 1",
+      "assignments": {
+        "x": -0.20669157,
+        "y": 1.94613475
+      },
+      "family": "mixed-fraction",
+      "operators": [
+        "+",
+        "*",
+        "/"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 289,
+      "expression": "(-x) ^ 2 + y + 289",
+      "assignments": {
+        "x": -0.79917474,
+        "y": 0.90156807
+      },
+      "family": "negative-base-square",
+      "operators": [
+        "u-",
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 290,
+      "expression": "(x + 290) ^ (y ^ 2)",
+      "assignments": {
+        "x": 1.23377008,
+        "y": 2.36014963
+      },
+      "family": "nested-power",
+      "operators": [
+        "+",
+        "^"
+      ],
+      "functions": []
+    },
+    {
+      "id": 291,
+      "expression": "exp(sin(x / 5)) + log(abs(y) + 291)",
+      "assignments": {
+        "x": -0.36775126,
+        "y": 0.09669479
+      },
+      "family": "mixed-function-chain",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "exp",
+        "sin",
+        "log",
+        "abs"
+      ]
+    },
+    {
+      "id": 292,
+      "expression": "(x - (y - 292)) * (abs(x) + 1)",
+      "assignments": {
+        "x": 0.21245957,
+        "y": 0.51001007
+      },
+      "family": "parenthesized-subtraction",
+      "operators": [
+        "-",
+        "*",
+        "+"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 293,
+      "expression": "sqrt(y) + abs(x) + 293",
+      "assignments": {
+        "x": 1.40535721,
+        "y": 0
+      },
+      "family": "boundary-safe-root",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sqrt",
+        "abs"
+      ]
+    },
+    {
+      "id": 294,
+      "expression": "ln(y) + 294",
+      "assignments": {
+        "x": 0.90217386,
+        "y": 1
+      },
+      "family": "boundary-logarithm",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "ln"
+      ]
+    },
+    {
+      "id": 295,
+      "expression": "x + y - 295",
+      "assignments": {
+        "x": -0.93805098,
+        "y": 2.9008805
+      },
+      "family": "sum-difference",
+      "operators": [
+        "+",
+        "-"
+      ],
+      "functions": []
+    },
+    {
+      "id": 296,
+      "expression": "(x - y) * 296",
+      "assignments": {
+        "x": -0.0733509,
+        "y": 1.82350478
+      },
+      "family": "product",
+      "operators": [
+        "-",
+        "*"
+      ],
+      "functions": []
+    },
+    {
+      "id": 297,
+      "expression": "-(x + 297) / (abs(y) + 1)",
+      "assignments": {
+        "x": 0.87207492,
+        "y": 0.75934609
+      },
+      "family": "quotient",
+      "operators": [
+        "+",
+        "/",
+        "u-"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 298,
+      "expression": "x ^ 2 + y + 298",
+      "assignments": {
+        "x": 0.78506013,
+        "y": 2.42359761
+      },
+      "family": "power-and-sum",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 299,
+      "expression": "2 ^ (x ^ 2) + 299",
+      "assignments": {
+        "x": 0.38695558,
+        "y": 2.46107313
+      },
+      "family": "right-power",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 300,
+      "expression": "sin(x) + cos(y) + 300",
+      "assignments": {
+        "x": -1.39242535,
+        "y": 0.45393139
+      },
+      "family": "trigonometric-pair",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sin",
+        "cos"
+      ]
+    },
+    {
+      "id": 301,
+      "expression": "tan(x / 3) + 301",
+      "assignments": {
+        "x": 0,
+        "y": 0.7994435
+      },
+      "family": "tangent",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "tan"
+      ]
+    },
+    {
+      "id": 302,
+      "expression": "sqrt(x ^ 2 + y + 302)",
+      "assignments": {
+        "x": 0.16383719,
+        "y": 1.33208949
+      },
+      "family": "square-root",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": [
+        "sqrt"
+      ]
+    },
+    {
+      "id": 303,
+      "expression": "ln(y + 303) + 303",
+      "assignments": {
+        "x": 0.89378844,
+        "y": 2.42554913
+      },
+      "family": "natural-log",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "ln"
+      ]
+    },
+    {
+      "id": 304,
+      "expression": "log(y + 304) + 304",
+      "assignments": {
+        "x": 0.79625757,
+        "y": 1.86635331
+      },
+      "family": "base-ten-log",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "log"
+      ]
+    },
+    {
+      "id": 305,
+      "expression": "exp(x / 10) + 305",
+      "assignments": {
+        "x": 1.17692936,
+        "y": 0.58896047
+      },
+      "family": "exponential",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "exp"
+      ]
+    },
+    {
+      "id": 306,
+      "expression": "abs(x - y) + 306",
+      "assignments": {
+        "x": -0.30002073,
+        "y": 2.22369242
+      },
+      "family": "absolute-value",
+      "operators": [
+        "-",
+        "+"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 307,
+      "expression": "cos(sin(x) + sqrt(y + 307)) + 307",
+      "assignments": {
+        "x": 1.41260774,
+        "y": 1.13118048
+      },
+      "family": "nested-functions",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "cos",
+        "sin",
+        "sqrt"
+      ]
+    },
+    {
+      "id": 308,
+      "expression": "sqrt(abs(x) + ln(y + 308)) + 308",
+      "assignments": {
+        "x": 0.72140231,
+        "y": 2.40161209
+      },
+      "family": "nested-logarithm",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sqrt",
+        "abs",
+        "ln"
+      ]
+    },
+    {
+      "id": 309,
+      "expression": "(x + y * 309) / (abs(y) + 309) + 1",
+      "assignments": {
+        "x": -0.31924254,
+        "y": 2.03100285
+      },
+      "family": "mixed-fraction",
+      "operators": [
+        "+",
+        "*",
+        "/"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 310,
+      "expression": "(-x) ^ 2 + y + 310",
+      "assignments": {
+        "x": 0.59713591,
+        "y": 1.87182701
+      },
+      "family": "negative-base-square",
+      "operators": [
+        "u-",
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 311,
+      "expression": "(x + 311) ^ (y ^ 2)",
+      "assignments": {
+        "x": -0.28630188,
+        "y": 1.58849337
+      },
+      "family": "nested-power",
+      "operators": [
+        "+",
+        "^"
+      ],
+      "functions": []
+    },
+    {
+      "id": 312,
+      "expression": "exp(sin(x / 5)) + log(abs(y) + 312)",
+      "assignments": {
+        "x": 0.3052558,
+        "y": 1.15122987
+      },
+      "family": "mixed-function-chain",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "exp",
+        "sin",
+        "log",
+        "abs"
+      ]
+    },
+    {
+      "id": 313,
+      "expression": "(x - (y - 313)) * (abs(x) + 1)",
+      "assignments": {
+        "x": 0.07112281,
+        "y": 1.92181305
+      },
+      "family": "parenthesized-subtraction",
+      "operators": [
+        "-",
+        "*",
+        "+"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 314,
+      "expression": "sqrt(y) + abs(x) + 314",
+      "assignments": {
+        "x": 0.95074127,
+        "y": 0
+      },
+      "family": "boundary-safe-root",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sqrt",
+        "abs"
+      ]
+    },
+    {
+      "id": 315,
+      "expression": "ln(y) + 315",
+      "assignments": {
+        "x": 0.59145312,
+        "y": 1
+      },
+      "family": "boundary-logarithm",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "ln"
+      ]
+    },
+    {
+      "id": 316,
+      "expression": "x + y - 316",
+      "assignments": {
+        "x": 0.35696683,
+        "y": 2.42918665
+      },
+      "family": "sum-difference",
+      "operators": [
+        "+",
+        "-"
+      ],
+      "functions": []
+    },
+    {
+      "id": 317,
+      "expression": "(x - y) * 317",
+      "assignments": {
+        "x": -0.83356371,
+        "y": 2.58114119
+      },
+      "family": "product",
+      "operators": [
+        "-",
+        "*"
+      ],
+      "functions": []
+    },
+    {
+      "id": 318,
+      "expression": "-(x + 318) / (abs(y) + 1)",
+      "assignments": {
+        "x": 1.2851236,
+        "y": 2.5801377
+      },
+      "family": "quotient",
+      "operators": [
+        "+",
+        "/",
+        "u-"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 319,
+      "expression": "x ^ 2 + y + 319",
+      "assignments": {
+        "x": 0.63585956,
+        "y": 0.38201593
+      },
+      "family": "power-and-sum",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 320,
+      "expression": "2 ^ (x ^ 2) + 320",
+      "assignments": {
+        "x": 0.95344542,
+        "y": 2.94057267
+      },
+      "family": "right-power",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 321,
+      "expression": "sin(x) + cos(y) + 321",
+      "assignments": {
+        "x": 0.34925672,
+        "y": 2.75449118
+      },
+      "family": "trigonometric-pair",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sin",
+        "cos"
+      ]
+    },
+    {
+      "id": 322,
+      "expression": "tan(x / 3) + 322",
+      "assignments": {
+        "x": 0,
+        "y": 2.83093861
+      },
+      "family": "tangent",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "tan"
+      ]
+    },
+    {
+      "id": 323,
+      "expression": "sqrt(x ^ 2 + y + 323)",
+      "assignments": {
+        "x": -1.30851814,
+        "y": 1.07932618
+      },
+      "family": "square-root",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": [
+        "sqrt"
+      ]
+    },
+    {
+      "id": 324,
+      "expression": "ln(y + 324) + 324",
+      "assignments": {
+        "x": -0.99227781,
+        "y": 1.99711574
+      },
+      "family": "natural-log",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "ln"
+      ]
+    },
+    {
+      "id": 325,
+      "expression": "log(y + 325) + 325",
+      "assignments": {
+        "x": -1.38097475,
+        "y": 1.2372418
+      },
+      "family": "base-ten-log",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "log"
+      ]
+    },
+    {
+      "id": 326,
+      "expression": "exp(x / 10) + 326",
+      "assignments": {
+        "x": -0.32684145,
+        "y": 1.47557549
+      },
+      "family": "exponential",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "exp"
+      ]
+    },
+    {
+      "id": 327,
+      "expression": "abs(x - y) + 327",
+      "assignments": {
+        "x": -0.99605353,
+        "y": 2.22376131
+      },
+      "family": "absolute-value",
+      "operators": [
+        "-",
+        "+"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 328,
+      "expression": "cos(sin(x) + sqrt(y + 328)) + 328",
+      "assignments": {
+        "x": 1.02480774,
+        "y": 2.32958358
+      },
+      "family": "nested-functions",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "cos",
+        "sin",
+        "sqrt"
+      ]
+    },
+    {
+      "id": 329,
+      "expression": "sqrt(abs(x) + ln(y + 329)) + 329",
+      "assignments": {
+        "x": 0.33229972,
+        "y": 1.4206428
+      },
+      "family": "nested-logarithm",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sqrt",
+        "abs",
+        "ln"
+      ]
+    },
+    {
+      "id": 330,
+      "expression": "(x + y * 330) / (abs(y) + 330) + 1",
+      "assignments": {
+        "x": 0.37892223,
+        "y": 1.7494166
+      },
+      "family": "mixed-fraction",
+      "operators": [
+        "+",
+        "*",
+        "/"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 331,
+      "expression": "(-x) ^ 2 + y + 331",
+      "assignments": {
+        "x": 1.05392624,
+        "y": 2.78562228
+      },
+      "family": "negative-base-square",
+      "operators": [
+        "u-",
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 332,
+      "expression": "(x + 332) ^ (y ^ 2)",
+      "assignments": {
+        "x": 0.04505205,
+        "y": 1.49706118
+      },
+      "family": "nested-power",
+      "operators": [
+        "+",
+        "^"
+      ],
+      "functions": []
+    },
+    {
+      "id": 333,
+      "expression": "exp(sin(x / 5)) + log(abs(y) + 333)",
+      "assignments": {
+        "x": -0.36951095,
+        "y": 2.00968599
+      },
+      "family": "mixed-function-chain",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "exp",
+        "sin",
+        "log",
+        "abs"
+      ]
+    },
+    {
+      "id": 334,
+      "expression": "(x - (y - 334)) * (abs(x) + 1)",
+      "assignments": {
+        "x": 0.75640372,
+        "y": 0.16336424
+      },
+      "family": "parenthesized-subtraction",
+      "operators": [
+        "-",
+        "*",
+        "+"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 335,
+      "expression": "sqrt(y) + abs(x) + 335",
+      "assignments": {
+        "x": 0.07862476,
+        "y": 0
+      },
+      "family": "boundary-safe-root",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sqrt",
+        "abs"
+      ]
+    },
+    {
+      "id": 336,
+      "expression": "ln(y) + 336",
+      "assignments": {
+        "x": 0.77500379,
+        "y": 1
+      },
+      "family": "boundary-logarithm",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "ln"
+      ]
+    },
+    {
+      "id": 337,
+      "expression": "x + y - 337",
+      "assignments": {
+        "x": -1.44491239,
+        "y": 0.46285136
+      },
+      "family": "sum-difference",
+      "operators": [
+        "+",
+        "-"
+      ],
+      "functions": []
+    },
+    {
+      "id": 338,
+      "expression": "(x - y) * 338",
+      "assignments": {
+        "x": 1.09354211,
+        "y": 1.42094462
+      },
+      "family": "product",
+      "operators": [
+        "-",
+        "*"
+      ],
+      "functions": []
+    },
+    {
+      "id": 339,
+      "expression": "-(x + 339) / (abs(y) + 1)",
+      "assignments": {
+        "x": 1.28076076,
+        "y": 0.54791288
+      },
+      "family": "quotient",
+      "operators": [
+        "+",
+        "/",
+        "u-"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 340,
+      "expression": "x ^ 2 + y + 340",
+      "assignments": {
+        "x": -0.09423023,
+        "y": 2.648761
+      },
+      "family": "power-and-sum",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 341,
+      "expression": "2 ^ (x ^ 2) + 341",
+      "assignments": {
+        "x": -1.14959039,
+        "y": 0.30372813
+      },
+      "family": "right-power",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 342,
+      "expression": "sin(x) + cos(y) + 342",
+      "assignments": {
+        "x": -0.73267324,
+        "y": 0.3322727
+      },
+      "family": "trigonometric-pair",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sin",
+        "cos"
+      ]
+    },
+    {
+      "id": 343,
+      "expression": "tan(x / 3) + 343",
+      "assignments": {
+        "x": 0,
+        "y": 1.23045749
+      },
+      "family": "tangent",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "tan"
+      ]
+    },
+    {
+      "id": 344,
+      "expression": "sqrt(x ^ 2 + y + 344)",
+      "assignments": {
+        "x": -0.38112573,
+        "y": 0.93248558
+      },
+      "family": "square-root",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": [
+        "sqrt"
+      ]
+    },
+    {
+      "id": 345,
+      "expression": "ln(y + 345) + 345",
+      "assignments": {
+        "x": 1.45382342,
+        "y": 1.65451087
+      },
+      "family": "natural-log",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "ln"
+      ]
+    },
+    {
+      "id": 346,
+      "expression": "log(y + 346) + 346",
+      "assignments": {
+        "x": 0.5934067,
+        "y": 1.52489202
+      },
+      "family": "base-ten-log",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "log"
+      ]
+    },
+    {
+      "id": 347,
+      "expression": "exp(x / 10) + 347",
+      "assignments": {
+        "x": 0.92220208,
+        "y": 2.6366501
+      },
+      "family": "exponential",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "exp"
+      ]
+    },
+    {
+      "id": 348,
+      "expression": "abs(x - y) + 348",
+      "assignments": {
+        "x": 0.2796184,
+        "y": 2.04690436
+      },
+      "family": "absolute-value",
+      "operators": [
+        "-",
+        "+"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 349,
+      "expression": "cos(sin(x) + sqrt(y + 349)) + 349",
+      "assignments": {
+        "x": -1.32651399,
+        "y": 1.54137062
+      },
+      "family": "nested-functions",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "cos",
+        "sin",
+        "sqrt"
+      ]
+    },
+    {
+      "id": 350,
+      "expression": "sqrt(abs(x) + ln(y + 350)) + 350",
+      "assignments": {
+        "x": 0.86320001,
+        "y": 0.25148956
+      },
+      "family": "nested-logarithm",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sqrt",
+        "abs",
+        "ln"
+      ]
+    },
+    {
+      "id": 351,
+      "expression": "(x + y * 351) / (abs(y) + 351) + 1",
+      "assignments": {
+        "x": 1.10037994,
+        "y": 1.15428129
+      },
+      "family": "mixed-fraction",
+      "operators": [
+        "+",
+        "*",
+        "/"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 352,
+      "expression": "(-x) ^ 2 + y + 352",
+      "assignments": {
+        "x": -0.68206045,
+        "y": 0.57247378
+      },
+      "family": "negative-base-square",
+      "operators": [
+        "u-",
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 353,
+      "expression": "(x + 353) ^ (y ^ 2)",
+      "assignments": {
+        "x": 1.05357731,
+        "y": 1.02170091
+      },
+      "family": "nested-power",
+      "operators": [
+        "+",
+        "^"
+      ],
+      "functions": []
+    },
+    {
+      "id": 354,
+      "expression": "exp(sin(x / 5)) + log(abs(y) + 354)",
+      "assignments": {
+        "x": -0.43149682,
+        "y": 0.99448558
+      },
+      "family": "mixed-function-chain",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "exp",
+        "sin",
+        "log",
+        "abs"
+      ]
+    },
+    {
+      "id": 355,
+      "expression": "(x - (y - 355)) * (abs(x) + 1)",
+      "assignments": {
+        "x": -0.83579092,
+        "y": 0.37419035
+      },
+      "family": "parenthesized-subtraction",
+      "operators": [
+        "-",
+        "*",
+        "+"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 356,
+      "expression": "sqrt(y) + abs(x) + 356",
+      "assignments": {
+        "x": -0.70322934,
+        "y": 0
+      },
+      "family": "boundary-safe-root",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sqrt",
+        "abs"
+      ]
+    },
+    {
+      "id": 357,
+      "expression": "ln(y) + 357",
+      "assignments": {
+        "x": -0.07296544,
+        "y": 1
+      },
+      "family": "boundary-logarithm",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "ln"
+      ]
+    },
+    {
+      "id": 358,
+      "expression": "x + y - 358",
+      "assignments": {
+        "x": 1.31360049,
+        "y": 0.11749844
+      },
+      "family": "sum-difference",
+      "operators": [
+        "+",
+        "-"
+      ],
+      "functions": []
+    },
+    {
+      "id": 359,
+      "expression": "(x - y) * 359",
+      "assignments": {
+        "x": 1.34124956,
+        "y": 2.63782387
+      },
+      "family": "product",
+      "operators": [
+        "-",
+        "*"
+      ],
+      "functions": []
+    },
+    {
+      "id": 360,
+      "expression": "-(x + 360) / (abs(y) + 1)",
+      "assignments": {
+        "x": 1.16789971,
+        "y": 0.5080743
+      },
+      "family": "quotient",
+      "operators": [
+        "+",
+        "/",
+        "u-"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 361,
+      "expression": "x ^ 2 + y + 361",
+      "assignments": {
+        "x": 0.65578669,
+        "y": 1.56506157
+      },
+      "family": "power-and-sum",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 362,
+      "expression": "2 ^ (x ^ 2) + 362",
+      "assignments": {
+        "x": -0.58512659,
+        "y": 0.4136845
+      },
+      "family": "right-power",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 363,
+      "expression": "sin(x) + cos(y) + 363",
+      "assignments": {
+        "x": 0.5159828,
+        "y": 1.50666934
+      },
+      "family": "trigonometric-pair",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sin",
+        "cos"
+      ]
+    },
+    {
+      "id": 364,
+      "expression": "tan(x / 3) + 364",
+      "assignments": {
+        "x": 0,
+        "y": 0.21728429
+      },
+      "family": "tangent",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "tan"
+      ]
+    },
+    {
+      "id": 365,
+      "expression": "sqrt(x ^ 2 + y + 365)",
+      "assignments": {
+        "x": 0.55848871,
+        "y": 1.65045655
+      },
+      "family": "square-root",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": [
+        "sqrt"
+      ]
+    },
+    {
+      "id": 366,
+      "expression": "ln(y + 366) + 366",
+      "assignments": {
+        "x": -1.31209008,
+        "y": 1.50095288
+      },
+      "family": "natural-log",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "ln"
+      ]
+    },
+    {
+      "id": 367,
+      "expression": "log(y + 367) + 367",
+      "assignments": {
+        "x": -0.748704,
+        "y": 1.70356373
+      },
+      "family": "base-ten-log",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "log"
+      ]
+    },
+    {
+      "id": 368,
+      "expression": "exp(x / 10) + 368",
+      "assignments": {
+        "x": 0.18613451,
+        "y": 2.75143238
+      },
+      "family": "exponential",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "exp"
+      ]
+    },
+    {
+      "id": 369,
+      "expression": "abs(x - y) + 369",
+      "assignments": {
+        "x": -1.47424391,
+        "y": 2.3816685
+      },
+      "family": "absolute-value",
+      "operators": [
+        "-",
+        "+"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 370,
+      "expression": "cos(sin(x) + sqrt(y + 370)) + 370",
+      "assignments": {
+        "x": -0.57788605,
+        "y": 1.46405539
+      },
+      "family": "nested-functions",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "cos",
+        "sin",
+        "sqrt"
+      ]
+    },
+    {
+      "id": 371,
+      "expression": "sqrt(abs(x) + ln(y + 371)) + 371",
+      "assignments": {
+        "x": 1.49746648,
+        "y": 1.62587708
+      },
+      "family": "nested-logarithm",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sqrt",
+        "abs",
+        "ln"
+      ]
+    },
+    {
+      "id": 372,
+      "expression": "(x + y * 372) / (abs(y) + 372) + 1",
+      "assignments": {
+        "x": -0.89117456,
+        "y": 2.87553007
+      },
+      "family": "mixed-fraction",
+      "operators": [
+        "+",
+        "*",
+        "/"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 373,
+      "expression": "(-x) ^ 2 + y + 373",
+      "assignments": {
+        "x": 0.32289913,
+        "y": 1.89652005
+      },
+      "family": "negative-base-square",
+      "operators": [
+        "u-",
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 374,
+      "expression": "(x + 374) ^ (y ^ 2)",
+      "assignments": {
+        "x": -0.45718529,
+        "y": 0.89355132
+      },
+      "family": "nested-power",
+      "operators": [
+        "+",
+        "^"
+      ],
+      "functions": []
+    },
+    {
+      "id": 375,
+      "expression": "exp(sin(x / 5)) + log(abs(y) + 375)",
+      "assignments": {
+        "x": -0.01135391,
+        "y": 0.38057114
+      },
+      "family": "mixed-function-chain",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "exp",
+        "sin",
+        "log",
+        "abs"
+      ]
+    },
+    {
+      "id": 376,
+      "expression": "(x - (y - 376)) * (abs(x) + 1)",
+      "assignments": {
+        "x": 0.2992034,
+        "y": 0.77870692
+      },
+      "family": "parenthesized-subtraction",
+      "operators": [
+        "-",
+        "*",
+        "+"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 377,
+      "expression": "sqrt(y) + abs(x) + 377",
+      "assignments": {
+        "x": -1.41984271,
+        "y": 0
+      },
+      "family": "boundary-safe-root",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sqrt",
+        "abs"
+      ]
+    },
+    {
+      "id": 378,
+      "expression": "ln(y) + 378",
+      "assignments": {
+        "x": -0.03912394,
+        "y": 1
+      },
+      "family": "boundary-logarithm",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "ln"
+      ]
+    },
+    {
+      "id": 379,
+      "expression": "x + y - 379",
+      "assignments": {
+        "x": 1.32684554,
+        "y": 2.79113288
+      },
+      "family": "sum-difference",
+      "operators": [
+        "+",
+        "-"
+      ],
+      "functions": []
+    },
+    {
+      "id": 380,
+      "expression": "(x - y) * 380",
+      "assignments": {
+        "x": 1.05372185,
+        "y": 1.59598784
+      },
+      "family": "product",
+      "operators": [
+        "-",
+        "*"
+      ],
+      "functions": []
+    },
+    {
+      "id": 381,
+      "expression": "-(x + 381) / (abs(y) + 1)",
+      "assignments": {
+        "x": -0.52956634,
+        "y": 0.82917401
+      },
+      "family": "quotient",
+      "operators": [
+        "+",
+        "/",
+        "u-"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 382,
+      "expression": "x ^ 2 + y + 382",
+      "assignments": {
+        "x": 1.10980593,
+        "y": 0.95491215
+      },
+      "family": "power-and-sum",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 383,
+      "expression": "2 ^ (x ^ 2) + 383",
+      "assignments": {
+        "x": -1.24658116,
+        "y": 1.72638318
+      },
+      "family": "right-power",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 384,
+      "expression": "sin(x) + cos(y) + 384",
+      "assignments": {
+        "x": -0.46965449,
+        "y": 2.5769455
+      },
+      "family": "trigonometric-pair",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sin",
+        "cos"
+      ]
+    },
+    {
+      "id": 385,
+      "expression": "tan(x / 3) + 385",
+      "assignments": {
+        "x": 0,
+        "y": 1.98635154
+      },
+      "family": "tangent",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "tan"
+      ]
+    },
+    {
+      "id": 386,
+      "expression": "sqrt(x ^ 2 + y + 386)",
+      "assignments": {
+        "x": -0.32963435,
+        "y": 2.6038667
+      },
+      "family": "square-root",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": [
+        "sqrt"
+      ]
+    },
+    {
+      "id": 387,
+      "expression": "ln(y + 387) + 387",
+      "assignments": {
+        "x": 0.6080476,
+        "y": 2.65116035
+      },
+      "family": "natural-log",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "ln"
+      ]
+    },
+    {
+      "id": 388,
+      "expression": "log(y + 388) + 388",
+      "assignments": {
+        "x": 1.31690969,
+        "y": 0.35122762
+      },
+      "family": "base-ten-log",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "log"
+      ]
+    },
+    {
+      "id": 389,
+      "expression": "exp(x / 10) + 389",
+      "assignments": {
+        "x": 0.43387734,
+        "y": 2.88228609
+      },
+      "family": "exponential",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "exp"
+      ]
+    },
+    {
+      "id": 390,
+      "expression": "abs(x - y) + 390",
+      "assignments": {
+        "x": 0.48267936,
+        "y": 1.10944867
+      },
+      "family": "absolute-value",
+      "operators": [
+        "-",
+        "+"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 391,
+      "expression": "cos(sin(x) + sqrt(y + 391)) + 391",
+      "assignments": {
+        "x": 0.47522547,
+        "y": 1.89887874
+      },
+      "family": "nested-functions",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "cos",
+        "sin",
+        "sqrt"
+      ]
+    },
+    {
+      "id": 392,
+      "expression": "sqrt(abs(x) + ln(y + 392)) + 392",
+      "assignments": {
+        "x": -0.81302033,
+        "y": 0.59095936
+      },
+      "family": "nested-logarithm",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sqrt",
+        "abs",
+        "ln"
+      ]
+    },
+    {
+      "id": 393,
+      "expression": "(x + y * 393) / (abs(y) + 393) + 1",
+      "assignments": {
+        "x": -0.70922198,
+        "y": 2.49763169
+      },
+      "family": "mixed-fraction",
+      "operators": [
+        "+",
+        "*",
+        "/"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 394,
+      "expression": "(-x) ^ 2 + y + 394",
+      "assignments": {
+        "x": -1.35415664,
+        "y": 0.66635247
+      },
+      "family": "negative-base-square",
+      "operators": [
+        "u-",
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 395,
+      "expression": "(x + 395) ^ (y ^ 2)",
+      "assignments": {
+        "x": 0.01824246,
+        "y": 1.26596236
+      },
+      "family": "nested-power",
+      "operators": [
+        "+",
+        "^"
+      ],
+      "functions": []
+    },
+    {
+      "id": 396,
+      "expression": "exp(sin(x / 5)) + log(abs(y) + 396)",
+      "assignments": {
+        "x": 1.04321012,
+        "y": 0.57002063
+      },
+      "family": "mixed-function-chain",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "exp",
+        "sin",
+        "log",
+        "abs"
+      ]
+    },
+    {
+      "id": 397,
+      "expression": "(x - (y - 397)) * (abs(x) + 1)",
+      "assignments": {
+        "x": 0.51613238,
+        "y": 1.48772197
+      },
+      "family": "parenthesized-subtraction",
+      "operators": [
+        "-",
+        "*",
+        "+"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 398,
+      "expression": "sqrt(y) + abs(x) + 398",
+      "assignments": {
+        "x": 0.80503548,
+        "y": 0
+      },
+      "family": "boundary-safe-root",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sqrt",
+        "abs"
+      ]
+    },
+    {
+      "id": 399,
+      "expression": "ln(y) + 399",
+      "assignments": {
+        "x": 0.50066936,
+        "y": 1
+      },
+      "family": "boundary-logarithm",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "ln"
+      ]
+    },
+    {
+      "id": 400,
+      "expression": "x + y - 400",
+      "assignments": {
+        "x": 1.0482044,
+        "y": 0.67019843
+      },
+      "family": "sum-difference",
+      "operators": [
+        "+",
+        "-"
+      ],
+      "functions": []
+    },
+    {
+      "id": 401,
+      "expression": "(x - y) * 401",
+      "assignments": {
+        "x": 0.22467699,
+        "y": 2.6723162
+      },
+      "family": "product",
+      "operators": [
+        "-",
+        "*"
+      ],
+      "functions": []
+    },
+    {
+      "id": 402,
+      "expression": "-(x + 402) / (abs(y) + 1)",
+      "assignments": {
+        "x": -1.37387551,
+        "y": 1.09985091
+      },
+      "family": "quotient",
+      "operators": [
+        "+",
+        "/",
+        "u-"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 403,
+      "expression": "x ^ 2 + y + 403",
+      "assignments": {
+        "x": -1.0046579,
+        "y": 2.02869614
+      },
+      "family": "power-and-sum",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 404,
+      "expression": "2 ^ (x ^ 2) + 404",
+      "assignments": {
+        "x": -1.05712601,
+        "y": 0.58421424
+      },
+      "family": "right-power",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 405,
+      "expression": "sin(x) + cos(y) + 405",
+      "assignments": {
+        "x": -0.42228179,
+        "y": 0.64722041
+      },
+      "family": "trigonometric-pair",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sin",
+        "cos"
+      ]
+    },
+    {
+      "id": 406,
+      "expression": "tan(x / 3) + 406",
+      "assignments": {
+        "x": 0,
+        "y": 0.55092656
+      },
+      "family": "tangent",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "tan"
+      ]
+    },
+    {
+      "id": 407,
+      "expression": "sqrt(x ^ 2 + y + 407)",
+      "assignments": {
+        "x": 1.2808461,
+        "y": 1.58839486
+      },
+      "family": "square-root",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": [
+        "sqrt"
+      ]
+    },
+    {
+      "id": 408,
+      "expression": "ln(y + 408) + 408",
+      "assignments": {
+        "x": -1.44770212,
+        "y": 0.86562631
+      },
+      "family": "natural-log",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "ln"
+      ]
+    },
+    {
+      "id": 409,
+      "expression": "log(y + 409) + 409",
+      "assignments": {
+        "x": 1.27336663,
+        "y": 1.81778346
+      },
+      "family": "base-ten-log",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "log"
+      ]
+    },
+    {
+      "id": 410,
+      "expression": "exp(x / 10) + 410",
+      "assignments": {
+        "x": 0.18107903,
+        "y": 2.77709076
+      },
+      "family": "exponential",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "exp"
+      ]
+    },
+    {
+      "id": 411,
+      "expression": "abs(x - y) + 411",
+      "assignments": {
+        "x": 0.42550069,
+        "y": 0.78754816
+      },
+      "family": "absolute-value",
+      "operators": [
+        "-",
+        "+"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 412,
+      "expression": "cos(sin(x) + sqrt(y + 412)) + 412",
+      "assignments": {
+        "x": 0.47908186,
+        "y": 0.97560702
+      },
+      "family": "nested-functions",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "cos",
+        "sin",
+        "sqrt"
+      ]
+    },
+    {
+      "id": 413,
+      "expression": "sqrt(abs(x) + ln(y + 413)) + 413",
+      "assignments": {
+        "x": -1.27572859,
+        "y": 1.10426817
+      },
+      "family": "nested-logarithm",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sqrt",
+        "abs",
+        "ln"
+      ]
+    },
+    {
+      "id": 414,
+      "expression": "(x + y * 414) / (abs(y) + 414) + 1",
+      "assignments": {
+        "x": 0.24662104,
+        "y": 1.13254415
+      },
+      "family": "mixed-fraction",
+      "operators": [
+        "+",
+        "*",
+        "/"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 415,
+      "expression": "(-x) ^ 2 + y + 415",
+      "assignments": {
+        "x": -0.94115654,
+        "y": 2.61975717
+      },
+      "family": "negative-base-square",
+      "operators": [
+        "u-",
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 416,
+      "expression": "(x + 416) ^ (y ^ 2)",
+      "assignments": {
+        "x": 0.984218,
+        "y": 2.67659525
+      },
+      "family": "nested-power",
+      "operators": [
+        "+",
+        "^"
+      ],
+      "functions": []
+    },
+    {
+      "id": 417,
+      "expression": "exp(sin(x / 5)) + log(abs(y) + 417)",
+      "assignments": {
+        "x": -0.07714536,
+        "y": 0.86909739
+      },
+      "family": "mixed-function-chain",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "exp",
+        "sin",
+        "log",
+        "abs"
+      ]
+    },
+    {
+      "id": 418,
+      "expression": "(x - (y - 418)) * (abs(x) + 1)",
+      "assignments": {
+        "x": -0.10086834,
+        "y": 2.34965816
+      },
+      "family": "parenthesized-subtraction",
+      "operators": [
+        "-",
+        "*",
+        "+"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 419,
+      "expression": "sqrt(y) + abs(x) + 419",
+      "assignments": {
+        "x": 0.33061461,
+        "y": 0
+      },
+      "family": "boundary-safe-root",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sqrt",
+        "abs"
+      ]
+    },
+    {
+      "id": 420,
+      "expression": "ln(y) + 420",
+      "assignments": {
+        "x": 0.05544394,
+        "y": 1
+      },
+      "family": "boundary-logarithm",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "ln"
+      ]
+    },
+    {
+      "id": 421,
+      "expression": "x + y - 421",
+      "assignments": {
+        "x": -1.00595423,
+        "y": 1.26597509
+      },
+      "family": "sum-difference",
+      "operators": [
+        "+",
+        "-"
+      ],
+      "functions": []
+    },
+    {
+      "id": 422,
+      "expression": "(x - y) * 422",
+      "assignments": {
+        "x": -1.41042514,
+        "y": 0.34043984
+      },
+      "family": "product",
+      "operators": [
+        "-",
+        "*"
+      ],
+      "functions": []
+    },
+    {
+      "id": 423,
+      "expression": "-(x + 423) / (abs(y) + 1)",
+      "assignments": {
+        "x": 0.55724138,
+        "y": 1.45023645
+      },
+      "family": "quotient",
+      "operators": [
+        "+",
+        "/",
+        "u-"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 424,
+      "expression": "x ^ 2 + y + 424",
+      "assignments": {
+        "x": 0.66310234,
+        "y": 1.64772119
+      },
+      "family": "power-and-sum",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 425,
+      "expression": "2 ^ (x ^ 2) + 425",
+      "assignments": {
+        "x": 0.4355159,
+        "y": 0.36088248
+      },
+      "family": "right-power",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 426,
+      "expression": "sin(x) + cos(y) + 426",
+      "assignments": {
+        "x": -0.42523823,
+        "y": 2.5448717
+      },
+      "family": "trigonometric-pair",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sin",
+        "cos"
+      ]
+    },
+    {
+      "id": 427,
+      "expression": "tan(x / 3) + 427",
+      "assignments": {
+        "x": 0,
+        "y": 2.4927494
+      },
+      "family": "tangent",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "tan"
+      ]
+    },
+    {
+      "id": 428,
+      "expression": "sqrt(x ^ 2 + y + 428)",
+      "assignments": {
+        "x": -0.79649984,
+        "y": 1.34819013
+      },
+      "family": "square-root",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": [
+        "sqrt"
+      ]
+    },
+    {
+      "id": 429,
+      "expression": "ln(y + 429) + 429",
+      "assignments": {
+        "x": 0.04541226,
+        "y": 1.07494906
+      },
+      "family": "natural-log",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "ln"
+      ]
+    },
+    {
+      "id": 430,
+      "expression": "log(y + 430) + 430",
+      "assignments": {
+        "x": -0.29553992,
+        "y": 2.62612654
+      },
+      "family": "base-ten-log",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "log"
+      ]
+    },
+    {
+      "id": 431,
+      "expression": "exp(x / 10) + 431",
+      "assignments": {
+        "x": 0.66561203,
+        "y": 0.11754558
+      },
+      "family": "exponential",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "exp"
+      ]
+    },
+    {
+      "id": 432,
+      "expression": "abs(x - y) + 432",
+      "assignments": {
+        "x": 0.12976815,
+        "y": 1.56575873
+      },
+      "family": "absolute-value",
+      "operators": [
+        "-",
+        "+"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 433,
+      "expression": "cos(sin(x) + sqrt(y + 433)) + 433",
+      "assignments": {
+        "x": 0.53759247,
+        "y": 1.34919876
+      },
+      "family": "nested-functions",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "cos",
+        "sin",
+        "sqrt"
+      ]
+    },
+    {
+      "id": 434,
+      "expression": "sqrt(abs(x) + ln(y + 434)) + 434",
+      "assignments": {
+        "x": 0.39600339,
+        "y": 2.76265735
+      },
+      "family": "nested-logarithm",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sqrt",
+        "abs",
+        "ln"
+      ]
+    },
+    {
+      "id": 435,
+      "expression": "(x + y * 435) / (abs(y) + 435) + 1",
+      "assignments": {
+        "x": 0.45700479,
+        "y": 0.15749309
+      },
+      "family": "mixed-fraction",
+      "operators": [
+        "+",
+        "*",
+        "/"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 436,
+      "expression": "(-x) ^ 2 + y + 436",
+      "assignments": {
+        "x": 0.77022013,
+        "y": 2.86460843
+      },
+      "family": "negative-base-square",
+      "operators": [
+        "u-",
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 437,
+      "expression": "(x + 437) ^ (y ^ 2)",
+      "assignments": {
+        "x": -1.15564097,
+        "y": 2.931171
+      },
+      "family": "nested-power",
+      "operators": [
+        "+",
+        "^"
+      ],
+      "functions": []
+    },
+    {
+      "id": 438,
+      "expression": "exp(sin(x / 5)) + log(abs(y) + 438)",
+      "assignments": {
+        "x": 0.79640061,
+        "y": 2.93716209
+      },
+      "family": "mixed-function-chain",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "exp",
+        "sin",
+        "log",
+        "abs"
+      ]
+    },
+    {
+      "id": 439,
+      "expression": "(x - (y - 439)) * (abs(x) + 1)",
+      "assignments": {
+        "x": -0.87198028,
+        "y": 2.24098921
+      },
+      "family": "parenthesized-subtraction",
+      "operators": [
+        "-",
+        "*",
+        "+"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 440,
+      "expression": "sqrt(y) + abs(x) + 440",
+      "assignments": {
+        "x": 0.33421239,
+        "y": 0
+      },
+      "family": "boundary-safe-root",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sqrt",
+        "abs"
+      ]
+    },
+    {
+      "id": 441,
+      "expression": "ln(y) + 441",
+      "assignments": {
+        "x": -0.89330639,
+        "y": 1
+      },
+      "family": "boundary-logarithm",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "ln"
+      ]
+    },
+    {
+      "id": 442,
+      "expression": "x + y - 442",
+      "assignments": {
+        "x": 0.13194529,
+        "y": 1.47242355
+      },
+      "family": "sum-difference",
+      "operators": [
+        "+",
+        "-"
+      ],
+      "functions": []
+    },
+    {
+      "id": 443,
+      "expression": "(x - y) * 443",
+      "assignments": {
+        "x": 0.58828472,
+        "y": 1.84889397
+      },
+      "family": "product",
+      "operators": [
+        "-",
+        "*"
+      ],
+      "functions": []
+    },
+    {
+      "id": 444,
+      "expression": "-(x + 444) / (abs(y) + 1)",
+      "assignments": {
+        "x": 0.10550312,
+        "y": 0.82243182
+      },
+      "family": "quotient",
+      "operators": [
+        "+",
+        "/",
+        "u-"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 445,
+      "expression": "x ^ 2 + y + 445",
+      "assignments": {
+        "x": 0.35199145,
+        "y": 0.81386988
+      },
+      "family": "power-and-sum",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 446,
+      "expression": "2 ^ (x ^ 2) + 446",
+      "assignments": {
+        "x": 0.24532504,
+        "y": 0.91402422
+      },
+      "family": "right-power",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 447,
+      "expression": "sin(x) + cos(y) + 447",
+      "assignments": {
+        "x": -0.76947903,
+        "y": 2.14333878
+      },
+      "family": "trigonometric-pair",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sin",
+        "cos"
+      ]
+    },
+    {
+      "id": 448,
+      "expression": "tan(x / 3) + 448",
+      "assignments": {
+        "x": 0,
+        "y": 1.23153045
+      },
+      "family": "tangent",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "tan"
+      ]
+    },
+    {
+      "id": 449,
+      "expression": "sqrt(x ^ 2 + y + 449)",
+      "assignments": {
+        "x": 0.85929575,
+        "y": 2.47809274
+      },
+      "family": "square-root",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": [
+        "sqrt"
+      ]
+    },
+    {
+      "id": 450,
+      "expression": "ln(y + 450) + 450",
+      "assignments": {
+        "x": -0.67976911,
+        "y": 1.55993612
+      },
+      "family": "natural-log",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "ln"
+      ]
+    },
+    {
+      "id": 451,
+      "expression": "log(y + 451) + 451",
+      "assignments": {
+        "x": -0.61047271,
+        "y": 0.16841001
+      },
+      "family": "base-ten-log",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "log"
+      ]
+    },
+    {
+      "id": 452,
+      "expression": "exp(x / 10) + 452",
+      "assignments": {
+        "x": 0.24967812,
+        "y": 1.70633972
+      },
+      "family": "exponential",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "exp"
+      ]
+    },
+    {
+      "id": 453,
+      "expression": "abs(x - y) + 453",
+      "assignments": {
+        "x": 1.21203204,
+        "y": 1.85339773
+      },
+      "family": "absolute-value",
+      "operators": [
+        "-",
+        "+"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 454,
+      "expression": "cos(sin(x) + sqrt(y + 454)) + 454",
+      "assignments": {
+        "x": 0.79346665,
+        "y": 0.33698563
+      },
+      "family": "nested-functions",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "cos",
+        "sin",
+        "sqrt"
+      ]
+    },
+    {
+      "id": 455,
+      "expression": "sqrt(abs(x) + ln(y + 455)) + 455",
+      "assignments": {
+        "x": 0.4886645,
+        "y": 0.52270756
+      },
+      "family": "nested-logarithm",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sqrt",
+        "abs",
+        "ln"
+      ]
+    },
+    {
+      "id": 456,
+      "expression": "(x + y * 456) / (abs(y) + 456) + 1",
+      "assignments": {
+        "x": -0.07267762,
+        "y": 0.53534219
+      },
+      "family": "mixed-fraction",
+      "operators": [
+        "+",
+        "*",
+        "/"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 457,
+      "expression": "(-x) ^ 2 + y + 457",
+      "assignments": {
+        "x": 0.03824253,
+        "y": 0.88484322
+      },
+      "family": "negative-base-square",
+      "operators": [
+        "u-",
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 458,
+      "expression": "(x + 458) ^ (y ^ 2)",
+      "assignments": {
+        "x": 1.45455832,
+        "y": 0.92419334
+      },
+      "family": "nested-power",
+      "operators": [
+        "+",
+        "^"
+      ],
+      "functions": []
+    },
+    {
+      "id": 459,
+      "expression": "exp(sin(x / 5)) + log(abs(y) + 459)",
+      "assignments": {
+        "x": -1.12616019,
+        "y": 0.45377849
+      },
+      "family": "mixed-function-chain",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "exp",
+        "sin",
+        "log",
+        "abs"
+      ]
+    },
+    {
+      "id": 460,
+      "expression": "(x - (y - 460)) * (abs(x) + 1)",
+      "assignments": {
+        "x": 0.1210038,
+        "y": 2.08221271
+      },
+      "family": "parenthesized-subtraction",
+      "operators": [
+        "-",
+        "*",
+        "+"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 461,
+      "expression": "sqrt(y) + abs(x) + 461",
+      "assignments": {
+        "x": 0.43832052,
+        "y": 0
+      },
+      "family": "boundary-safe-root",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sqrt",
+        "abs"
+      ]
+    },
+    {
+      "id": 462,
+      "expression": "ln(y) + 462",
+      "assignments": {
+        "x": 0.73286341,
+        "y": 1
+      },
+      "family": "boundary-logarithm",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "ln"
+      ]
+    },
+    {
+      "id": 463,
+      "expression": "x + y - 463",
+      "assignments": {
+        "x": 0.33499119,
+        "y": 2.42442559
+      },
+      "family": "sum-difference",
+      "operators": [
+        "+",
+        "-"
+      ],
+      "functions": []
+    },
+    {
+      "id": 464,
+      "expression": "(x - y) * 464",
+      "assignments": {
+        "x": 0.94938046,
+        "y": 1.7419707
+      },
+      "family": "product",
+      "operators": [
+        "-",
+        "*"
+      ],
+      "functions": []
+    },
+    {
+      "id": 465,
+      "expression": "-(x + 465) / (abs(y) + 1)",
+      "assignments": {
+        "x": 0.10024475,
+        "y": 2.11422047
+      },
+      "family": "quotient",
+      "operators": [
+        "+",
+        "/",
+        "u-"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 466,
+      "expression": "x ^ 2 + y + 466",
+      "assignments": {
+        "x": 1.17218037,
+        "y": 0.77430088
+      },
+      "family": "power-and-sum",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 467,
+      "expression": "2 ^ (x ^ 2) + 467",
+      "assignments": {
+        "x": 1.31507175,
+        "y": 1.05089099
+      },
+      "family": "right-power",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 468,
+      "expression": "sin(x) + cos(y) + 468",
+      "assignments": {
+        "x": 0.70316852,
+        "y": 2.79400755
+      },
+      "family": "trigonometric-pair",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sin",
+        "cos"
+      ]
+    },
+    {
+      "id": 469,
+      "expression": "tan(x / 3) + 469",
+      "assignments": {
+        "x": 0,
+        "y": 1.11121363
+      },
+      "family": "tangent",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "tan"
+      ]
+    },
+    {
+      "id": 470,
+      "expression": "sqrt(x ^ 2 + y + 470)",
+      "assignments": {
+        "x": 0.09285795,
+        "y": 0.62252156
+      },
+      "family": "square-root",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": [
+        "sqrt"
+      ]
+    },
+    {
+      "id": 471,
+      "expression": "ln(y + 471) + 471",
+      "assignments": {
+        "x": -1.19346588,
+        "y": 0.46291472
+      },
+      "family": "natural-log",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "ln"
+      ]
+    },
+    {
+      "id": 472,
+      "expression": "log(y + 472) + 472",
+      "assignments": {
+        "x": 0.35100164,
+        "y": 0.25198893
+      },
+      "family": "base-ten-log",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "log"
+      ]
+    },
+    {
+      "id": 473,
+      "expression": "exp(x / 10) + 473",
+      "assignments": {
+        "x": 0.40338042,
+        "y": 0.05758726
+      },
+      "family": "exponential",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "exp"
+      ]
+    },
+    {
+      "id": 474,
+      "expression": "abs(x - y) + 474",
+      "assignments": {
+        "x": -0.55859545,
+        "y": 2.12634684
+      },
+      "family": "absolute-value",
+      "operators": [
+        "-",
+        "+"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 475,
+      "expression": "cos(sin(x) + sqrt(y + 475)) + 475",
+      "assignments": {
+        "x": -1.06468519,
+        "y": 0.13566836
+      },
+      "family": "nested-functions",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "cos",
+        "sin",
+        "sqrt"
+      ]
+    },
+    {
+      "id": 476,
+      "expression": "sqrt(abs(x) + ln(y + 476)) + 476",
+      "assignments": {
+        "x": -0.76720969,
+        "y": 2.51063216
+      },
+      "family": "nested-logarithm",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sqrt",
+        "abs",
+        "ln"
+      ]
+    },
+    {
+      "id": 477,
+      "expression": "(x + y * 477) / (abs(y) + 477) + 1",
+      "assignments": {
+        "x": 0.02058597,
+        "y": 2.09269596
+      },
+      "family": "mixed-fraction",
+      "operators": [
+        "+",
+        "*",
+        "/"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 478,
+      "expression": "(-x) ^ 2 + y + 478",
+      "assignments": {
+        "x": 0.82759762,
+        "y": 1.16649105
+      },
+      "family": "negative-base-square",
+      "operators": [
+        "u-",
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 479,
+      "expression": "(x + 479) ^ (y ^ 2)",
+      "assignments": {
+        "x": 0.23231857,
+        "y": 2.29356358
+      },
+      "family": "nested-power",
+      "operators": [
+        "+",
+        "^"
+      ],
+      "functions": []
+    },
+    {
+      "id": 480,
+      "expression": "exp(sin(x / 5)) + log(abs(y) + 480)",
+      "assignments": {
+        "x": -0.05941871,
+        "y": 2.28935853
+      },
+      "family": "mixed-function-chain",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "exp",
+        "sin",
+        "log",
+        "abs"
+      ]
+    },
+    {
+      "id": 481,
+      "expression": "(x - (y - 481)) * (abs(x) + 1)",
+      "assignments": {
+        "x": 0.89459474,
+        "y": 0.55899188
+      },
+      "family": "parenthesized-subtraction",
+      "operators": [
+        "-",
+        "*",
+        "+"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 482,
+      "expression": "sqrt(y) + abs(x) + 482",
+      "assignments": {
+        "x": 0.74909303,
+        "y": 0
+      },
+      "family": "boundary-safe-root",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sqrt",
+        "abs"
+      ]
+    },
+    {
+      "id": 483,
+      "expression": "ln(y) + 483",
+      "assignments": {
+        "x": -0.40759717,
+        "y": 1
+      },
+      "family": "boundary-logarithm",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "ln"
+      ]
+    },
+    {
+      "id": 484,
+      "expression": "x + y - 484",
+      "assignments": {
+        "x": 1.38691691,
+        "y": 0.12282065
+      },
+      "family": "sum-difference",
+      "operators": [
+        "+",
+        "-"
+      ],
+      "functions": []
+    },
+    {
+      "id": 485,
+      "expression": "(x - y) * 485",
+      "assignments": {
+        "x": 1.44232834,
+        "y": 1.8011458
+      },
+      "family": "product",
+      "operators": [
+        "-",
+        "*"
+      ],
+      "functions": []
+    },
+    {
+      "id": 486,
+      "expression": "-(x + 486) / (abs(y) + 1)",
+      "assignments": {
+        "x": 1.00353445,
+        "y": 1.41309971
+      },
+      "family": "quotient",
+      "operators": [
+        "+",
+        "/",
+        "u-"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 487,
+      "expression": "x ^ 2 + y + 487",
+      "assignments": {
+        "x": -0.07913801,
+        "y": 2.03460262
+      },
+      "family": "power-and-sum",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 488,
+      "expression": "2 ^ (x ^ 2) + 488",
+      "assignments": {
+        "x": 1.06069449,
+        "y": 0.74830481
+      },
+      "family": "right-power",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 489,
+      "expression": "sin(x) + cos(y) + 489",
+      "assignments": {
+        "x": 0.79720008,
+        "y": 1.68704321
+      },
+      "family": "trigonometric-pair",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sin",
+        "cos"
+      ]
+    },
+    {
+      "id": 490,
+      "expression": "tan(x / 3) + 490",
+      "assignments": {
+        "x": 0,
+        "y": 0.26676858
+      },
+      "family": "tangent",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "tan"
+      ]
+    },
+    {
+      "id": 491,
+      "expression": "sqrt(x ^ 2 + y + 491)",
+      "assignments": {
+        "x": 1.46741187,
+        "y": 2.95329769
+      },
+      "family": "square-root",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": [
+        "sqrt"
+      ]
+    },
+    {
+      "id": 492,
+      "expression": "ln(y + 492) + 492",
+      "assignments": {
+        "x": 0.47052573,
+        "y": 0.09000829
+      },
+      "family": "natural-log",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "ln"
+      ]
+    },
+    {
+      "id": 493,
+      "expression": "log(y + 493) + 493",
+      "assignments": {
+        "x": 0.73684935,
+        "y": 1.40065541
+      },
+      "family": "base-ten-log",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "log"
+      ]
+    },
+    {
+      "id": 494,
+      "expression": "exp(x / 10) + 494",
+      "assignments": {
+        "x": 0.98692515,
+        "y": 2.79471985
+      },
+      "family": "exponential",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "exp"
+      ]
+    },
+    {
+      "id": 495,
+      "expression": "abs(x - y) + 495",
+      "assignments": {
+        "x": 0.84767403,
+        "y": 1.83897906
+      },
+      "family": "absolute-value",
+      "operators": [
+        "-",
+        "+"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 496,
+      "expression": "cos(sin(x) + sqrt(y + 496)) + 496",
+      "assignments": {
+        "x": -1.22440399,
+        "y": 1.19019175
+      },
+      "family": "nested-functions",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "cos",
+        "sin",
+        "sqrt"
+      ]
+    },
+    {
+      "id": 497,
+      "expression": "sqrt(abs(x) + ln(y + 497)) + 497",
+      "assignments": {
+        "x": 0.298376,
+        "y": 0.55678563
+      },
+      "family": "nested-logarithm",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sqrt",
+        "abs",
+        "ln"
+      ]
+    },
+    {
+      "id": 498,
+      "expression": "(x + y * 498) / (abs(y) + 498) + 1",
+      "assignments": {
+        "x": 1.1450851,
+        "y": 1.99410767
+      },
+      "family": "mixed-fraction",
+      "operators": [
+        "+",
+        "*",
+        "/"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 499,
+      "expression": "(-x) ^ 2 + y + 499",
+      "assignments": {
+        "x": 0.75216017,
+        "y": 1.63501288
+      },
+      "family": "negative-base-square",
+      "operators": [
+        "u-",
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 500,
+      "expression": "(x + 500) ^ (y ^ 2)",
+      "assignments": {
+        "x": -1.39597613,
+        "y": 0.08720653
+      },
+      "family": "nested-power",
+      "operators": [
+        "+",
+        "^"
+      ],
+      "functions": []
+    },
+    {
+      "id": 501,
+      "expression": "exp(sin(x / 5)) + log(abs(y) + 501)",
+      "assignments": {
+        "x": 1.08107468,
+        "y": 0.08769009
+      },
+      "family": "mixed-function-chain",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "exp",
+        "sin",
+        "log",
+        "abs"
+      ]
+    },
+    {
+      "id": 502,
+      "expression": "(x - (y - 502)) * (abs(x) + 1)",
+      "assignments": {
+        "x": 0.63133112,
+        "y": 1.66476867
+      },
+      "family": "parenthesized-subtraction",
+      "operators": [
+        "-",
+        "*",
+        "+"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 503,
+      "expression": "sqrt(y) + abs(x) + 503",
+      "assignments": {
+        "x": 0.34275651,
+        "y": 0
+      },
+      "family": "boundary-safe-root",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sqrt",
+        "abs"
+      ]
+    },
+    {
+      "id": 504,
+      "expression": "ln(y) + 504",
+      "assignments": {
+        "x": 0.05872029,
+        "y": 1
+      },
+      "family": "boundary-logarithm",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "ln"
+      ]
+    },
+    {
+      "id": 505,
+      "expression": "x + y - 505",
+      "assignments": {
+        "x": -0.76333074,
+        "y": 0.15157411
+      },
+      "family": "sum-difference",
+      "operators": [
+        "+",
+        "-"
+      ],
+      "functions": []
+    },
+    {
+      "id": 506,
+      "expression": "(x - y) * 506",
+      "assignments": {
+        "x": 1.48738648,
+        "y": 2.19506182
+      },
+      "family": "product",
+      "operators": [
+        "-",
+        "*"
+      ],
+      "functions": []
+    },
+    {
+      "id": 507,
+      "expression": "-(x + 507) / (abs(y) + 1)",
+      "assignments": {
+        "x": -0.66329185,
+        "y": 2.34586938
+      },
+      "family": "quotient",
+      "operators": [
+        "+",
+        "/",
+        "u-"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 508,
+      "expression": "x ^ 2 + y + 508",
+      "assignments": {
+        "x": 0.91074813,
+        "y": 2.25187797
+      },
+      "family": "power-and-sum",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 509,
+      "expression": "2 ^ (x ^ 2) + 509",
+      "assignments": {
+        "x": 0.14704717,
+        "y": 1.91296319
+      },
+      "family": "right-power",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 510,
+      "expression": "sin(x) + cos(y) + 510",
+      "assignments": {
+        "x": -0.53488155,
+        "y": 0.54458329
+      },
+      "family": "trigonometric-pair",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sin",
+        "cos"
+      ]
+    },
+    {
+      "id": 511,
+      "expression": "tan(x / 3) + 511",
+      "assignments": {
+        "x": 0,
+        "y": 2.85436711
+      },
+      "family": "tangent",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "tan"
+      ]
+    },
+    {
+      "id": 512,
+      "expression": "sqrt(x ^ 2 + y + 512)",
+      "assignments": {
+        "x": -0.01981853,
+        "y": 1.78518691
+      },
+      "family": "square-root",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": [
+        "sqrt"
+      ]
+    },
+    {
+      "id": 513,
+      "expression": "ln(y + 513) + 513",
+      "assignments": {
+        "x": -1.2105062,
+        "y": 1.39494913
+      },
+      "family": "natural-log",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "ln"
+      ]
+    },
+    {
+      "id": 514,
+      "expression": "log(y + 514) + 514",
+      "assignments": {
+        "x": -1.24885223,
+        "y": 1.47375625
+      },
+      "family": "base-ten-log",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "log"
+      ]
+    },
+    {
+      "id": 515,
+      "expression": "exp(x / 10) + 515",
+      "assignments": {
+        "x": 0.49685842,
+        "y": 1.49005955
+      },
+      "family": "exponential",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "exp"
+      ]
+    },
+    {
+      "id": 516,
+      "expression": "abs(x - y) + 516",
+      "assignments": {
+        "x": 0.70446499,
+        "y": 0.83081141
+      },
+      "family": "absolute-value",
+      "operators": [
+        "-",
+        "+"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 517,
+      "expression": "cos(sin(x) + sqrt(y + 517)) + 517",
+      "assignments": {
+        "x": 0.78942685,
+        "y": 1.9533111
+      },
+      "family": "nested-functions",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "cos",
+        "sin",
+        "sqrt"
+      ]
+    },
+    {
+      "id": 518,
+      "expression": "sqrt(abs(x) + ln(y + 518)) + 518",
+      "assignments": {
+        "x": -0.12104208,
+        "y": 1.67029576
+      },
+      "family": "nested-logarithm",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sqrt",
+        "abs",
+        "ln"
+      ]
+    },
+    {
+      "id": 519,
+      "expression": "(x + y * 519) / (abs(y) + 519) + 1",
+      "assignments": {
+        "x": -0.74479894,
+        "y": 0.79173216
+      },
+      "family": "mixed-fraction",
+      "operators": [
+        "+",
+        "*",
+        "/"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 520,
+      "expression": "(-x) ^ 2 + y + 520",
+      "assignments": {
+        "x": -0.10572664,
+        "y": 0.61859145
+      },
+      "family": "negative-base-square",
+      "operators": [
+        "u-",
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 521,
+      "expression": "(x + 521) ^ (y ^ 2)",
+      "assignments": {
+        "x": 0.16063074,
+        "y": 1.12251174
+      },
+      "family": "nested-power",
+      "operators": [
+        "+",
+        "^"
+      ],
+      "functions": []
+    },
+    {
+      "id": 522,
+      "expression": "exp(sin(x / 5)) + log(abs(y) + 522)",
+      "assignments": {
+        "x": -0.1714954,
+        "y": 2.82254859
+      },
+      "family": "mixed-function-chain",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "exp",
+        "sin",
+        "log",
+        "abs"
+      ]
+    },
+    {
+      "id": 523,
+      "expression": "(x - (y - 523)) * (abs(x) + 1)",
+      "assignments": {
+        "x": -1.41834422,
+        "y": 0.83305504
+      },
+      "family": "parenthesized-subtraction",
+      "operators": [
+        "-",
+        "*",
+        "+"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 524,
+      "expression": "sqrt(y) + abs(x) + 524",
+      "assignments": {
+        "x": 0.67687061,
+        "y": 0
+      },
+      "family": "boundary-safe-root",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sqrt",
+        "abs"
+      ]
+    },
+    {
+      "id": 525,
+      "expression": "ln(y) + 525",
+      "assignments": {
+        "x": 0.73299095,
+        "y": 1
+      },
+      "family": "boundary-logarithm",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "ln"
+      ]
+    },
+    {
+      "id": 526,
+      "expression": "x + y - 526",
+      "assignments": {
+        "x": 1.313325,
+        "y": 0.53970805
+      },
+      "family": "sum-difference",
+      "operators": [
+        "+",
+        "-"
+      ],
+      "functions": []
+    },
+    {
+      "id": 527,
+      "expression": "(x - y) * 527",
+      "assignments": {
+        "x": 1.29252774,
+        "y": 2.93889153
+      },
+      "family": "product",
+      "operators": [
+        "-",
+        "*"
+      ],
+      "functions": []
+    },
+    {
+      "id": 528,
+      "expression": "-(x + 528) / (abs(y) + 1)",
+      "assignments": {
+        "x": -1.37303051,
+        "y": 0.63927931
+      },
+      "family": "quotient",
+      "operators": [
+        "+",
+        "/",
+        "u-"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 529,
+      "expression": "x ^ 2 + y + 529",
+      "assignments": {
+        "x": 0.26772841,
+        "y": 1.85379854
+      },
+      "family": "power-and-sum",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 530,
+      "expression": "2 ^ (x ^ 2) + 530",
+      "assignments": {
+        "x": 1.25514726,
+        "y": 2.21890389
+      },
+      "family": "right-power",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 531,
+      "expression": "sin(x) + cos(y) + 531",
+      "assignments": {
+        "x": -1.29911278,
+        "y": 2.5234818
+      },
+      "family": "trigonometric-pair",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sin",
+        "cos"
+      ]
+    },
+    {
+      "id": 532,
+      "expression": "tan(x / 3) + 532",
+      "assignments": {
+        "x": 0,
+        "y": 1.09650028
+      },
+      "family": "tangent",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "tan"
+      ]
+    },
+    {
+      "id": 533,
+      "expression": "sqrt(x ^ 2 + y + 533)",
+      "assignments": {
+        "x": 0.26013387,
+        "y": 2.54844218
+      },
+      "family": "square-root",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": [
+        "sqrt"
+      ]
+    },
+    {
+      "id": 534,
+      "expression": "ln(y + 534) + 534",
+      "assignments": {
+        "x": 0.44599982,
+        "y": 0.10916707
+      },
+      "family": "natural-log",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "ln"
+      ]
+    },
+    {
+      "id": 535,
+      "expression": "log(y + 535) + 535",
+      "assignments": {
+        "x": -1.48694595,
+        "y": 0.55050144
+      },
+      "family": "base-ten-log",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "log"
+      ]
+    },
+    {
+      "id": 536,
+      "expression": "exp(x / 10) + 536",
+      "assignments": {
+        "x": -1.33657695,
+        "y": 0.49743282
+      },
+      "family": "exponential",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "exp"
+      ]
+    },
+    {
+      "id": 537,
+      "expression": "abs(x - y) + 537",
+      "assignments": {
+        "x": -0.5701977,
+        "y": 0.91415665
+      },
+      "family": "absolute-value",
+      "operators": [
+        "-",
+        "+"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 538,
+      "expression": "cos(sin(x) + sqrt(y + 538)) + 538",
+      "assignments": {
+        "x": 1.39782077,
+        "y": 2.82226965
+      },
+      "family": "nested-functions",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "cos",
+        "sin",
+        "sqrt"
+      ]
+    },
+    {
+      "id": 539,
+      "expression": "sqrt(abs(x) + ln(y + 539)) + 539",
+      "assignments": {
+        "x": 0.41258192,
+        "y": 1.16499507
+      },
+      "family": "nested-logarithm",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sqrt",
+        "abs",
+        "ln"
+      ]
+    },
+    {
+      "id": 540,
+      "expression": "(x + y * 540) / (abs(y) + 540) + 1",
+      "assignments": {
+        "x": -0.06081874,
+        "y": 2.89533916
+      },
+      "family": "mixed-fraction",
+      "operators": [
+        "+",
+        "*",
+        "/"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 541,
+      "expression": "(-x) ^ 2 + y + 541",
+      "assignments": {
+        "x": 0.89836722,
+        "y": 0.93438837
+      },
+      "family": "negative-base-square",
+      "operators": [
+        "u-",
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 542,
+      "expression": "(x + 542) ^ (y ^ 2)",
+      "assignments": {
+        "x": 0.37956724,
+        "y": 1.39043962
+      },
+      "family": "nested-power",
+      "operators": [
+        "+",
+        "^"
+      ],
+      "functions": []
+    },
+    {
+      "id": 543,
+      "expression": "exp(sin(x / 5)) + log(abs(y) + 543)",
+      "assignments": {
+        "x": 0.33174279,
+        "y": 1.39718491
+      },
+      "family": "mixed-function-chain",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "exp",
+        "sin",
+        "log",
+        "abs"
+      ]
+    },
+    {
+      "id": 544,
+      "expression": "(x - (y - 544)) * (abs(x) + 1)",
+      "assignments": {
+        "x": 0.33546692,
+        "y": 2.29162301
+      },
+      "family": "parenthesized-subtraction",
+      "operators": [
+        "-",
+        "*",
+        "+"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 545,
+      "expression": "sqrt(y) + abs(x) + 545",
+      "assignments": {
+        "x": 0.05473511,
+        "y": 0
+      },
+      "family": "boundary-safe-root",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sqrt",
+        "abs"
+      ]
+    },
+    {
+      "id": 546,
+      "expression": "ln(y) + 546",
+      "assignments": {
+        "x": 0.64182479,
+        "y": 1
+      },
+      "family": "boundary-logarithm",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "ln"
+      ]
+    },
+    {
+      "id": 547,
+      "expression": "x + y - 547",
+      "assignments": {
+        "x": -0.58948876,
+        "y": 2.43815439
+      },
+      "family": "sum-difference",
+      "operators": [
+        "+",
+        "-"
+      ],
+      "functions": []
+    },
+    {
+      "id": 548,
+      "expression": "(x - y) * 548",
+      "assignments": {
+        "x": -0.81037295,
+        "y": 0.2263569
+      },
+      "family": "product",
+      "operators": [
+        "-",
+        "*"
+      ],
+      "functions": []
+    },
+    {
+      "id": 549,
+      "expression": "-(x + 549) / (abs(y) + 1)",
+      "assignments": {
+        "x": 1.10781977,
+        "y": 0.94148542
+      },
+      "family": "quotient",
+      "operators": [
+        "+",
+        "/",
+        "u-"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 550,
+      "expression": "x ^ 2 + y + 550",
+      "assignments": {
+        "x": -1.17108323,
+        "y": 2.89758744
+      },
+      "family": "power-and-sum",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 551,
+      "expression": "2 ^ (x ^ 2) + 551",
+      "assignments": {
+        "x": -0.35695111,
+        "y": 1.18740674
+      },
+      "family": "right-power",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 552,
+      "expression": "sin(x) + cos(y) + 552",
+      "assignments": {
+        "x": -0.99088632,
+        "y": 2.16568454
+      },
+      "family": "trigonometric-pair",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sin",
+        "cos"
+      ]
+    },
+    {
+      "id": 553,
+      "expression": "tan(x / 3) + 553",
+      "assignments": {
+        "x": 0,
+        "y": 1.23377812
+      },
+      "family": "tangent",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "tan"
+      ]
+    },
+    {
+      "id": 554,
+      "expression": "sqrt(x ^ 2 + y + 554)",
+      "assignments": {
+        "x": -1.4214863,
+        "y": 2.72898453
+      },
+      "family": "square-root",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": [
+        "sqrt"
+      ]
+    },
+    {
+      "id": 555,
+      "expression": "ln(y + 555) + 555",
+      "assignments": {
+        "x": 1.21168872,
+        "y": 0.42229859
+      },
+      "family": "natural-log",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "ln"
+      ]
+    },
+    {
+      "id": 556,
+      "expression": "log(y + 556) + 556",
+      "assignments": {
+        "x": -1.08515684,
+        "y": 1.53609815
+      },
+      "family": "base-ten-log",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "log"
+      ]
+    },
+    {
+      "id": 557,
+      "expression": "exp(x / 10) + 557",
+      "assignments": {
+        "x": 0.9687375,
+        "y": 2.00530997
+      },
+      "family": "exponential",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "exp"
+      ]
+    },
+    {
+      "id": 558,
+      "expression": "abs(x - y) + 558",
+      "assignments": {
+        "x": 0.30874264,
+        "y": 0.09384218
+      },
+      "family": "absolute-value",
+      "operators": [
+        "-",
+        "+"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 559,
+      "expression": "cos(sin(x) + sqrt(y + 559)) + 559",
+      "assignments": {
+        "x": -1.4915805,
+        "y": 2.18934855
+      },
+      "family": "nested-functions",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "cos",
+        "sin",
+        "sqrt"
+      ]
+    },
+    {
+      "id": 560,
+      "expression": "sqrt(abs(x) + ln(y + 560)) + 560",
+      "assignments": {
+        "x": 0.27205559,
+        "y": 1.5555908
+      },
+      "family": "nested-logarithm",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sqrt",
+        "abs",
+        "ln"
+      ]
+    },
+    {
+      "id": 561,
+      "expression": "(x + y * 561) / (abs(y) + 561) + 1",
+      "assignments": {
+        "x": -0.10595584,
+        "y": 0.11966349
+      },
+      "family": "mixed-fraction",
+      "operators": [
+        "+",
+        "*",
+        "/"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 562,
+      "expression": "(-x) ^ 2 + y + 562",
+      "assignments": {
+        "x": 0.19279656,
+        "y": 0.93301572
+      },
+      "family": "negative-base-square",
+      "operators": [
+        "u-",
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 563,
+      "expression": "(x + 563) ^ (y ^ 2)",
+      "assignments": {
+        "x": -1.15612989,
+        "y": 2.11742081
+      },
+      "family": "nested-power",
+      "operators": [
+        "+",
+        "^"
+      ],
+      "functions": []
+    },
+    {
+      "id": 564,
+      "expression": "exp(sin(x / 5)) + log(abs(y) + 564)",
+      "assignments": {
+        "x": 0.50867417,
+        "y": 1.11168374
+      },
+      "family": "mixed-function-chain",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "exp",
+        "sin",
+        "log",
+        "abs"
+      ]
+    },
+    {
+      "id": 565,
+      "expression": "(x - (y - 565)) * (abs(x) + 1)",
+      "assignments": {
+        "x": 0.86898356,
+        "y": 0.11881169
+      },
+      "family": "parenthesized-subtraction",
+      "operators": [
+        "-",
+        "*",
+        "+"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 566,
+      "expression": "sqrt(y) + abs(x) + 566",
+      "assignments": {
+        "x": 1.32104373,
+        "y": 0
+      },
+      "family": "boundary-safe-root",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sqrt",
+        "abs"
+      ]
+    },
+    {
+      "id": 567,
+      "expression": "ln(y) + 567",
+      "assignments": {
+        "x": 0.84379396,
+        "y": 1
+      },
+      "family": "boundary-logarithm",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "ln"
+      ]
+    },
+    {
+      "id": 568,
+      "expression": "x + y - 568",
+      "assignments": {
+        "x": -0.87883541,
+        "y": 0.7363288
+      },
+      "family": "sum-difference",
+      "operators": [
+        "+",
+        "-"
+      ],
+      "functions": []
+    },
+    {
+      "id": 569,
+      "expression": "(x - y) * 569",
+      "assignments": {
+        "x": -0.44397827,
+        "y": 0.33161419
+      },
+      "family": "product",
+      "operators": [
+        "-",
+        "*"
+      ],
+      "functions": []
+    },
+    {
+      "id": 570,
+      "expression": "-(x + 570) / (abs(y) + 1)",
+      "assignments": {
+        "x": 1.05063711,
+        "y": 2.9391715
+      },
+      "family": "quotient",
+      "operators": [
+        "+",
+        "/",
+        "u-"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 571,
+      "expression": "x ^ 2 + y + 571",
+      "assignments": {
+        "x": -1.46694667,
+        "y": 1.81604349
+      },
+      "family": "power-and-sum",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 572,
+      "expression": "2 ^ (x ^ 2) + 572",
+      "assignments": {
+        "x": 0.86789439,
+        "y": 2.12768566
+      },
+      "family": "right-power",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 573,
+      "expression": "sin(x) + cos(y) + 573",
+      "assignments": {
+        "x": 0.19153831,
+        "y": 0.5541883
+      },
+      "family": "trigonometric-pair",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sin",
+        "cos"
+      ]
+    },
+    {
+      "id": 574,
+      "expression": "tan(x / 3) + 574",
+      "assignments": {
+        "x": 0,
+        "y": 0.88369871
+      },
+      "family": "tangent",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "tan"
+      ]
+    },
+    {
+      "id": 575,
+      "expression": "sqrt(x ^ 2 + y + 575)",
+      "assignments": {
+        "x": -0.89289623,
+        "y": 2.13095253
+      },
+      "family": "square-root",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": [
+        "sqrt"
+      ]
+    },
+    {
+      "id": 576,
+      "expression": "ln(y + 576) + 576",
+      "assignments": {
+        "x": 1.14999233,
+        "y": 1.21877424
+      },
+      "family": "natural-log",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "ln"
+      ]
+    },
+    {
+      "id": 577,
+      "expression": "log(y + 577) + 577",
+      "assignments": {
+        "x": -1.04893914,
+        "y": 1.8021551
+      },
+      "family": "base-ten-log",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "log"
+      ]
+    },
+    {
+      "id": 578,
+      "expression": "exp(x / 10) + 578",
+      "assignments": {
+        "x": -0.51344622,
+        "y": 1.16993645
+      },
+      "family": "exponential",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "exp"
+      ]
+    },
+    {
+      "id": 579,
+      "expression": "abs(x - y) + 579",
+      "assignments": {
+        "x": 0.39097848,
+        "y": 2.67509333
+      },
+      "family": "absolute-value",
+      "operators": [
+        "-",
+        "+"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 580,
+      "expression": "cos(sin(x) + sqrt(y + 580)) + 580",
+      "assignments": {
+        "x": -1.42029221,
+        "y": 1.34300206
+      },
+      "family": "nested-functions",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "cos",
+        "sin",
+        "sqrt"
+      ]
+    },
+    {
+      "id": 581,
+      "expression": "sqrt(abs(x) + ln(y + 581)) + 581",
+      "assignments": {
+        "x": -0.99800072,
+        "y": 1.08476057
+      },
+      "family": "nested-logarithm",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sqrt",
+        "abs",
+        "ln"
+      ]
+    },
+    {
+      "id": 582,
+      "expression": "(x + y * 582) / (abs(y) + 582) + 1",
+      "assignments": {
+        "x": 0.01259067,
+        "y": 1.72148842
+      },
+      "family": "mixed-fraction",
+      "operators": [
+        "+",
+        "*",
+        "/"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 583,
+      "expression": "(-x) ^ 2 + y + 583",
+      "assignments": {
+        "x": -0.01422734,
+        "y": 2.4524369
+      },
+      "family": "negative-base-square",
+      "operators": [
+        "u-",
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 584,
+      "expression": "(x + 584) ^ (y ^ 2)",
+      "assignments": {
+        "x": -1.26372988,
+        "y": 2.24656651
+      },
+      "family": "nested-power",
+      "operators": [
+        "+",
+        "^"
+      ],
+      "functions": []
+    },
+    {
+      "id": 585,
+      "expression": "exp(sin(x / 5)) + log(abs(y) + 585)",
+      "assignments": {
+        "x": 0.24388016,
+        "y": 1.85087164
+      },
+      "family": "mixed-function-chain",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "exp",
+        "sin",
+        "log",
+        "abs"
+      ]
+    },
+    {
+      "id": 586,
+      "expression": "(x - (y - 586)) * (abs(x) + 1)",
+      "assignments": {
+        "x": -0.2088803,
+        "y": 0.76102758
+      },
+      "family": "parenthesized-subtraction",
+      "operators": [
+        "-",
+        "*",
+        "+"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 587,
+      "expression": "sqrt(y) + abs(x) + 587",
+      "assignments": {
+        "x": 0.10262788,
+        "y": 0
+      },
+      "family": "boundary-safe-root",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sqrt",
+        "abs"
+      ]
+    },
+    {
+      "id": 588,
+      "expression": "ln(y) + 588",
+      "assignments": {
+        "x": 0.10924804,
+        "y": 1
+      },
+      "family": "boundary-logarithm",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "ln"
+      ]
+    },
+    {
+      "id": 589,
+      "expression": "x + y - 589",
+      "assignments": {
+        "x": -0.26391882,
+        "y": 1.75684732
+      },
+      "family": "sum-difference",
+      "operators": [
+        "+",
+        "-"
+      ],
+      "functions": []
+    },
+    {
+      "id": 590,
+      "expression": "(x - y) * 590",
+      "assignments": {
+        "x": 0.31985775,
+        "y": 0.48051091
+      },
+      "family": "product",
+      "operators": [
+        "-",
+        "*"
+      ],
+      "functions": []
+    },
+    {
+      "id": 591,
+      "expression": "-(x + 591) / (abs(y) + 1)",
+      "assignments": {
+        "x": -0.91578349,
+        "y": 2.69303566
+      },
+      "family": "quotient",
+      "operators": [
+        "+",
+        "/",
+        "u-"
+      ],
+      "functions": [
+        "abs"
+      ]
+    },
+    {
+      "id": 592,
+      "expression": "x ^ 2 + y + 592",
+      "assignments": {
+        "x": 1.22940898,
+        "y": 0.24298364
+      },
+      "family": "power-and-sum",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 593,
+      "expression": "2 ^ (x ^ 2) + 593",
+      "assignments": {
+        "x": -0.18693454,
+        "y": 2.00628478
+      },
+      "family": "right-power",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": []
+    },
+    {
+      "id": 594,
+      "expression": "sin(x) + cos(y) + 594",
+      "assignments": {
+        "x": 0.39846267,
+        "y": 1.30826933
+      },
+      "family": "trigonometric-pair",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "sin",
+        "cos"
+      ]
+    },
+    {
+      "id": 595,
+      "expression": "tan(x / 3) + 595",
+      "assignments": {
+        "x": 0,
+        "y": 2.50545296
+      },
+      "family": "tangent",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "tan"
+      ]
+    },
+    {
+      "id": 596,
+      "expression": "sqrt(x ^ 2 + y + 596)",
+      "assignments": {
+        "x": -1.0129215,
+        "y": 2.06005183
+      },
+      "family": "square-root",
+      "operators": [
+        "^",
+        "+"
+      ],
+      "functions": [
+        "sqrt"
+      ]
+    },
+    {
+      "id": 597,
+      "expression": "ln(y + 597) + 597",
+      "assignments": {
+        "x": -0.11288407,
+        "y": 2.86164042
+      },
+      "family": "natural-log",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "ln"
+      ]
+    },
+    {
+      "id": 598,
+      "expression": "log(y + 598) + 598",
+      "assignments": {
+        "x": -0.20935745,
+        "y": 1.52297246
+      },
+      "family": "base-ten-log",
+      "operators": [
+        "+"
+      ],
+      "functions": [
+        "log"
+      ]
+    },
+    {
+      "id": 599,
+      "expression": "exp(x / 10) + 599",
+      "assignments": {
+        "x": 0.6113434,
+        "y": 1.59763941
+      },
+      "family": "exponential",
+      "operators": [
+        "/",
+        "+"
+      ],
+      "functions": [
+        "exp"
+      ]
+    },
+    {
+      "id": 600,
+      "expression": "abs(x - y) + 600",
+      "assignments": {
+        "x": -0.86200039,
+        "y": 0.05781736
+      },
+      "family": "absolute-value",
+      "operators": [
+        "-",
+        "+"
+      ],
+      "functions": [
+        "abs"
+      ]
+    }
+  ]
+}

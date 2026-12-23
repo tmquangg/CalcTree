@@ -9,8 +9,12 @@
     "lint": "eslint .",
     "preview": "vite preview",
     "test": "node --test tests/core.test.cjs",
+    "test:coverage": "node tests/run-coverage.cjs",
+    "test:property": "node --test tests/core.test.cjs",
+    "test:mutation": "stryker run",
     "test:e2e": "playwright test --config playwright.config.cjs",
-    "benchmark": "node benchmarks/core.bench.cjs"
+    "benchmark": "node benchmarks/core.bench.cjs",
+    "benchmark:profile": "node --cpu-prof --cpu-prof-dir=reports/benchmark --cpu-prof-name=core.cpuprofile benchmarks/core.bench.cjs --profile"
   },
   "dependencies": {
     "react": "^19.3.1",
@@ -19,13 +23,17 @@
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@playwright/test": "^1.66.0",
+    "@stryker-mutator/core": "10.1.1",
+    "@stryker-mutator/tap-runner": "10.1.1",
     "@types/node": "^26.6.12",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.1",
+    "c8": "12.0.0",
     "eslint": "^10.17.0",
     "eslint-plugin-react-hooks": "^7.1.1",
     "eslint-plugin-react-refresh": "^0.5.8",
+    "fast-check": "4.11.0",
     "globals": "^17.15.0",
     "mathjs": "^15.3.0",
     "typescript": "~6.0.3",

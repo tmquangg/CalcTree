@@ -44,8 +44,9 @@ export function sampleGraph(expression: Expr, variables: VariableEnvironment, op
             yMin -= padding;
             yMax += padding;
         }
-    } else if (yMin === yMax) {
-        throw new RangeError("Graph y range must have non-zero height.");
+    }
+    if (yMin >= yMax) {
+        throw new RangeError("Graph y range must be increasing.");
     }
     return { points, xMin, xMax, yMin, yMax };
 }

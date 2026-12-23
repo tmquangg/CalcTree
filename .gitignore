@@ -7,9 +7,41 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-node_modules
-dist
-dist-ssr
+# Local environment and secret material
+.env
+.env.*
+!.env.example
+credentials/
+secrets/
+credentials.json
+secrets.json
+*.credentials
+*.secret
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+
+# Dependencies and generated builds
+node_modules/
+dist/
+dist-ssr/
+
+# Test and coverage output
+coverage/
+.nyc_output/
+.stryker-tmp/
+reports/
+coverage-transpiled/
+*.cpuprofile
+test-results/
+playwright-report/
+blob-report/
+
+# Local backup
+README_backup.md
+
 *.local
 
 # Editor directories and files

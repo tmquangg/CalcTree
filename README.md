@@ -1,61 +1,59 @@
 # CalcTree
 
-CalcTree is a browser-based mathematical expression tree explorer built with React, TypeScript, and Vite. It tokenizes and parses arithmetic expressions, visualizes the AST and traversals, formats Prefix/Infix/Postfix notation, evaluates expressions, plots one-variable functions, differentiates and simplifies ASTs, and keeps variable assignments and calculation history in local storage.
+CalcTree is an interactive expression-tree explorer for arithmetic expressions. It includes two parsers, Prefix/Infix/Postfix notation, tree traversals, numerical evaluation, plotting, symbolic differentiation, simplification, and persistent variable/history panels.
 
-## Requirements
+## Requirements and setup
 
-- Node.js 20.19+ or 22.12+ (the Vite toolchain requires a modern Node runtime).
+- Node.js 24 LTS (Node 22.12+ is supported by the Vite toolchain).
 - npm.
-- Optional: Lean 4 to recompile the formalization under `lean/`.
-
-## Install and run
+- Lean 4.37.0 only when compiling the formal proof locally; CI provisions it from `lean-toolchain`.
 
 ```sh
-npm install
+npm ci
 npm run dev
 ```
 
-Open the local Vite URL printed by the command. Build and preview with:
+## Verification
 
 ```sh
-npm run build
-npm run preview
-```
-
-## Verify
-
-```sh
-node --test tests/core.test.cjs
-npm exec -- tsc --noEmit -p tsconfig.app.json
+npm test
+npm run test:coverage
+npm run test:property
+npm run test:mutation
 npm run lint
 npm run build
 npm run benchmark
-npm run test:e2e
+npm run benchmark:profile
+lean lean/CalcTreeProof.lean
 ```
 
-The deterministic 500-expression fixture can be regenerated with:
+The core suite uses Node's built-in `node:test`. Coverage uses c8 over source-mapped TypeScript transpilation and enforces 85% overall core branch coverage. Property tests use fixed fast-check seeds and print run counts. Mutation testing targets `src/core/expression/evaluation.ts`; surviving mutants remain visible in the Stryker report. Benchmark profiling writes a local CPU profile under ignored `reports/benchmark/`.
 
-```sh
-node tests/generate-500-expressions.cjs
-```
-
-The test compares results with MathJS and precomputed closed-form values at relative error below `1e-12`. Parser-equivalence tests use deterministic generated expressions; derivative finite-difference testing uses seed `0xdecafbad` and 200 valid points. The E2E test is skipped when Playwright's Chromium executable is not already installed; this repository does not download browser runtimes. See [architecture and mathematical notes](docs/architecture-and-mathematics.md) for exact methods, complexity, informal proofs, domain assumptions, benchmark measurements, and Lean status.
+The deterministic MathJS reference dataset has 600 unique expressions and seed `0x6ca1c0de`. Regenerate it with `node tests/generate-600-expressions.cjs`. The finite-difference experiment uses 200 samples and seed `0xdecafbad`.
 
 ## Expression syntax
 
-Binary operators are `+`, `-`, `*`, `/`, and `^`; exponentiation is right-associative. Unary `+` and `-`, parentheses, identifiers, and the single-argument functions `sin`, `cos`, `tan`, `sqrt`, `ln`, `log`, `exp`, and `abs` are supported. Trigonometric functions use radians; `ln` is natural log and `log` is base 10. Built-in `pi` and `e` can be overridden by numeric assignments.
+Binary operators are `+`, `-`, `*`, `/`, and `^`; exponentiation associates right. Unary `+` and `-`, parentheses, identifiers, and single-argument `sin`, `cos`, `tan`, `sqrt`, `ln`, `log`, `exp`, and `abs` are supported. Trigonometric functions use radians; `ln` is natural log and `log` is base 10. `pi` and `e` are built-in constants that assignments may override.
 
-Variables are entered one per line, for example `x = 2`. The graph panel uses `x` as its independent variable. Its sampled points that fail evaluation are left as gaps.
+## Project structure
 
-## Current limitations
+- `src/core/lexer` — positioned lexical analysis.
+- `src/core/parser` — Shunting-yard and Recursive Descent parsers.
+- `src/core/expression` — AST algorithms and persistence helpers.
+- `src/components`, `src/App.tsx` — React interface.
+- `tests/core.test.cjs` — Node tests and generated property cases.
+- `benchmarks/core.bench.cjs` — reproducible microbenchmarks.
+- `lean/CalcTreeProof.lean` — Lean postfix-evaluation model.
+- `.github/workflows/ci.yml` — tests, coverage, static checks, build, and Lean compilation.
 
-- The Lean theorem covers the literal/addition fragment of postfix stack evaluation, not every production operator/function. It was compiled with Lean 4.37.0 and `#print axioms` reported no axioms for `postfix_correct`.
-- The browser workflow test is present but skipped when Chromium is unavailable. The current environment has no Playwright Chromium binary.
-- The 500-case mathjs comparison exercises five deterministic expression families; it is not exhaustive over all grammar combinations.
-- Derivative formulas for general powers require a positive base; the `abs` derivative is valid only where its argument is nonzero. The deterministic 200-point finite-difference experiment is numerical evidence, not proof.
-- Simplification performs a single bottom-up pass. It does not factor or cancel algebraically, and some rewrites can extend the domain (notably zero multiplication over an undefined subexpression).
-- This repository has no Lake configuration. With Lean 4 installed, compile from the project root using `lean lean/CalcTreeProof.lean`.
+## Known limitations
 
-## Contributor notes
+- The Lean theorem proves a natural-number literal/addition postfix model, not the complete TypeScript implementation.
+- Playwright E2E is not part of CI. The local workflow skips when Chromium is absent; no browser runtime is downloaded.
+- Simplification conservatively keeps symbolic `0*x` and `1^x` to preserve errors from unresolved or invalid subexpressions.
+- Differentiation has domain restrictions for general powers and `abs`; graphing uses finite uniform samples and can miss narrow features between sample points.
+- Benchmark results are local microbenchmark observations. They do not establish application-level speedups or cross-machine performance.
 
-See [AGENTS.md](AGENTS.md) for project layout, coding conventions, and verification commands.
+## Pull request workflow
+
+Create a feature branch, make and test changes, open a pull request, and ask another team member to review it before merging into `main`. This describes the intended process; it does not claim that a second-person review occurred.
