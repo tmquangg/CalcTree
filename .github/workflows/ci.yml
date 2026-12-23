@@ -39,11 +39,15 @@ jobs:
       - name: Build production bundle
         run: npm run build
 
-      - name: Set up Lean 4.37.0
-        uses: leanprover/lean-action@v1
-        with:
-          auto-config: false
-          use-mathlib-cache: false
+      - name: Install Lean
+        shell: bash
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
 
       - name: Compile formal proof
-        run: lean lean/CalcTreeProof.lean
+        shell: bash
+        run: |
+          elan toolchain install "$(cat lean-toolchain)"
+          lean --version
+          lean lean/CalcTreeProof.lean
