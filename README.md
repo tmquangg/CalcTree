@@ -9,6 +9,7 @@ CalcTree is an interactive expression-tree explorer for arithmetic expressions. 
 - Lean 4.37.0 only when compiling the formal proof locally; CI provisions it from `lean-toolchain`.
 
 ```sh
+cd CalcTree-1.0
 npm ci
 npm run dev
 ```
